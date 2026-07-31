@@ -4622,6 +4622,21 @@ CREATE TABLE {schema}.axworkflowmail (
     errmsg character varying(1000)
 );
 
+CREATE TABLE {schema}.bk_sect2 (
+    sect2id numeric(16,0),
+    htmlsectionsid numeric(16,0),
+    html_editor_htmlsrc text
+);
+
+CREATE TABLE {schema}.bk_sect4 (
+    sect4id numeric(16,0),
+    htmlsectionsid numeric(16,0),
+    sect4row integer,
+    filename character varying(50),
+    filetype character varying(10),
+    css_js_src text
+);
+
 CREATE TABLE {schema}.connectinfo (
     connectno numeric(4,0),
     lastupdated timestamp without time zone,

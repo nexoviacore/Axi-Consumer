@@ -29,6 +29,8 @@ CREATE TRIGGER axp_tr_search_appsearch AFTER INSERT OR DELETE OR UPDATE ON {sche
 
 CREATE TRIGGER axp_tr_search_appsearch1 BEFORE INSERT OR DELETE OR UPDATE ON {schema}.axp_appsearch_data_period FOR EACH ROW EXECUTE FUNCTION {schema}.fn_axp_appsearch_data_period();
 
+ALTER TABLE {schema}.axp_appsearch_data_period DISABLE TRIGGER axp_tr_search_appsearch1;
+
 CREATE TRIGGER t1_axlanguage11x AFTER INSERT ON {schema}.axlanguage11x FOR EACH ROW EXECUTE FUNCTION {schema}.t1_axlanguage11x();
 
 CREATE TRIGGER tr_axpconfigs_iviews BEFORE INSERT OR DELETE OR UPDATE ON {schema}.iconfiguration FOR EACH ROW EXECUTE FUNCTION {schema}.fn_iconfiguration();
@@ -64,5 +66,3 @@ CREATE TRIGGER trg_axusers BEFORE INSERT OR UPDATE ON {schema}.axusers FOR EACH 
 CREATE TRIGGER trg_peg_processmaster AFTER INSERT ON {schema}.axpdef_peg_processmaster FOR EACH ROW EXECUTE FUNCTION {schema}.trg_peg_processmaster();
 
 CREATE TRIGGER trg_updatdsign BEFORE INSERT OR UPDATE ON {schema}.axdsignconfig FOR EACH ROW EXECUTE FUNCTION {schema}.fn_updatdsign();
-
-ALTER TABLE {schema}.axp_appsearch_data_period DISABLE TRIGGER axp_tr_search_appsearch1;

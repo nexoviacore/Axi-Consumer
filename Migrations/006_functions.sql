@@ -2713,6 +2713,12 @@ return v_sql1;
 
 END; $$;
 
+
+
+SET default_tablespace = '';
+
+SET default_table_access_method = heap;
+
 CREATE FUNCTION {schema}.fn_axpanalytics_metadata(ptransid character varying, psubentity character varying DEFAULT 'F'::character varying, planguage character varying DEFAULT 'English'::character varying) RETURNS SETOF {schema}.axpdef_axpanalytics_mdata
     LANGUAGE plpgsql
     AS $$

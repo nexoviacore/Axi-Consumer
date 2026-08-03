@@ -1,19 +1,6 @@
--- Generated from {schema} golden dump.
--- Runtime placeholder: {schema}
+-- Auto-generated from metapost114_03_08_26.sql.
 SET LOCAL search_path = {schema}, pg_catalog;
 SET LOCAL check_function_bodies = false;
-
-ALTER TABLE ONLY {schema}.ax_homebuild_master ALTER COLUMN homebuild_id SET DEFAULT nextval('{schema}.ax_homebuild_master_homebuild_id_seq'::regclass);
-
-ALTER TABLE ONLY {schema}.ax_homebuild_saved ALTER COLUMN homebuild_id SET DEFAULT nextval('{schema}.ax_homebuild_saved_homebuild_id_seq'::regclass);
-
-ALTER TABLE ONLY {schema}.ax_widget ALTER COLUMN widget_id SET DEFAULT nextval('{schema}.ax_widget_widget_id_seq'::regclass);
-
-ALTER TABLE ONLY {schema}.axsms ALTER COLUMN recordid SET DEFAULT nextval('{schema}.axsms_recordid_seq'::regclass);
-
-ALTER TABLE ONLY {schema}.inbound ALTER COLUMN inboundid SET DEFAULT nextval('{schema}.inbound_inboundid_seq'::regclass);
-
-ALTER TABLE ONLY {schema}.outbound ALTER COLUMN outboundid SET DEFAULT nextval('{schema}.outbound_outboundid_seq'::regclass);
 
 ALTER TABLE ONLY {schema}.axautoprints
     ADD CONSTRAINT aglaxautoprintsid PRIMARY KEY (axautoprintsid);
@@ -167,6 +154,21 @@ ALTER TABLE ONLY {schema}.axpdef_ruleeng
 
 ALTER TABLE ONLY {schema}.axpdef_script
     ADD CONSTRAINT aglaxpdef_scriptid PRIMARY KEY (axpdef_scriptid);
+
+ALTER TABLE ONLY {schema}.axpdef_smartlist_charts
+    ADD CONSTRAINT aglaxpdef_smartlist_chartsid PRIMARY KEY (axpdef_smartlist_chartsid);
+
+ALTER TABLE ONLY {schema}.axpdef_smartlist_hlink
+    ADD CONSTRAINT aglaxpdef_smartlist_hlinkid PRIMARY KEY (axpdef_smartlist_hlinkid);
+
+ALTER TABLE ONLY {schema}.axpdef_smartlist_kpi
+    ADD CONSTRAINT aglaxpdef_smartlist_kpiid PRIMARY KEY (axpdef_smartlist_kpiid);
+
+ALTER TABLE ONLY {schema}.axpdef_smartlist_mdata
+    ADD CONSTRAINT aglaxpdef_smartlist_mdataid PRIMARY KEY (axpdef_smartlist_mdataid);
+
+ALTER TABLE ONLY {schema}.axpdef_smartlist
+    ADD CONSTRAINT aglaxpdef_smartlistid PRIMARY KEY (axpdef_smartlistid);
 
 ALTER TABLE ONLY {schema}.axpdef_usergroups
     ADD CONSTRAINT aglaxpdef_usergroupsid PRIMARY KEY (axpdef_usergroupsid);
@@ -363,6 +365,9 @@ ALTER TABLE ONLY {schema}.axi_command_prompts
 ALTER TABLE ONLY {schema}.axi_commands
     ADD CONSTRAINT axi_commands_pkey PRIMARY KEY (cmdtoken);
 
+ALTER TABLE ONLY {schema}.axi_userfavourites
+    ADD CONSTRAINT axi_userfavourites_pkey PRIMARY KEY (id);
+
 ALTER TABLE ONLY {schema}.axiconmenu
     ADD CONSTRAINT axiconmenu_pkey PRIMARY KEY (parentpagename);
 
@@ -461,3 +466,6 @@ ALTER TABLE ONLY {schema}.tstructs
 
 ALTER TABLE ONLY {schema}.axmmetadatamaster
     ADD CONSTRAINT unique_structtype_structname UNIQUE (structtype, structname);
+
+ALTER TABLE ONLY {schema}.axi_userfavourites
+    ADD CONSTRAINT uq_user_command UNIQUE (username, commandtext);

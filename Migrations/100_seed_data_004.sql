@@ -1,2270 +1,12 @@
--- Generated from {schema} golden dump.
--- Runtime placeholder: {schema}
+-- FK dependency-ordered full golden seed data.
+-- Plain SQL strings are used with standard_conforming_strings=on for UTF-8/backslash safety.
 SET LOCAL search_path = {schema}, pg_catalog;
-SET LOCAL check_function_bodies = false;
-
-INSERT INTO {schema}.bk_sect2 (sect2id, htmlsectionsid, html_editor_htmlsrc) VALUES
-(1014010000000, 1012660000000, E'<html lang="en"><head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <title>AXI UI</title>
-
-    <link rel="stylesheet" href="../../UI/axpertUI/style.bundle.css">
-    <link rel="stylesheet" href="../../UI/axpertUI/plugins.bundle.css">
-    <link rel="stylesheet" href="../../ThirdParty/jquery-confirm-master/jquery-confirm.min.css">
-    <link rel="stylesheet" href="css/Package-Installed.css?v=1">
-
-    <!-- Default Style Start -->
-    <!-- link href="/axpert/UI/axpertUI/ltrBundleCss?v=RK7QA8qnRcrYBOQMuCCVxXmltix7NcOjbRbD5Debq6E1" rel="stylesheet" -->
-    <script src="../../Js/thirdparty/jquery/3.1.1/jquery.min.js"></script>
-    <script src="../../Js/noConflict.min.js?v=5" type="text/javascript"></script>
-    <script src="../../Js/thirdparty/bootstrap/3.3.6/bootstrap.min.js"></script>
-
-    <!-- Default Style End -->
-
-    <!-- Bootstrap -->
-
-    <style>
-        .INB-cards-wrap {
-            overflow: auto;
-        }
-    </style>
-	
-	
-	<link type="text/css" rel="stylesheet" href="Css/AxpertInbox_1784802774665.css?v=1784889099598">
-	
-	<link type="text/css" rel="stylesheet" href="Css/Package-Installed_1784802774665.css?v=1784896160088">
-</head>
-
-<body>
-
-    <div class="Axi_Installer_Wrapper">
-        <div class="circle1"></div>
-        <div class="circle2"></div>
-        <div class="circle3"></div>
-        <div class="star"></div>
-
-        <div class="Quick-Links">
-
-
-            <nav class="nav nav-pills flex-column  flex-sm-row ">
-                <a data-target="#Inbox" class="nav-link active">Inbox</a>
-                <a data-target="#Masters" class="nav-link ">Masters</a>
-                <a data-target="#ProcureToPay" class="nav-link ">Procure to pay</a>
-                <a data-target="#OrderToCash" class="  nav-link">Order to cash</a>
-                <a data-target="#InventoryControl" class="  nav-link">Inventory Control</a>
-                <a data-target="#FinancialAccounting" class="  nav-link">Financial accounting</a>
-                <a data-target="#AccountReceivables" class="  nav-link">Account receivables</a>
-                <a data-target="#AccountPayable" class="  nav-link">Account Payable</a>
-            </nav>
-
-
-
-        </div>
-        <div class="col-lg-12">
-
-            <div class="card-ui Module-Wrapper ">
-                <div class="Module-Parent ">
-                    <div class="module-header" id="Inbox">
-                        <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">mail</span>
-                        </div>
-                        <div class="title">Inbox</div>
-                    </div>
-
-
-
-                    <div class="desc">There are 10+ new messages in your inbox.</div>
-                    <div class="INB-cards-wrap" id="InboxCards">
-
-                        <!-- <div class="Aggregation-Item-wrap">
-                            <a  class="Aggregation-item">
-                                <div class="Aggregation-icon">
-                                    <span
-                                        class="material-icons material-icons-style material-icons-2">mark_email_unreadt</span>
-                                </div>
-                                <div class="Aggregation-content">
-                                    <h6 class="subtitle">PO</h6>
-                                    <h4 class="value">10</h4>
-
-                                </div>
-
-                            </a>
-                        </div>
-                        <div class="Aggregation-Item-wrap">
-                            <a  class="Aggregation-item">
-                                <div class="Aggregation-icon">
-                                    <span
-                                        class="material-icons material-icons-style material-icons-2">mark_email_unreadt</span>
-                                </div>
-                                <div class="Aggregation-content">
-                                    <h6 class="subtitle">Sales orders</h6>
-                                    <h4 class="value">10</h4>
-
-                                </div>
-
-                            </a>
-                        </div>
-                        <div class="Aggregation-Item-wrap">
-                            <a  class="Aggregation-item">
-                                <div class="Aggregation-icon">
-                                    <span
-                                        class="material-icons material-icons-style material-icons-2">mark_email_unreadt</span>
-                                </div>
-                                <div class="Aggregation-content">
-                                    <h6 class="subtitle">Payments</h6>
-                                    <h4 class="value">10</h4>
-
-                                </div>
-
-                            </a>
-                        </div>
-                        <div class="Aggregation-Item-wrap">
-                            <a  class="Aggregation-item">
-                                <div class="Aggregation-icon">
-                                    <span
-                                        class="material-icons material-icons-style material-icons-2">mark_email_unreadt</span>
-                                </div>
-                                <div class="Aggregation-content">
-                                    <h6 class="subtitle">Receipts</h6>
-                                    <h4 class="value">10</h4>
-
-                                </div>
-
-                            </a>
-                        </div>
-                        <div class="Aggregation-Item-wrap">
-                            <a  class="Aggregation-item">
-                                <div class="Aggregation-icon">
-                                    <span
-                                        class="material-icons material-icons-style material-icons-2">mark_email_unreadt</span>
-                                </div>
-                                <div class="Aggregation-content">
-                                    <h6 class="subtitle">Renewals</h6>
-                                    <h4 class="value">10</h4>
-
-                                </div>
-
-                            </a>
-                        </div>
-                        <div class="Aggregation-Item-wrap">
-                            <a  class="Aggregation-item">
-                                <div class="Aggregation-icon">
-                                    <span
-                                        class="material-icons material-icons-style material-icons-2">mark_email_unreadt</span>
-                                </div>
-                                <div class="Aggregation-content">
-                                    <h6 class="subtitle">Maintenance activities</h6>
-                                    <h4 class="value">10</h4>
-
-                                </div>
-
-                            </a>
-                        </div>
-
-                        <div class="Aggregation-Item-wrap">
-                            <a  class="Aggregation-item">
-                                <div class="Aggregation-icon">
-                                    <span
-                                        class="material-icons material-icons-style material-icons-2">mark_email_unreadt</span>
-                                </div>
-                                <div class="Aggregation-content">
-                                    <h6 class="subtitle">Tasks </h6>
-                                    <h4 class="value">10</h4>
-
-                                </div>
-
-                            </a>
-                        </div> -->
-
-                    </div>
-                </div>
-
-
-            </div>
-
-            <div class="card-ui Module-Wrapper ">
-                <div class="Module-Parent ">
-                    <div class="module-header" id="Masters">
-                        <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">credit_card_clock</span>
-                        </div>
-                        <div class="title">Masters</div>
-                    </div>
-
-                    <div class="desc">Axi provides a set of common masters that are used across modules. Users can
-                        upload master data from excel sheets to respective forms using the upload command during data
-                        migration. </div>
-
-                </div>
-
-
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/location.png">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="bran">Locations</div>
-                            </div>
-                            <div class="desc">
-
-
-                                Axi support multi-locations. Locations may be configured to accept only finance
-                                transactions, only inventory transactions or both. When a location is configured to
-                                maintain inventory, 2 sub locations are created by default by Axi Main store and
-                                Rejections store.
-
- All rejections are automatically moved to the rejections
-                                store. Axi provides the capability of creating one or more sub locations within a
-                                location. These sub locations may be used as different stores for storing items that are
-                                in different stages of production till it is shipped.
-                            </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">Create </button>
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="inloc">Create sub
-                                    location</button>
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="inloc">View sub
-                                    locations</button>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-
-
-
-
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/items.png">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="prodm">Items</div>
-                            </div>
-                            <div class="desc">Axi ERP can manage large number of items. Items may comprise of raw
-                                materials,
-                                semi-finished goods, finished goods & consumables. An item is categorized using the item
-                                category, item
-                                sub category & brand. 
-
-                                Items can be bought in a unit of measure, stored in a different unit of measure and sold
-                                in a different
-                                unit of measure. The inventory can be maintained in primary and secondary units of
-                                measure too. This is
-                                critical in many businesses.
-
-                                
-
-
-                                Each item category and sub category may be associated with a HSN code, purchase account,
-                                sales account &
-                                stock account. Items that belong to a sub category and category are associated with
-                                corresponding HSN
-                                code and GL accounts. The mapping with HSN code or an account can be done at item
-                                category, sub category
-                                or at item level. The mapping done at item level will override the mapping done at sub
-                                category level &
-                                category level. Similarly mapping done at sub category level will override the mapping
-                                done at category
-                                level.
-
-                                
-
-
-
-                                Use <a>Taxes</a> option to setup the list of taxes applicable.
-                                
-
-
-                                Use <a>HSN/SAC</a> code option to view/create HSN codes. Every HSN code is associated
-                                with the
-                                applicable tax code.
-
-                                
-
-
-                                HSN code may be assigned to an item or its sub category or its category. The tax
-                                associated with the
-                                assigned HSN code will be used in all transactions.
-                                
-
-
-                                The purchase account, sales account and stock account may be assigned to an item or its
-                                sub category or
-                                its category. The transactions are posted to the assigned account when invoices,
-                                purchases and other
-                                transactions are made for an item.
-                            </div>
-
-
-                        </div>
-                    </div>
-
-
-
-
-
-
-
-
-                    <div class="Action-Btns">
-                        <button class="btn-pill mt-auto align-self-end">View</button>
-                        <button class="btn-pill mt-auto align-self-end">Create</button>
-
-                    </div>
-                    <div class="Action-Btns">
-                        <div class="AB-Links">Links</div>
-                        <ul>
-                            <li><a data-transid="taxmt">Taxes</a></li>
-                            <li><a data-transid="hssc">HSN/SAC code</a></li>
-                            <li><a data-transid="hsnta">HSN item mapping</a></li>
-                            <li><a data-transid="itmac">Item account mapping</a></li>
-                            <li><a data-transid="stkstwov" data-transtype="iview">Stock statement</a></li>
-                            <li><a data-transid="" data-transtype="ads">Product wise Profitability Data</a></li>
-                        </ul>
-                    </div>
-
-                </div>
-
-
-
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/suppliers.png">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="gsupp">Suppliers</div>
-                            </div>
-                            <div class="desc">All information about suppliers and the items supplied by them are
-                                maintained by Axi ERP. All data about the legal entity, communication addresses, contact
-                                people transaction currency &amp; statutory data about suppliers are maintained. A
-                                corresponding sub ledger account is created in financial system to auto post into GL
-                                &amp; AP. Users can store multiple addresses for a supplier in the address book.
-
-
-                                
-
-
-                                Use the Open supplier bills option to enter pending bills from an external system
-                                during data migration. Use the data upload option to upload into this form from an excel
-                                sheet.
-
-
-
-
-
-                            </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">Create </button>
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-
-                            </div>
-
-
-                        </div>
-
-                    </div>
-
-
-
-
-                    <div class="Action-Btns">
-                        <div class="AB-Links">Links</div>
-                        <ul>
-                            <li><a data-transid="surma">Supplier item rates</a></li>
-                            <li><a data-transid="atpaysum" data-transtype="iview">Accounts payable summary</a>
-                            </li>
-                            <li><a data-transid="arapagei" data-transtype="iview">Accounts payable billwise</a>
-                            </li>
-                            <li><a data-transid="cuabo">Address book</a></li>
-                            <li><a data-transid="aparo">Open supplier bills</a></li>
-                        </ul>
-                    </div>
-
-
-                </div>
-
-
-
-
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/customers.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="gcust">Customers</div>
-                            </div>
-                            <div class="desc">
-                                All information about customers are maintained by Axi ERP. All data about the legal
-                                entity, communication addresses, contact people, transaction currency &amp; statutory
-                                data about customers are maintained. A corresponding sub ledger account is created in
-                                financial system to auto post into GL &amp; AR. The transaction currency for a customer
-                                can be set. In this case all transactions entered for that customer will be done in the
-                                selected currency. The books of accounts will be maintained in the company currency.
-
-
-                                
-
-
-                                Use the Open customer invoices option to enter pending invoices from an external
-                                system during data migration. Use the data upload option to upload open invoices into
-                                this form.
-                                
-
-
-                                Use address book option to add more addresses to a customer.
-
-
-
-
-
-
-
-                            </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">Create </button>
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-
-                            </div>
-                        </div>
-
-
-
-
-                    </div>
-
-                    <div class="Action-Btns">
-                        <div class="AB-Links">Links</div>
-                        <ul>
-                            <li><a data-transid="" data-transtype="ads">Customer wise Profitability Data</a>
-                            </li>
-                            <li><a data-transid="atrevsum" data-transtype="iview">Accounts receivable
-                                    summary</a></li>
-                            <li><a data-transid="arapagei" data-transtype="iview">Accounts receivable bill
-                                    wisee</a></li>
-                            <li><a data-transid="arapo">Open customer invoices</a></li>
-                            <li><a data-transid="invce">Sales Invoicess</a></li>
-                            <li><a data-transid="crrec">Customer receipts</a></li>
-                        </ul>
-
-
-                    </div>
-
-                </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-            </div>
-
-            <div class="card-ui Module-Wrapper ">
-                <div class="Module-Parent ">
-                    <div class="module-header" id="ProcureToPay">
-                        <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">credit_card_clock</span>
-                        </div>
-                        <div class="title">Procure To Pay</div>
-                    </div>
-
-                    <div class="desc">Procure-to-Pay process is how an organization purchases the raw materials and
-                        services that are needed for their enterrrise. It starts from getting requests for procurement
-                        till materials are received and suppliers are paid. </div>
-
-                </div>
-
-
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/purchase-request.png">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="tsreq">Purchase requests</div>
-                            </div>
-                            <div class="desc">Purchase requests can be raised by users from different departments based
-                                on need. The requests may be approved by identified approving authorities. Axi ERP makes
-                                it easy to aggregate approved requests and place purchase orders on vendors.</div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-                                <!-- <button class="btn-pill mt-auto align-self-end navigate" data-transid="tsreq">Purchase Request</button> -->
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/purchase-order.png">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="tslpo">Purchase orders</div>
-                            </div>
-                            <div class="desc">Purchase orders can be placed on identified suppliers. The purchase order
-                                captures all data related to the supplier, list of items, rates, applicable taxes and
-                                terms of supply. The PO may be electronically sent to suppliers. PO can be raised
-                                against pending purchase requests. The list of pending requests popup for selection
-                                clicking on the Pending requests button under the Item particulars section in the PO
-                                form. To track the status of a PO, type command in the Axi command line at the bottom
-                                View purchase Order &amp; select the required PO No.</div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="tslpo">Purchase
-                                    order</button>
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="" data-transtype="ads">Pending
-                                    Purchase Order Data</button>
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="" data-transtype="ads">Purchase
-                                    Summary</button>
-
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/GRN3.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="tsgrn">Good Receipt Note (GRN)</div>
-                            </div>
-                            <div class="desc">Goods received note option is used to record receipt of goods into a
-                                location and a selected sub location. This is used to record material receipts from
-                                suppliers. When goods are transferred from a location to another location that may
-                                attract taxes (like across states in India), this option is used to record the receipt
-                                of such material transfers. As and when material is received, it is added to the stock
-                                of that location &amp; sub location. 
-
-
-                                Additional expenses like transportation, clearing &amp; forwarding, logistics related
-                                etc, may be incurred after or while receiving goods from a supplier. These will add to
-                                the cost of the item. Use this option to record such expenses against a GRN.
-                            </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="sbill">Create
-                                    Additional cost of goods</button>
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="sbill">View
-                                    Additional cost of goods</button>
-
-
-
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/QC1.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="stkqc">QC</div>
-                            </div>
-                            <div class="desc">On receiving goods, perform a quality check and identify the damaged or
-                                faulty goods. QC is done against a GRN. Rejected items are moved to Rejections store
-                                within that location. Items in the Rejection store are not considered as in stock. Use
-                                the Fill items button under the Item QC Details section in the QC form to select
-                                from a list of items in the selected GRN. </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/GRN1.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="aparo">Supplier bills</div>
-                            </div>
-                            <div class="desc">Suppliers submit bills against goods that were delivered. The supplier
-                                bills are validated by Axi ERP against the purchase order and the GRN. Deviations are
-                                raised as exceptions. The bills are automatically posted into GL &amp; AP.</div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-
-                            </div>
-                            <div class="Action-Btns">
-                                <div class="AB-Links">Links</div>
-                                <ul>
-                                    <li><a data-transid="atpaysum" data-transtype="iview">View Accounts payable
-                                            summary</a></li>
-                                    <li><a data-transid="arapagei" data-transtype="iview">View accounts payable
-                                            billwise</a></li>
-                                    <li><a data-transid="gsupp">View Supplier</a></li>
-                                    <li><a data-transid="" data-transtype="ads">Purchase Summary</a></li>
-                                    <li><a data-transid="" data-transtype="ads">Pending Purchase Order Data</a></li>
-
-
-                                </ul>
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/GRN.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="rppay">Supplier payments</div>
-                            </div>
-                            <div class="desc">Payments are made to suppliers against approved supplier bills. As the
-                                supplier bills are already validated against GRN &amp; PO, Axi ERP ensures tight
-                                operations control. The payments are set off against the bills.</div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-
-                            </div>
-                            <div class="Action-Btns">
-                                <div class="AB-Links">Links</div>
-                                <ul>
-                                    <li><a data-transid="" data-transtype="ads">Purchase Summary</a></li>
-                                    <li><a data-transid="atpaysum" data-transtype="iview">Accounts payable
-                                            summary</a></li>
-                                    <li><a data-transid="arapagei" data-transtype="iview">Accounts payable
-                                            billwise</a></li>
-                                    <li><a data-transid="gsupp">View Supplier</a></li>
-                                    <li><a data-transid="" data-transtype="ads">Pending Purchase Order
-                                            Data</a></li>
-
-                                </ul>
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/purchase-order.png">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="purre">Purchase returns</div>
-                            </div>
-                            <div class="desc">This is a module that enables users to record purchase returns. The
-                                returns done against a GRN. Returns are posted into GL &amp; AP automatically. Returns
-                                can be recorded against a GRN or against a purchase bill. In case of a return against a
-                                purchase bill, a corresponding entry is posted into finance.</div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="purre">Create
-                                    Purchase returns against
-                                    bills</button>
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="purre">View
-                                    Purchase returns against
-                                    bills</button>
-
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/payroll2.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="purre">Purchase Reports &amp; analysis</div>
-                            </div>
-                            <div class="desc">Axi provides a complete view of your purchase & purchase order data.
-                            </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-
-                            </div>
-                            <div class="Action-Btns">
-                                <div class="AB-Links">Links</div>
-                                <ul>
-                                    <li><a data-transid="" data-transtype="ads">Purchase Summary</a></li>
-                                    <li><a data-transid="" data-transtype="ads">Pending Purchase Order Data</a>
-                                    </li>
-                                    <li><a data-transid="surma">Supplier item rates</a></li>
-                                    <li><a data-transid="spricena" data-transtype="iview">Price list</a></li>
-                                    <li><a data-transid="nonmovin" data-transtype="iview">Slow moving/Non moving
-                                            items</a></li>
-                                    <li><a data-transid="prodm">Item listing</a></li>
-                                    <li><a data-transid="stkreord" data-transtype="iview">Reorder </a></li>
-                                    <li><a data-transid="stkstmtp" data-transtype="iview">Stock
-                                            availability</a></li>
-                                </ul>
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-
-
-            </div>
-
-
-            <div class="card-ui Module-Wrapper ">
-                <div class="Module-Parent ">
-                    <div class="module-header" id="OrderToCash">
-                        <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">payments</span></div>
-                        <div class="title">Order To Cash</div>
-                    </div>
-
-                    <div class="desc">This covers the cycle of activities that related to sales starting from getting a
-                        sales order from a customer till cash is received for the goods or services offered. 
-
-
-                        Axi manages the order to cash cycle with ease. Its multiple configurable options make it
-                        suitable for managing the dynamic business needs related to sales. This enables end user
-                        organizations to innovate.
-                    </div>
-
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/sales-analysis.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="slord">Sales Orders</div>
-                            </div>
-                            <div class="desc">Orders from customers are recorded in Sales orders option. The sales
-                                orders may be populated from E-Commerce portals. The sales order API may be used to
-                                enable direct connections from web portals and E-Comm portals. While creating the sales
-                                order, the data about customers, products &amp; sales people can be popped up using
-                                commands view customer, view sales data, view sales order data, view price list,
-                                view stock availability etc.</div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/QC.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="dlchl">Delivery notes</div>
-                            </div>
-                            <div class="desc">These are used to record the deliveries that are made against a selected
-                                sales order. A sales order may be delivered fully or partially. This is an optional
-                                step. Invoices may be raised directly against sales orders or against delivery notes.
-                                Stock is updated at this step. </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-
-                            </div>
-                            <div class="Action-Btns">
-                                <div class="AB-Links">Links</div>
-                                <ul>
-                                    <li><a data-transid="invce">View invoices</a></li>
-                                    <li><a data-transid="slord">View sales orders</a></li>
-                                </ul>
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/Invoice.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="invce">Sales Invoice</div>
-                            </div>
-                            <div class="desc">
-                                Invoices can be entered to record sale of items. Sales invoices may optionally be raised
-                                against pending sales orders. The pending items in sales orders can be accessed for
-                                selection by clicking on the sales orders button below the Item Details section in
-                                the invoice form. There are options to raise direct sales invoice too.
-
- The
-                                applicable taxes like (GST or VAT &amp; TCS) will be applied on products in invoices as
-                                setup for the items. Automatically posts invoices to GL, &amp; AR modules to the
-                                accounts mapped for the selected accounts. The sales invoice also updates the stock if a
-                                delivery note is not entered.
-                            </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-
-                            </div>
-                            <div class="Action-Btns">
-                                <div class="AB-Links">Links</div>
-                                <ul>
-                                    <li><a data-transid="spricena" data-transtype="iview">Price list</a></li>
-                                    <li><a data-transid="" data-transtype="ads">Sales Data</a></li>
-                                    <li><a data-transid="" data-transtype="ads">Sales Order Summary</a></li>
-                                    <li><a data-transid="gcust">Customer</a></li>
-                                    <li><a data-transid="prodm">Item</a></li>
-                                </ul>
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/sales-returns.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="salry">Sales returns</div>
-                            </div>
-                            <div class="desc">Returns from customers are recorded through this option. The returns are
-                                done against a sales invoice. Returns are posted into GL &amp; AR automatically. The
-                                stock is also updated. </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-                            </div>
-                            <div class="Action-Btns">
-                                <div class="AB-Links">Links</div>
-                                <ul>
-                                    <li><a data-transid="invce">Sales invoices</a></li>
-                                    <li><a data-transid="gcust">Customer</a></li>
-                                    <li><a data-transid="" data-transtype="ads">Sales Data</a></li>
-                                    <li><a data-transid="slord">Sales orders</a></li>
-                                </ul>
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/receipt.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="crrec">Customer receipts</div>
-                            </div>
-                            <div class="desc">Money received from customers are recorded in this form. The receipt may
-                                be in any currency. By default, it will be received in the customer currency and
-                                converted to base currency and stored. Optionally, the receipts may be adjusted against
-                                one or more bills. Advances received from customers are also recorded in this form.
-                                These can then be set off against the invoices using the Settle advances to bills
-                                option.</div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-
-                            </div>
-                            <div class="Action-Btns">
-                                <div class="AB-Links">Links</div>
-                                <ul>
-                                    <li><a data-transid="gcust">Customer</a></li>
-                                    <li><a data-transid="invce">Sales Invoice</a></li>
-                                    <li><a data-transid="ofset">Settle advances to bills</a></li>
-                                    <li><a data-transid="atrevsum" data-transtype="iview">Accounts receivable
-                                            summary</a></li>
-                                    <li><a data-transid="arapagei" data-transtype="iview">Accounts receivable
-                                            billwise</a></li>
-                                    <li><a data-transid="exrat">Exchange rate</a></li>
-
-                                </ul>
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/QC4.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="spricena" data-transtype="iview">Price list</div>
-                            </div>
-                            <div class="desc">The selling price for products can be set from an effective date. The
-                                price list may for a location or for a customer too. </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/payroll2.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="slord">Sales Reports</div>
-                            </div>
-                            <div class="desc">Axi provides a complete view of your sales & sales order data </div>
-                            <div class="Action-Btns">
-                                <div class="AB-Links">Links</div>
-                                <ul>
-                                    <li><a data-transid="" data-transtype="ads">Sales Data</a></li>
-                                    <li><a data-transid="slord">Sales orders</a></li>
-                                    <li><a data-transid="" data-transtype="ads">Pending Sales Orders </a></li>
-                                    <li><a data-transid="" data-transtype="ads">Sales Order Summary</a></li>
-                                    <li><a data-transid="" data-transtype="ads">Product wise Profitability
-                                            Data</a>
-                                    </li>
-                                    <li><a data-transid="" data-transtype="ads">Customer wise Profitability
-                                            Data
-
-                                        </a></li>
-                                    <li><a data-transid="" data-transtype="ads">Sales Person wise Profitability
-                                            Data
-                                        </a></li>
-                                    <li><a data-transid="atrevsum" data-transtype="iview">Accounts receivable
-                                            summary</a></li>
-                                    <li><a data-transid="arapagei" data-transtype="iview">Accounts receivable
-                                            billwise</a></li>
-                                </ul>
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-
-
-
-
-
-
-
-
-
-
-            </div>
-
-            <div class="card-ui Module-Wrapper ">
-                <div class="Module-Parent ">
-                    <div class="module-header" id="InventoryControl">
-                        <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assignment</span></div>
-                        <div class="title">Inventory Control</div>
-                    </div>
-
-                    <div class="desc">Inventory control, also known as stock control, is regulating and maximizing your
-                        company as warehouse inventory. Axi can manage multi locations. Axi maintains location wise
-                        inventory and provides complete visibility of stock available. Stock is valued using FIFO or
-                        Weighted average. In case of batch wise, the batches are accepted in each transaction that adds
-                        to or reduces from stock.
-
- The actual stock value is posted at the end of every day into
-                        the books of accounts. When transactions alter the stock value and item cost rate at a back
-                        date, Axi maintains such changes and revalues the stock and item cost rate automatically. This
-                        is done as a day end job or user can choose to run this using the Stock revaluation and
-                        posting option. This can be run any number of times.
-                    </div>
-
-                </div>
-
-
-
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/receipt.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="instr">Material receipt</div>
-                            </div>
-                            <div class="desc">Items received into this location/sub location are recorded in this form.
-                                One or more items may be selected for receipt. The stock will be increased in the
-                                selected location / sub location.</div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-
-                            </div>
-                            <div class="Action-Btns">
-                                <div class="AB-Links">Links</div>
-                                <ul>
-                                    <li><a data-transid="stkstwov" data-transtype="iview">Stock statement</a>
-                                    </li>
-                                    <li><a data-transid="stkledge" data-transtype="iview">Stock ledger </a>
-                                    </li>
-                                    <li><a data-transid="prodm">Items </a></li>
-                                    <li><a data-transid="marei">Material issue </a></li>
-
-                                </ul>
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/Items.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="marei">Material issue</div>
-                            </div>
-                            <div class="desc">Items that are issued from this location/sub location are recorded in this
-                                form. The stock of the selected items will be reduced in this location/sub location.
-                            </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-
-                            </div>
-                            <div class="Action-Btns">
-                                <div class="AB-Links">Links</div>
-                                <ul>
-                                    <li><a data-transid="stkstwov" data-transtype="iview">Stock statement</a>
-                                    </li>
-                                    <li><a data-transid="stkledge" data-transtype="iview">Stock ledger </a>
-                                    </li>
-                                    <li><a data-transid="prodm">Items </a></li>
-                                    <li><a data-transid="instr">Material Receipts </a></li>
-
-
-                                </ul>
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/stock.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="sttro">Material transfer</div>
-                            </div>
-                            <div class="desc">Material transfer option is used to transfer material from one sub
-                                location to another sub location within the same location or between two locations that
-                                do not attract tax. In case material is to be transferred from one location to another
-                                that involves tax, the transfer should be done by raising invoice at source and GRN at
-                                destination. </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/stock1.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="stkstwov">Stock statement &amp; Ledger</div>
-                            </div>
-                            <div class="desc">The stock statement &amp; ledger provide stock related summary &amp;
-                                transactions in the selected location. These can be generated with or without value.
-                                When generated with value, if required, Axi will automatically revalue stock and present
-                                the report.</div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="stkstwov" data-transtype="iview">stock statement</button>
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="stkstsum" data-transtype="iview">stock statement with value</button>
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="stkledge" data-transtype="iview">stock ledger</button>
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="stkldgv" data-transtype="iview">stock ledger with value</button>
-
-
-                            </div>
-                            <div class="Action-Btns">
-                                <div class="AB-Links">Links</div>
-                                <ul>
-                                    <li><a data-transid="stkstmtp" data-transtype="iview">Stock
-                                            availability</a></li>
-                                    <li><a data-transid="prodm">Items</a></li>
-                                    <li><a data-transid="bran">Locations</a></li>
-
-
-
-                                </ul>
-
-
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-
-            </div>
-
-            <div class="card-ui Module-Wrapper ">
-                <div class="Module-Parent ">
-                    <div class="module-header" id="FinancialAccounting">
-                        <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                        </div>
-                        <div class="title">Financial Accounting</div>
-                    </div>
-
-                    <div class="desc">Finance is one of the core functions in most enterprises. It is imperative for all
-                        enterprises to have a tight control on their financials. Most of the statutory compliance are
-                        part of the finance module. Axi offers a robust financial accounting system with tight controls.
-                        Transactions from other modules like sales &amp; purchase are auto posted into finance. These
-                        postings are done into the finance voucher option. </div>
-
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/chart-of-accoutns.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transtype="p">Chart of accounts</div>
-                            </div>
-                            <div class="desc">Axi comes with a standard chart of accounts. Every row in a chart of
-                                account can be group or an account. Groups can have sub groups or accounts under it. Sub
-                                ledgers are created by setting Control a/c to true. By default, Axi provides sub
-                                ledgers for debtors and creditors. Customers or suppliers are automatically created as a
-                                sub ledger account under Debtor/Creditor control account. Use the GL opening balance
-                                option to enter opening balances for accounts. Upload data into this form while data
-                                migration.</div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end" onclick="parent.LoadIframe(''htmlPages.aspx?loadcaption=Chart Of Accounts'')">View</button>
-
-                            </div>
-                            <div class="Action-Btns">
-                                <div class="AB-Links">Links</div>
-                                <ul>
-                                    <li><a data-transid="costc">Cost centers</a></li>
-                                    <li><a data-transid="dimas">Cost groups</a></li>
-                                    <li><a data-transid="trialbal" data-transtype="iview">Trial balance</a>
-                                    </li>
-                                    <li><a data-transid="gcust">Customer</a></li>
-                                    <li><a data-transid="gsupp">Supplier</a></li>
-                                    <li><a data-transid="vhngl">GL opening balance</a></li>
-                                </ul>
-
-
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/GRN3.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="vchge">General Journal</div>
-                            </div>
-                            <div class="desc">General journal option is used to enter all financial transactions that
-                                are not auto posted from other modules. This may be used to enter all admin expense
-                                entries and financial adjustment entries. </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-                            </div>
-                            <div class="Action-Btns">
-                                <div class="AB-Links">Links</div>
-                                <ul>
-                                    <li><a data-transid="trialbal" data-transtype="iview">Trial balance</a>
-                                    </li>
-                                    <li><a data-transid="glsubrep" data-transtype="iview">General Ledger</a>
-                                    </li>
-                                    <li><a data-transid="vchft">Fund transfer</a></li>
-                                    <li><a data-transid="exrat">Exchange rate</a></li>
-                                </ul>
-
-
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/receipt.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="vchft">Fund transfer</div>
-                            </div>
-                            <div class="desc">This option is used to record cash withdrawals, deposits and inter-bank
-                                transactions. </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-
-                            </div>
-                            <div class="Action-Btns">
-                                <div class="AB-Links">Links</div>
-                                <ul>
-                                    <li><a data-transid="trialbal" data-transtype="iview">Trial balance</a>
-                                    </li>
-                                    <li><a data-transid="vchge">General Journal</a></li>
-                                    <li><a data-transid="glsubrep" data-transtype="iview">General Ledger</a>
-                                    </li>
-                                </ul>
-
-
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/payroll2.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="vchtr">Financial reports</div>
-                            </div>
-                            <div class="desc">As Axi is an online system, financial reports like Trial balance, Balance
-                                sheet, Profit &amp; loss statement, General ledger, Sub ledgers, Cash book, Bank book,
-                                Voucher listing, Bank balances can all be viewed at any point of time. In case stock
-                                related entries are made that may need revaluation of stock, Axi will automatically
-                                prompt and run the revaluation routine before generating the report that provides along
-                                with value. The auto revaluation will be done when TB, Balance sheet or P&amp;L is
-                                generated. </div>
-                            <div class="Action-Btns">
-                                <div class="AB-Links">Links</div>
-                                <ul>
-                                    <li><a data-transid="trialbal" data-transtype="iview">Trial balance</a>
-                                    </li>
-                                    <li><a data-transid="pandlstm" data-transtype="iview">Profit &amp; loss
-                                            statement</a></li>
-                                    <li><a data-transid="glsubrep" data-transtype="iview">General Ledger</a>
-                                    </li>
-                                    <li><a data-transid="bsheform" data-transtype="iview">Balance sheet </a>
-                                    </li>
-
-                                    <li><a data-transid="bankreco" data-transtype="iview">Bank book </a></li>
-                                    <li><a data-transid="fintrans" data-transtype="iview">Voucher listing </a>
-                                    </li>
-                                    <li><a data-transid="" data-transtype="ads">Expenses Summary </a></li>
-                                    <li><a data-transid="subledge" data-transtype="iview">Subledger report </a>
-                                    </li>
-                                    <!-- <li><a  data-transid="bcbalnc">Bank balances </a></li> -->
-                                </ul>
-
-
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/services2.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="costc">Cost centers</div>
-                            </div>
-                            <div class="desc">Cost group option is used to create cost groups. A group may be created
-                                under another cost group. This enables a hierarchical creation of cost groups. Cost
-                                center option is used to create cost centers in any cost group. For example, SBU
-                                (strategic business unit) is a cost group and each business unit is a cost center under
-                                it. Similarly, department may be a cost group. Individual departments may be created
-                                under department group as cost centers.
-
- When expense entries are made in general
-                                journal, each expense could be apportioned against each cost center based on a
-                                percentage. Cost center setup option lets user setup the apportioning percentage against
-                                each cost center for any selected account. In case this is setup, the apportioning is
-                                automatically done while booking expenses. View cost analysis is used to see the cost
-                                center </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="costc">Cost
-                                    centers</button>
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="dimas">Cost
-                                    groups</button>
-                                <!-- <button class="btn-pill mt-auto align-self-end navigate" data-transid="costc">Cost
-                                    setup</button> -->
-                                <button class="btn-pill mt-auto align-self-end navigate" data-transid="" data-transtype="ads">Cost
-                                    Analysis Data</button>
-
-
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="Module-Child-Wrapper">
-                    <div class="Module-Child">
-                        <div class="Module-Img">
-                            <img src="images/sub-ledgers.jpg">
-                        </div>
-
-                        <div class="module-Content">
-
-
-
-                            <div class="module-header">
-                                <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">assured_workload</span>
-                                </div>
-                                <div class="title" data-transid="tFnYr">Financial year end </div>
-                            </div>
-                            <div class="desc">At the end of a financial year, open the year end closing journal option
-                                select the current year that is to be posted to next financial year. The system auto
-                                populates the closing balance as on the last day of the financial year. The system
-                                automatically creates a new financial year and posts the closing as opening balance to
-                                next year. Users can then start entering transactions into the new financial year. This
-                                journal can be populated any number of times. </div>
-                            <div class="Action-Btns">
-                                <button class="btn-pill mt-auto align-self-end">View</button>
-                                <button class="btn-pill mt-auto align-self-end">Create</button>
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-
-            </div>
-
-
-
-
-
-            <div class="card-ui Module-Wrapper ">
-                <div class="Module-Parent ">
-                    <div class="module-header" id="AccountReceivables">
-                        <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">receipt_long</span></div>
-                        <div class="title" data-transid="fiacc">Account receivables</div>
-                    </div>
-
-                    <div class="desc">Customer receipts option is used to record money receipts from customers against
-                        one or more invoices. In case money is received from customer as an advance, record it in
-                        customer receipts option as an advance. Subsequently, after invoices are made, use the Settle
-                        advances to invoices option to set off the advances against one or more invoices. Money can be
-                        received from customers in any currency. Open customer invoices option is used to record all the
-                        open invoices. This may also be done by uploading the list of pending invoices from an excel
-                        sheet into this option. </div>
-                    <div class="Action-Btns">
-                        <button class="btn-pill mt-auto align-self-end">Create</button>
-                        <button class="btn-pill mt-auto align-self-end">View</button>
-                        <button class="btn-pill mt-auto align-self-end navigate" data-transid="atrevsum" data-transtype="iview">Accounts receivable summary</button>
-                        <button class="btn-pill mt-auto align-self-end navigate" data-transid="arapagei" data-transtype="iview">Accounts receivable bill wise</button>
-                        <button class="btn-pill mt-auto align-self-end navigate" data-transid="ofset">Settle advances to
-                            bills</button>
-
-
-
-
-                    </div>
-
-                    <div class="Action-Btns">
-                        <div class="AB-Links">Links</div>
-                        <ul>
-                            <li><a data-transid="arapo">Open customer invoices</a></li>
-                            <li><a data-transid="glsubrep" data-transtype="iview">General ledger</a></li>
-                            <li><a data-transid="gcust">Customer</a></li>
-                            <li><a data-transid="exrat">Exchange rate</a></li>
-                        </ul>
-                    </div>
-
-
-                </div>
-
-            </div>
-
-            <div class="card-ui Module-Wrapper ">
-                <div class="Module-Parent ">
-                    <div class="module-header" id="AccountPayable">
-                        <div class="icon blue mb-3"><span class="material-icons material-icons-style material-icons-2">receipt_long</span></div>
-                        <div class="title" data-transid="fiacc">Accounts payable</div>
-                    </div>
-
-                    <div class="desc">Supplier payment is an option used to pay supplier against supplier invoices. This
-                        is also used to pay advances to suppliers. Subsequently, after invoices are made, use the Settle
-                        advances to invoices option to set off the advances against one or more supplier invoices. Open
-                        supplier invoices are used to record all open invoices from suppliers. </div>
-                    <div class="Action-Btns">
-                        <button class="btn-pill mt-auto align-self-end">Create</button>
-                        <button class="btn-pill mt-auto align-self-end">View</button>
-                        <button class="btn-pill mt-auto align-self-end navigate" data-transid="atpaysum" data-transtype="iview">Accounts payable summary</button>
-                        <button class="btn-pill mt-auto align-self-end navigate" data-transid="actpaybi" data-transtype="iview">Accounts payable bill wise</button>
-                        <button class="btn-pill mt-auto align-self-end navigate" data-transid="ofset">Settle advances to
-                            bills</button>
-
-
-
-
-                    </div>
-
-                    <div class="Action-Btns">
-                        <div class="AB-Links">Links</div>
-                        <ul>
-                            <li><a data-transid="aparo">Enter open supplier bills</a></li>
-
-                            <li><a data-transid="glsubrep" data-transtype="iview">General ledger</a></li>
-                            <li><a data-transid="gsupp">Supplier</a></li>
-                            <li><a data-transid="exrat">Exchange rate</a></li>
-                        </ul>
-                    </div>
-
-
-                </div>
-            </div>
-
-
-        </div>
-    </div>
-
-
-
-    <script>
-        $(''.nav-link'').on(''click'', function (e) {
-            e.preventDefault();
-
-            $(''.module-header'').removeClass(''Tab-CActive'');
-
-            const target = $(this).data(''target'');
-            $(target).addClass(''Tab-CActive'');
-            const offset = 50; // adjust based on tab/header height
-
-            $(''html, body'').animate({
-                scrollTop: $(target).offset().top - offset
-            }, 500);
-        });
-
-        $(''.nav-link'').on(''click'', function () {
-            $(''.nav-link'').removeClass(''active'');
-            $(this).addClass(''active'');
-        });
-
-
-
-    </script>
-
-    <script>
-        //        dynamically add readmore btn if content exceeds 6 lines
-
-
-
-        $(document).ready(function () {
-
-            $(''.desc'').each(function () {
-
-                var $desc = $(this);
-
-                // Get line height
-                var lineHeight = parseFloat($desc.css(''line-height''));
-
-                // If line-height is normal, calculate it
-                if (isNaN(lineHeight)) {
-                    lineHeight = parseFloat($desc.css(''font-size'')) * 1.2;
-                }
-
-                var maxHeight = lineHeight * 3;
-
-                // Check if content exceeds 6 lines
-                if ($desc[0].scrollHeight > maxHeight + 4) {
-
-                    $desc.after(''<button class="read-more-btn">Read More</button>'');
-                }
-            });
-
-            $(document).on(''click'', ''.read-more-btn'', function () {
-
-                var $btn = $(this);
-                var $desc = $btn.prev(''.desc'');
-
-                if ($desc.hasClass(''expanded'')) {
-
-                    $desc.removeClass(''expanded'');
-                    $btn.text(''Read More'');
-
-                } else {
-
-                    $desc.addClass(''expanded'');
-                    $btn.text(''Read Less'');
-                }
-            });
-
-
-
-        });
-
-
-
-
-
-    </script>
-
-    <script>
-
-        document.querySelectorAll(".Quick-Links")
-            .forEach(wrapper => {
-
-                const carousel =
-                    wrapper.querySelector(".nav-pills");
-
-                const leftBtn =
-                    wrapper.querySelector(".btn-left");
-
-                const rightBtn =
-                    wrapper.querySelector(".btn-right");
-
-                const cards =
-                    carousel.querySelectorAll(".nav-pills");
-                if (!rightBtn || !leftBtn || cards) {
-                    console.warn("Carousel buttons not found");
-                    return;
-                }
-
-
-                function updateButtons() {
-
-                    const maxScroll =
-                        carousel.scrollWidth -
-                        carousel.clientWidth;
-
-                    leftBtn.classList.toggle(
-                        "hidden",
-                        carousel.scrollLeft <= 5
-                    );
-
-                    rightBtn.classList.toggle(
-                        "hidden",
-                        carousel.scrollLeft >= maxScroll - 5
-                    );
-                }
-
-
-                function scrollNext() {
-
-                    const current =
-                        carousel.scrollLeft;
-
-                    for (let card of cards) {
-
-                        if (card.offsetLeft > current + 10) {
-
-                            carousel.scrollTo({
-                                left: card.offsetLeft,
-                                behavior: "smooth"
-                            });
-
-                            break;
-                        }
-                    }
-                }
-
-
-
-                function scrollPrev() {
-
-                    const current =
-                        carousel.scrollLeft;
-
-                    for (let i = cards.length - 1; i >= 0; i--) {
-
-                        if (cards[i].offsetLeft < current - 10) {
-
-                            carousel.scrollTo({
-                                left: cards[i].offsetLeft,
-                                behavior: "smooth"
-                            });
-
-                            break;
-                        }
-
-                    }
-                }
-
-
-
-                rightBtn.addEventListener(
-                    "click",
-                    scrollNext
-                );
-
-
-                leftBtn.addEventListener(
-                    "click",
-                    scrollPrev
-                );
-
-
-                carousel.addEventListener(
-                    "scroll",
-                    updateButtons
-                );
-
-                window.addEventListener(
-                    "resize",
-                    updateButtons
-                );
-
-                updateButtons();
-
-            });
-    </script>
-
-
-    <script>
-
-        window.isFromCustomDashboard = true;
-
-        async function loadInboxSummary() {
-
-            $("#InboxCards").empty();
-
-            const sections = [
-                // { key: "tasks", label: "Tasks", ds: "DS_AxpertInbox_V2" },
-                { key: "pending", label: "Approvals pending with me", ds: "DS_PendingApprovals" },
-                { key: "pending", label: "Approvals requested by me", ds: "REQUESTEDBYME" },
-                // { key: "notifications", label: "Notifications", ds: "DS_Notifications" },
-                { key: "Reminders", label: "Reminders", ds: "DS_Reminders" },
-                { key: "Escalations", label: "Escalations", ds: "DS_Escalations" },
-                { key: "completed", label: "Completed", ds: "DS_Completed" },
-                // { key: "people", label: "People", ds: "DS_People" },
-                // { key: "groups", label: "Groups", ds: "DS_Groups" }
-            ];
-
-            for (const sec of sections) {
-
-                const params = {
-                    adsNames: [sec.ds],
-                    props: {
-                        pageno: 1,
-                        pagesize: 0
-                    },
-                    sqlParams: {
-                        uname: parent.mainUserName,
-                        searchtext: ""
-                    }
-                };
-
-                parent.GetDataFromAxList(params, function (response) {
-
-                    try {
-
-                        const raw =
-                            typeof response === "string"
-                                ? response
-                                : typeof response.d === "string"
-                                    ? response.d
-                                    : JSON.stringify(response.d || response);
-
-                        const parsed =
-                            JSON.parse(raw);
-
-                        const result =
-                            typeof parsed.d === "string"
-                                ? JSON.parse(parsed.d)
-                                : parsed;
-
-                        const ds =
-                            result.result.data[0];
-
-                        const count =
-                            ds.totalcount ||
-                            ds.recordcount ||
-                            ds.totalrows ||
-                            (ds.data ? ds.data.length : 0);
-
-                        $("#InboxCards").append(createInboxCard(sec.label, count, sec.key));
-
-                    }
-                    catch (e) {
-
-                        $("#InboxCards").append(createInboxCard(sec.label, 0, sec.key));
-
-                    }
-
-                });
-
-            }
-
-        }
-
-        function createInboxCard(title, count, key) {
-
-            return `
-        <div class="Aggregation-Item-wrap">
-            <a href="javascript:void(0)"
-               class="Aggregation-item inboxCard"
-               data-section="${key}">
-
-                <div class="Aggregation-icon">
-                    <span class="material-icons material-icons-style material-icons-2">
-                        mark_email_unread
-                    </span>
-                </div>
-
-                <div class="Aggregation-content">
-                    <h6 class="subtitle">${title}</h6>
-                    <h4 class="value">${count}</h4>
-                </div>
-
-            </a>
-        </div>`;
-        }
-
-        $(document).on("click", ".inboxCard", function () {
-            debugger
-
-            const section = $(this).data("section");
-
-            parent.LoadIframe(''htmlpages.aspx?load=1784889372733'')
-
-        });
-
-
-        function loadUserAccess() {
-
-            var params = {
-                adsNames: ["ds_custom_useraccess"],
-                props: {
-                    pageno: 1,
-                    pagesize: 0
-                },
-                sqlParams: {
-                    puser: parent.mainUserName
-                }
-            };
-
-            parent.GetDataFromAxList(
-                params,
-                function (response) {
-
-                    console.log(response);
-
-                    applyUserAccess(response);
-
-                },
-                function (error) {
-
-                    console.log(error);
-
-                }
-            );
-        }
-        function applyUserAccess(response) {
-            debugger;
-            // Parse response.d
-            var parsed = JSON.parse(response);
-
-            var accessList = parsed.result.data[0].data || [];
-
-            // Use sname instead of transid
-            var userTransIds = accessList.map(function (x) {
-                return (x.sname || "").toLowerCase().trim();
-            });
-
-            console.log("User Access:", userTransIds);
-
-            $(".Module-Child-Wrapper").hide();
-
-            $(".Module-Child-Wrapper").each(function () {
-
-                var $title = $(this).find(".title").first();
-
-                var transid = ($title.attr("data-transid") || "")
-                    .toLowerCase()
-                    .trim();
-
-                // Existing logic for forms
-                if (transid && userTransIds.includes(transid)) {
-                    $(this).show();
-                    return;
-                }
-
-                // Special case for pages like Chart of Accounts
-                var transtype = ($title.attr("data-transtype") || "")
-                    .toLowerCase()
-                    .trim();
-
-                if (transtype === "p") {
-
-                    var caption = $title.text().trim().toLowerCase();
-
-                    var hasAccess = accessList.some(function (x) {
-                        return (x.stype || "").toLowerCase() === "p" &&
-                            (x.caption || "").trim().toLowerCase() === caption;
-                    });
-
-                    if (hasAccess) {
-                        $(this).show();
-                    }
-                }
-
-            });
-
-            // Hide empty modules
-            $(".card-ui.Module-Wrapper").each(function () {
-
-                var $module = $(this);
-
-                // --- FIXED: Skip Inbox, Account Receivables, and Account Payable sections explicitly ---
-                if ($module.find("#Inbox").length) // ||
-                // $module.find("#AccountReceivables").length ||
-                // $module.find("#AccountPayable").length ||
-                // $module.find("#ChartOfAccounts").length) 
-                {
-                    $module.show(); // Ensure they remain visible
-
-                    var moduleId = $module.find(".Module-Parent .module-header:first").attr("id");
-                    if (moduleId) {
-                        $(''.nav-link[data-target="#'' + moduleId + ''"]'').show();
-                    }
-                    return true; // Continue to next loop
-                }
-
-                var visibleChildren = $module.find(".Module-Child-Wrapper:visible").length;
-
-                if (visibleChildren === 0) {
-
-                    // Hide complete section including header, description and cards
-                    $module.hide();
-
-                    // Hide corresponding tab
-                    var moduleId = $module
-                        .find(".Module-Parent .module-header:first")
-                        .attr("id");
-
-                    if (moduleId) {
-                        $(''.nav-link[data-target="#'' + moduleId + ''"]'').hide();
-                    }
-                }
-                else {
-
-                    // Ensure section and tab are visible if at least one child is visible
-                    $module.show();
-
-                    var moduleId = $module
-                        .find(".Module-Parent .module-header:first")
-                        .attr("id");
-
-                    if (moduleId) {
-                        $(''.nav-link[data-target="#'' + moduleId + ''"]'').show();
-                    }
-                }
-            });
-        }
-
-
-
-        function prevbtn_click(e) {
-            debugger
-            let btn = $(e).find("button")[0];
-
-            if (btn) {
-                // If already clicked and locked out, exit early
-                if (btn.style.pointerEvents === "none") {
-                    return false;
-                }
-                // Lock out the button immediately to avoid duplicate firing
-                btn.style.pointerEvents = "none";
-            }
-
-            if (e.hasClass("linkGray")) {
-                // Reset block and return if button shouldn''t navigate
-                if (btn) btn.style.pointerEvents = "auto";
-                return false;
-            }
-
-            // 1️⃣ Safe Array Checks before dropping elements
-            if (appLinkHistoryLabel.length > 0) appLinkHistoryLabel.pop();
-            if (appLinkHistory.length > 0) {
-                appLinkHistory.pop();
-            }
-
-            if (isMobile && 1 == appLinkHistory.length) {
-                console.log("axm_mainpageloaded");
-            }
-
-            // 2️⃣ Force clear pointer lock right before navigation updates
-            if (btn) {
-                setTimeout(() => {
-                    btn.style.pointerEvents = "auto";
-                }, 300); // 300ms fallback timeout to free click locks
-            }
-
-            updateLinks(e, "prev");
-        }
-
-
-
-        // 1. Function to open Tstruct (Handles both standard forms and entity views)
-        function open_tstruct(transid, mode) {
-            debugger
-            var url = "";
-            if (mode === "create") {
-                url = "../../aspx/tstruct.aspx?transid=" + encodeURIComponent(transid) + "&hltype=open&createaxiflag=true&dummyload=false&hdnbElapsTime=0";
-            } else if (mode === "view") {
-                url = "../../aspx/Entity.aspx?tstid=" + encodeURIComponent(transid) + "&hdnbElapsTime=0";
-            } else {
-                url = "../../aspx/tstruct.aspx?transid=" + encodeURIComponent(transid) + "&act=load";
-            }
-            navigateToUrl(url);
-        }
-
-        // 2. Function to open Iview
-        function openIview(ivname) {
-            var url = "../../aspx/iview.aspx?ivname=" + encodeURIComponent(ivname) + "&hdnbElapsTime=0";
-            navigateToUrl(url);
-        }
-
-        // 3. Function to open ADS Smartview
-        function openAds(adsParam) {
-            var url = "/AxpertPlugins/Axi_Beta/HTMLPages/Smartview.html?ads=" + encodeURIComponent(adsParam) + "&load=1769601086182&filter=eyJmaWx0ZXJzIjpbXX0=&hdnbElapsTime=0";
-            navigateToUrl(url);
-        }
-
-        // Global uniform navigation execution function
-        function navigateToUrl(url) {
-            console.log("Navigating link to URL:", url);
-            // Check if Application Shell''s LoadUrl method is available inside the iframe framework
-            if (typeof LoadUrl === "function") {
-                LoadUrl(url);
-            } else if (window.parent && typeof window.parent.LoadUrl === "function") {
-                window.parent.LoadUrl(url);
-            } else {
-                window.location.href = url;
-            }
-        }
-
-
-
-        $(document).ready(function () {
-            loadInboxSummary();
-            loadUserAccess();
-
-
-
-            $(document).on(''click'', ''.Action-Btns button, .Action-Btns a, button.navigate, a[data-transid]'', function (e) {
-                e.preventDefault();
-
-                var $el = $(this);
-                var transid = $el.attr(''data-transid'') || '''';
-                var transtype = $el.attr(''data-transtype'') || '''';
-                var elementText = $el.text().trim().toLowerCase();
-
-                // FIX: Fallback sequence to discover transid from headers if not specified directly on the button/link
-                if (!transid) {
-                    // Look into the closest Child wrapper, Module Parent, or card container
-                    var $container = $el.closest(''.Module-Child-Wrapper, .Module-Parent, .card-ui'');
-                    var $titleEl = $container.find(''.module-header .title'');
-
-                    transid = $titleEl.attr(''data-transid'') || '''';
-                    transtype = transtype || $titleEl.attr(''data-transtype'') || '''';
-                }
-
-                // Automatically determine standard transactional type if not explicitly provided
-                if (!transtype) {
-                    if (elementText.indexOf(''create'') > -1) {
-                        transtype = ''tstruct-create'';
-                    } else if (elementText.indexOf(''view'') > -1) {
-                        transtype = ''tstruct-view'';
-                    }
-                }
-
-                // Safeguard check against unconfigured/empty dummy actions
-                if (!transid && transtype !== ''ads'') {
-                    console.warn("Navigation halted: ''data-transid'' attribute missing or empty.", $el);
-                    return;
-                }
-
-                // Core Router Routing Mechanism
-                switch (transtype.toLowerCase()) {
-                    case ''iview'':
-                        openIview(transid);
-                        break;
-                    case ''ads'':
-                        // For ADS, fallback to link/button text suffix if transid is explicitly blank
-                        var adsName = $el.text().trim();
-                        openAds(adsName);
-                        break;
-                    case ''tstruct-create'':
-                        open_tstruct(transid, ''create'');
-                        break;
-                    case ''tstruct-view'':
-                        open_tstruct(transid, ''view'');
-                        break;
-                    default:
-                        // Default fallback handler
-                        open_tstruct(transid, ''create'');
-                        break;
-                }
-                return false;
-            });
-
-        });
-    </script>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-	
-	
-
-	
-	
-
-	
-	
-
-	
-	
-
-	<script type="text/javascript" src="Js/taskslst_inbox_1784802774665.js?v=1784896160089"></script>
-	<script type="text/javascript" src="Js/AxProcessFlow_V3_1784802774665.js?v=1784896160090"></script>
-</body></html>
-');
-
-INSERT INTO {schema}.bk_sect4 (sect4id, htmlsectionsid, sect4row, filename, filetype, css_js_src) VALUES
-(1012660000001, 1012660000000, 1, E'Package-Installed', E'Css', E':root {
+SET LOCAL standard_conforming_strings = on;
+
+-- Seed: bk_sect4 (3 rows)
+INSERT INTO {schema}.bk_sect4 (sect4id, htmlsectionsid, sect4row, filename, filetype, css_js_src)
+VALUES
+(1012660000001, 1012660000000, 1, 'Package-Installed', 'Css', ':root {
   --bg: #f5f6fb;
   --card: #ffffff;
   --border: #eef0f6;
@@ -2958,7 +700,7 @@ body {
 	top: 0;
 }
     }'),
-(1012660000002, 1012660000000, 2, E'taskslst_inbox', E'Js', E'var armToken = "",
+(1012660000002, 1012660000000, 2, 'taskslst_inbox', 'Js', 'var armToken = "",
   axProcessObj;
 
 var LoadIframe = callParentNew("LoadIframe");
@@ -4025,8 +1767,8 @@ if (procflowSteps) {
       }, 500);
       ShowDimmer(false);
     } else {
-      let filePath = eLink.substring(0, eLink.lastIndexOf("\\\\") + 1);
-      let fileName = eLink.substring(eLink.lastIndexOf("\\\\") + 1);
+      let filePath = eLink.substring(0, eLink.lastIndexOf("\\") + 1);
+      let fileName = eLink.substring(eLink.lastIndexOf("\\") + 1);
       $.ajax({
         type: "POST",
         url: "../../WebService.asmx/LoadExportFileToScript",
@@ -4880,7 +2622,7 @@ if (procflowSteps) {
   formatEventDate(eventDateTime) {
     const safeDateTime = eventDateTime || "";
     const eventDate = safeDateTime
-      ? new Date(safeDateTime.replace(/(\\d{2})\\/(\\d{2})\\/(\\d{4})/, "$3-$2-$1"))
+      ? new Date(safeDateTime.replace(/(\d{2})\/(\d{2})\/(\d{4})/, "$3-$2-$1"))
       : null;
     // ✅ CRITICAL FIX
     if (!eventDate || isNaN(eventDate)) {
@@ -4945,7 +2687,7 @@ if (procflowSteps) {
   //         formatEventDate(eventDateTime) {
   // const safeDateTime = eventDateTime || '''';
   // const eventDate = safeDateTime
-  //     ? new Date(safeDateTime.replace(/(\\d{2})\\/(\\d{2})\\/(\\d{4})/, "$3-$2-$1"))
+  //     ? new Date(safeDateTime.replace(/(\d{2})\/(\d{2})\/(\d{4})/, "$3-$2-$1"))
   //     : null;
   //                 const today = new Date();
   //             const todayDateOnly = new Date(today.getFullYear(), today.getMonth(), today.getDate());
@@ -5076,8 +2818,8 @@ if (procflowSteps) {
         Object.keys(groupedData).forEach((timeframe) => {
           const safeTimeframe = String(timeframe || "Other");
           const sectionIdSuffix = safeTimeframe
-            .replace(/\\s+/g, "")
-            .replace(/[^\\w-]/g, "");
+            .replace(/\s+/g, "")
+            .replace(/[^\w-]/g, "");
           const existingAccordion = document.getElementById(
             `section-${sectionIdSuffix}`,
           );
@@ -6171,8 +3913,8 @@ if (!nextBtn) return;
   createAccordionForTimeframe(timeframe, tasks, existingAccordion) {
     const safeTimeframe = String(timeframe || "Other");
     const sectionIdSuffix = safeTimeframe
-      .replace(/\\s+/g, "")
-      .replace(/[^\\w-]/g, "");
+      .replace(/\s+/g, "")
+      .replace(/[^\w-]/g, "");
     const isToday = timeframe === "Today" ? ''style="display: none;"'' : "";
     const accHTML = `
                 <div class="accordion accordion-flush"  id="section-${sectionIdSuffix}">
@@ -7536,7 +5278,7 @@ function renderFiles(files, filepath) {
     .split(",")
     .map((file) => {
       const cleanFile = file.trim();
-      const fullPath = `${basePath}\\\\${cleanFile}`;
+      const fullPath = `${basePath}\\${cleanFile}`;
       return `
             <a href="javascript:void(0)"
             class="badge bg-light text-dark me-2 text-decoration-none iview-file"
@@ -7566,29 +5308,29 @@ function formatDate(dt) {
 }
 // function extractTaskId(text) {
 //     if (!text) return null;
-//     const match = text.match(/TASK-\\d+/i);
+//     const match = text.match(/TASK-\d+/i);
 //     return match ? match[0] : null;
 // }
 // function getTaskId(item) {
 //     // 1️⃣ First try hlink_params (best source)
 //     if (item.hlink_params) {
-//         const match = item.hlink_params.match(/taskid=([^\\\\^]+)/i);
+//         const match = item.hlink_params.match(/taskid=([^\\^]+)/i);
 //         if (match) return match[1];
 //     }
 //     // 2️⃣ Try displaytitle
 //     if (item.displaytitle) {
-//         const match = item.displaytitle.match(/TASK-\\d+/i);
+//         const match = item.displaytitle.match(/TASK-\d+/i);
 //         if (match) return match[0];
 //     }
 //     // 3️⃣ Try displaycontent
 //     if (item.displaycontent) {
-//         const match = item.displaycontent.match(/TASK-\\d+/i);
+//         const match = item.displaycontent.match(/TASK-\d+/i);
 //         if (match) return match[0];
 //     }
 //     return null;
 // }
 function getTaskId(item) {
-  const pattern = /\\b(?:TSK|TASK|TKT)-\\d+\\b|\\bTask ID-\\d+\\b/i;
+  const pattern = /\b(?:TSK|TASK|TKT)-\d+\b|\bTask ID-\d+\b/i;
   // 1️⃣ First try hlink_params
   if (item.hlink_params) {
     const match = item.hlink_params.match(pattern);
@@ -7918,7 +5660,7 @@ function showStepper() {
 // }
 
 '),
-(1012660000003, 1012660000000, 3, E'AxProcessFlow_V3', E'Js', E'var armToken = "",
+(1012660000003, 1012660000000, 3, 'AxProcessFlow_V3', 'Js', 'var armToken = "",
   axProcessObj;
 
 var LoadIframe = callParentNew("LoadIframe");
@@ -8985,8 +6727,8 @@ if (procflowSteps) {
       }, 500);
       ShowDimmer(false);
     } else {
-      let filePath = eLink.substring(0, eLink.lastIndexOf("\\\\") + 1);
-      let fileName = eLink.substring(eLink.lastIndexOf("\\\\") + 1);
+      let filePath = eLink.substring(0, eLink.lastIndexOf("\\") + 1);
+      let fileName = eLink.substring(eLink.lastIndexOf("\\") + 1);
       $.ajax({
         type: "POST",
         url: "../../WebService.asmx/LoadExportFileToScript",
@@ -9840,7 +7582,7 @@ if (procflowSteps) {
   formatEventDate(eventDateTime) {
     const safeDateTime = eventDateTime || "";
     const eventDate = safeDateTime
-      ? new Date(safeDateTime.replace(/(\\d{2})\\/(\\d{2})\\/(\\d{4})/, "$3-$2-$1"))
+      ? new Date(safeDateTime.replace(/(\d{2})\/(\d{2})\/(\d{4})/, "$3-$2-$1"))
       : null;
     // ✅ CRITICAL FIX
     if (!eventDate || isNaN(eventDate)) {
@@ -9905,7 +7647,7 @@ if (procflowSteps) {
   //         formatEventDate(eventDateTime) {
   // const safeDateTime = eventDateTime || '''';
   // const eventDate = safeDateTime
-  //     ? new Date(safeDateTime.replace(/(\\d{2})\\/(\\d{2})\\/(\\d{4})/, "$3-$2-$1"))
+  //     ? new Date(safeDateTime.replace(/(\d{2})\/(\d{2})\/(\d{4})/, "$3-$2-$1"))
   //     : null;
   //                 const today = new Date();
   //             const todayDateOnly = new Date(today.getFullYear(), today.getMonth(), today.getDate());
@@ -10036,8 +7778,8 @@ if (procflowSteps) {
         Object.keys(groupedData).forEach((timeframe) => {
           const safeTimeframe = String(timeframe || "Other");
           const sectionIdSuffix = safeTimeframe
-            .replace(/\\s+/g, "")
-            .replace(/[^\\w-]/g, "");
+            .replace(/\s+/g, "")
+            .replace(/[^\w-]/g, "");
           const existingAccordion = document.getElementById(
             `section-${sectionIdSuffix}`,
           );
@@ -11131,8 +8873,8 @@ if (!nextBtn) return;
   createAccordionForTimeframe(timeframe, tasks, existingAccordion) {
     const safeTimeframe = String(timeframe || "Other");
     const sectionIdSuffix = safeTimeframe
-      .replace(/\\s+/g, "")
-      .replace(/[^\\w-]/g, "");
+      .replace(/\s+/g, "")
+      .replace(/[^\w-]/g, "");
     const isToday = timeframe === "Today" ? ''style="display: none;"'' : "";
     const accHTML = `
                 <div class="accordion accordion-flush"  id="section-${sectionIdSuffix}">
@@ -12496,7 +10238,7 @@ function renderFiles(files, filepath) {
     .split(",")
     .map((file) => {
       const cleanFile = file.trim();
-      const fullPath = `${basePath}\\\\${cleanFile}`;
+      const fullPath = `${basePath}\\${cleanFile}`;
       return `
             <a href="javascript:void(0)"
             class="badge bg-light text-dark me-2 text-decoration-none iview-file"
@@ -12526,29 +10268,29 @@ function formatDate(dt) {
 }
 // function extractTaskId(text) {
 //     if (!text) return null;
-//     const match = text.match(/TASK-\\d+/i);
+//     const match = text.match(/TASK-\d+/i);
 //     return match ? match[0] : null;
 // }
 // function getTaskId(item) {
 //     // 1️⃣ First try hlink_params (best source)
 //     if (item.hlink_params) {
-//         const match = item.hlink_params.match(/taskid=([^\\\\^]+)/i);
+//         const match = item.hlink_params.match(/taskid=([^\\^]+)/i);
 //         if (match) return match[1];
 //     }
 //     // 2️⃣ Try displaytitle
 //     if (item.displaytitle) {
-//         const match = item.displaytitle.match(/TASK-\\d+/i);
+//         const match = item.displaytitle.match(/TASK-\d+/i);
 //         if (match) return match[0];
 //     }
 //     // 3️⃣ Try displaycontent
 //     if (item.displaycontent) {
-//         const match = item.displaycontent.match(/TASK-\\d+/i);
+//         const match = item.displaycontent.match(/TASK-\d+/i);
 //         if (match) return match[0];
 //     }
 //     return null;
 // }
 function getTaskId(item) {
-  const pattern = /\\b(?:TSK|TASK|TKT)-\\d+\\b|\\bTask ID-\\d+\\b/i;
+  const pattern = /\b(?:TSK|TASK|TKT)-\d+\b|\bTask ID-\d+\b/i;
   // 1️⃣ First try hlink_params
   if (item.hlink_params) {
     const match = item.hlink_params.match(pattern);
@@ -12877,1401 +10619,1469 @@ function showStepper() {
 //     }
 // }
 
-');
+')
+ON CONFLICT DO NOTHING;
 
-INSERT INTO {schema}.connectinfo (connectno, lastupdated, lastnumber, active) VALUES
-(1, E'2025-06-26 14:38:04.695526', 0, NULL),
-(1, E'2025-06-26 14:38:04.695526', 0, NULL),
-(2, E'2025-09-09 12:27:05.369117', 0, NULL),
-(3, E'2025-09-09 12:27:23.04198', 0, NULL),
-(4, E'2025-09-09 12:27:32.561818', 0, NULL),
-(5, E'2025-09-09 12:27:42.324696', 0, NULL),
-(6, E'2025-09-09 12:27:54.874658', 0, NULL),
-(7, E'2025-09-09 12:28:08.627102', 0, NULL),
-(8, E'2025-09-10 12:00:54.234382', 0, NULL),
-(9, E'2025-09-10 12:13:09.150133', 0, NULL),
-(10, E'2025-09-10 12:14:41.800977', 0, NULL),
-(11, E'2025-09-10 12:15:56.222836', 0, NULL),
-(12, E'2025-09-10 12:17:09.763012', 0, NULL),
-(13, E'2025-10-07 14:06:12.079312', 0, NULL),
-(14, E'2025-10-07 14:13:01.851738', 0, NULL),
-(15, E'2025-10-07 14:13:02.005829', 0, NULL),
-(16, E'2025-10-07 14:18:00.777675', 0, NULL),
-(17, E'2025-10-07 14:18:00.917174', 0, NULL),
-(18, E'2025-10-07 14:21:55.297905', 0, NULL),
-(19, E'2025-10-07 14:21:55.438105', 0, NULL),
-(20, E'2025-10-07 15:04:03.266815', 0, NULL),
-(21, E'2025-10-07 15:16:25.428411', 0, NULL),
-(22, E'2025-11-06 14:49:15.689588', 0, NULL),
-(23, E'2025-11-06 14:49:24.817986', 0, NULL),
-(24, E'2025-11-06 14:50:12.93987', 0, NULL),
-(110, E'2026-02-28 11:10:04.545931', 0, NULL),
-(111, E'2026-03-03 15:53:26.898905', 0, NULL),
-(25, E'2025-11-12 10:30:06.039278', 3, NULL),
-(26, E'2025-11-12 10:30:31.741358', 0, NULL),
-(27, E'2025-11-12 10:30:40.739098', 1, NULL),
-(28, E'2025-11-12 10:32:15.214898', 0, NULL),
-(29, E'2025-11-12 10:32:16.087527', 0, NULL),
-(30, E'2025-11-12 10:32:49.110157', 0, NULL),
-(112, E'2026-03-03 15:53:46.594492', 1, NULL),
-(31, E'2025-11-12 10:33:28.519151', 3, NULL),
-(113, E'2026-03-03 15:55:17.926056', 0, NULL),
-(114, E'2026-03-04 11:23:54.553677', 0, NULL),
-(32, E'2025-11-12 10:33:41.4274', 3, NULL),
-(33, E'2025-11-12 10:34:03.256687', 0, NULL),
-(34, E'2025-11-12 10:34:27.767162', 0, NULL),
-(35, E'2025-11-12 11:40:29.423355', 0, NULL),
-(36, E'2025-11-12 11:40:49.477589', 1, NULL),
-(37, E'2025-11-12 11:40:55.671516', 1, NULL),
-(38, E'2025-11-12 11:41:03.6707', 1, NULL),
-(39, E'2025-11-12 11:41:29.178224', 0, NULL),
-(40, E'2025-11-12 11:44:40.472343', 0, NULL),
-(41, E'2025-11-12 11:44:54.002968', 0, NULL),
-(42, E'2025-11-12 11:45:02.525117', 0, NULL),
-(43, E'2025-11-12 11:45:38.963575', 0, NULL),
-(44, E'2025-11-12 11:45:47.083556', 0, NULL),
-(45, E'2025-11-12 16:32:41.986852', 0, NULL),
-(46, E'2025-11-12 16:33:08.266348', 1, NULL),
-(47, E'2025-11-12 16:33:27.4577', 0, NULL),
-(48, E'2025-12-09 13:10:41.297436', 0, NULL),
-(49, E'2025-12-09 13:24:02.609023', 0, NULL),
-(50, E'2025-12-09 13:29:58.598215', 0, NULL),
-(51, E'2026-01-03 12:27:13.912466', 0, NULL),
-(52, E'2026-01-03 12:27:25.652735', 1, NULL),
-(53, E'2026-01-03 12:27:33.943242', 0, NULL),
-(54, E'2026-01-03 12:32:55.294079', 0, NULL),
-(55, E'2026-01-28 12:02:43.655431', 0, NULL),
-(56, E'2026-01-28 12:04:21.43423', 0, NULL),
-(57, E'2026-01-28 12:08:04.203624', 0, NULL),
-(58, E'2026-01-28 12:08:52.007495', 0, NULL),
-(59, E'2026-01-28 12:09:00.760193', 0, NULL),
-(60, E'2026-02-16 16:44:24.87895', 0, NULL),
-(61, E'2026-02-18 10:36:46.110805', 0, NULL),
-(62, E'2026-02-18 10:38:48.770321', 0, NULL),
-(129, E'2026-07-23 16:17:08.40442', 0, NULL),
-(63, E'2026-02-18 10:52:41.764079', 3, NULL),
-(130, E'2026-07-23 16:21:17.837246', 0, NULL),
-(115, E'2026-03-04 11:26:09.999547', 3, NULL),
-(64, E'2026-02-18 11:37:41.386273', 3, NULL),
-(65, E'2026-02-18 14:46:12.283244', 0, NULL),
-(116, E'2026-03-04 12:21:03.175245', 0, NULL),
-(117, E'2026-03-04 12:24:50.232653', 0, NULL),
-(66, E'2026-02-18 14:46:28.60994', 3, NULL),
-(67, E'2026-02-18 15:01:19.601016', 0, NULL),
-(68, E'2026-02-18 15:01:30.163742', 0, NULL),
-(69, E'2026-02-18 15:03:30.146019', 0, NULL),
-(70, E'2026-02-18 15:03:50.881309', 0, NULL),
-(71, E'2026-02-18 15:05:03.881166', 0, NULL),
-(72, E'2026-02-18 15:05:08.068782', 0, NULL),
-(73, E'2026-02-18 15:05:30.386102', 0, NULL),
-(118, E'2026-04-02 16:16:57.671549', 0, NULL),
-(119, E'2026-04-02 16:23:28.180633', 0, NULL),
-(74, E'2026-02-18 15:05:41.981575', 3, NULL),
-(75, E'2026-02-18 15:08:27.670393', 0, NULL),
-(120, E'2026-04-14 13:30:31.067248', 0, NULL),
-(121, E'2026-04-14 13:44:56.989427', 0, NULL),
-(76, E'2026-02-18 15:08:35.190011', 3, NULL),
-(77, E'2026-02-27 16:42:07.703671', 0, NULL),
-(78, E'2026-02-27 16:43:59.630572', 0, NULL),
-(79, E'2026-02-27 16:44:47.265025', 0, NULL),
-(80, E'2026-02-27 16:45:15.577425', 0, NULL),
-(81, E'2026-02-27 16:46:05.467741', 0, NULL),
-(82, E'2026-02-27 16:46:33.6372', 0, NULL),
-(83, E'2026-02-27 16:46:50.276322', 0, NULL),
-(84, E'2026-02-27 17:37:15.49939', 0, NULL),
-(85, E'2026-02-27 18:53:37.739265', 0, NULL),
-(86, E'2026-02-27 19:06:33.205045', 0, NULL),
-(87, E'2026-02-27 19:07:11.05247', 0, NULL),
-(88, E'2026-02-27 19:07:25.529802', 0, NULL),
-(89, E'2026-02-27 19:08:07.520869', 1, NULL),
-(90, E'2026-02-28 09:20:06.902254', 0, NULL),
-(91, E'2026-02-28 09:46:29.974482', 0, NULL),
-(92, E'2026-02-28 09:52:29.324077', 0, NULL),
-(93, E'2026-02-28 09:57:20.999261', 0, NULL),
-(94, E'2026-02-28 09:58:14.180048', 0, NULL),
-(95, E'2026-02-28 09:59:42.090161', 0, NULL),
-(96, E'2026-02-28 10:03:01.150251', 0, NULL),
-(97, E'2026-02-28 10:03:18.121598', 0, NULL),
-(98, E'2026-02-28 10:05:17.145455', 0, NULL),
-(99, E'2026-02-28 10:09:09.620401', 0, NULL),
-(100, E'2026-02-28 10:10:39.266826', 1, NULL),
-(101, E'2026-02-28 10:14:16.831181', 0, NULL),
-(102, E'2026-02-28 10:15:09.256303', 0, NULL),
-(103, E'2026-02-28 10:15:44.112471', 0, NULL),
-(104, E'2026-02-28 10:17:07.760667', 0, NULL),
-(105, E'2026-02-28 10:17:28.527746', 0, NULL),
-(106, E'2026-02-28 10:18:01.150244', 0, NULL),
-(107, E'2026-02-28 10:20:31.659891', 0, NULL),
-(108, E'2026-02-28 10:33:36.563524', 0, NULL),
-(109, E'2026-02-28 10:53:41.07779', 0, NULL),
-(122, E'2026-06-17 12:10:23.408521', 0, NULL),
-(131, E'2026-07-23 16:25:10.235839', 0, NULL),
-(132, E'2026-07-23 16:29:10.320635', 0, NULL),
-(123, E'2026-06-17 12:10:25.637267', 3, NULL),
-(124, E'2026-07-13 10:48:50.369846', 0, NULL),
-(125, E'2026-07-23 15:58:44.020959', 0, NULL),
-(133, E'2026-07-23 19:21:15.713747', 0, NULL),
-(134, E'2026-07-23 19:21:23.62809', 0, NULL),
-(135, E'2026-07-23 19:27:34.980131', 0, NULL),
-(126, E'2026-07-23 16:02:40.56245', 4, NULL),
-(127, E'2026-07-23 16:03:49.695381', 0, NULL),
-(128, E'2026-07-23 16:06:59.324221', 1, NULL),
-(136, E'2026-07-23 19:27:41.178784', 0, NULL),
-(137, E'2026-07-23 19:28:30.594473', 0, NULL),
-(138, E'2026-07-24 09:57:55.624596', 0, NULL),
-(139, E'2026-07-24 10:01:27.056052', 0, NULL),
-(140, E'2026-07-24 10:01:58.777387', 1, NULL),
-(141, E'2026-07-24 10:02:56.4625', 0, NULL),
-(142, E'2026-07-24 10:34:51.577713', 0, NULL),
-(143, E'2026-07-24 10:37:16.175529', 0, NULL),
-(144, E'2026-07-24 10:37:30.022225', 0, NULL),
-(145, E'2026-07-24 10:38:16.081024', 0, NULL),
-(146, E'2026-07-24 10:39:05.636551', 0, NULL),
-(147, E'2026-07-24 11:08:50.920017', 0, NULL),
-(148, E'2026-07-24 11:09:03.480695', 0, NULL),
-(149, E'2026-07-24 11:10:39.491542', 0, NULL),
-(150, E'2026-07-24 11:11:01.37129', 0, NULL),
-(151, E'2026-07-24 11:11:20.997287', 0, NULL),
-(152, E'2026-07-24 15:38:24.943943', 0, NULL),
-(153, E'2026-07-24 15:39:40.875136', 0, NULL),
-(154, E'2026-07-24 15:45:26.009097', 0, NULL),
-(155, E'2026-07-24 15:56:40.690584', 0, NULL),
-(156, E'2026-07-24 15:57:29.432521', 0, NULL),
-(157, E'2026-07-24 16:02:03.564454', 0, NULL),
-(158, E'2026-07-24 16:03:22.630456', 5, NULL),
-(159, E'2026-07-24 16:04:15.585728', 0, NULL),
-(160, E'2026-07-24 16:04:29.181372', 1, NULL),
-(161, E'2026-07-24 17:52:43.775648', 0, NULL),
-(162, E'2026-07-24 17:53:22.657865', 0, NULL),
-(163, E'2026-07-24 17:55:10.072455', 0, NULL),
-(164, E'2026-07-24 17:55:42.695654', 0, NULL),
-(165, E'2026-07-24 18:01:46.779492', 0, NULL),
-(166, E'2026-07-24 18:02:21.747074', 0, NULL),
-(167, E'2026-07-24 18:09:50.256146', 0, NULL),
-(168, E'2026-07-24 18:10:13.883414', 0, NULL),
-(169, E'2026-07-24 19:13:31.847705', 0, NULL),
-(170, E'2026-07-28 15:14:47.926153', 0, NULL),
-(171, E'2026-07-28 15:16:53.188746', 0, NULL),
-(172, E'2026-07-28 15:18:50.026224', 0, NULL),
-(173, E'2026-07-28 18:07:38.075607', 0, NULL),
-(174, E'2026-07-28 18:21:18.673767', 0, NULL),
-(175, E'2026-07-28 18:21:34.495777', 0, NULL),
-(176, E'2026-07-28 18:23:49.134379', 0, NULL);
+-- Seed: connectinfo (184 rows)
+INSERT INTO {schema}.connectinfo (connectno, lastupdated, lastnumber, active)
+VALUES
+(1, '2025-06-26 14:38:04.695526', 0, NULL),
+(1, '2025-06-26 14:38:04.695526', 0, NULL),
+(2, '2025-09-09 12:27:05.369117', 0, NULL),
+(3, '2025-09-09 12:27:23.04198', 0, NULL),
+(4, '2025-09-09 12:27:32.561818', 0, NULL),
+(5, '2025-09-09 12:27:42.324696', 0, NULL),
+(6, '2025-09-09 12:27:54.874658', 0, NULL),
+(7, '2025-09-09 12:28:08.627102', 0, NULL),
+(8, '2025-09-10 12:00:54.234382', 0, NULL),
+(9, '2025-09-10 12:13:09.150133', 0, NULL),
+(10, '2025-09-10 12:14:41.800977', 0, NULL),
+(11, '2025-09-10 12:15:56.222836', 0, NULL),
+(12, '2025-09-10 12:17:09.763012', 0, NULL),
+(13, '2025-10-07 14:06:12.079312', 0, NULL),
+(14, '2025-10-07 14:13:01.851738', 0, NULL),
+(15, '2025-10-07 14:13:02.005829', 0, NULL),
+(16, '2025-10-07 14:18:00.777675', 0, NULL),
+(17, '2025-10-07 14:18:00.917174', 0, NULL),
+(18, '2025-10-07 14:21:55.297905', 0, NULL),
+(19, '2025-10-07 14:21:55.438105', 0, NULL),
+(20, '2025-10-07 15:04:03.266815', 0, NULL),
+(21, '2025-10-07 15:16:25.428411', 0, NULL),
+(22, '2025-11-06 14:49:15.689588', 0, NULL),
+(23, '2025-11-06 14:49:24.817986', 0, NULL),
+(24, '2025-11-06 14:50:12.93987', 0, NULL),
+(110, '2026-02-28 11:10:04.545931', 0, NULL),
+(111, '2026-03-03 15:53:26.898905', 0, NULL),
+(25, '2025-11-12 10:30:06.039278', 3, NULL),
+(26, '2025-11-12 10:30:31.741358', 0, NULL),
+(27, '2025-11-12 10:30:40.739098', 1, NULL),
+(28, '2025-11-12 10:32:15.214898', 0, NULL),
+(29, '2025-11-12 10:32:16.087527', 0, NULL),
+(30, '2025-11-12 10:32:49.110157', 0, NULL),
+(112, '2026-03-03 15:53:46.594492', 1, NULL),
+(31, '2025-11-12 10:33:28.519151', 3, NULL),
+(113, '2026-03-03 15:55:17.926056', 0, NULL),
+(114, '2026-03-04 11:23:54.553677', 0, NULL),
+(32, '2025-11-12 10:33:41.4274', 3, NULL),
+(33, '2025-11-12 10:34:03.256687', 0, NULL),
+(34, '2025-11-12 10:34:27.767162', 0, NULL),
+(35, '2025-11-12 11:40:29.423355', 0, NULL),
+(36, '2025-11-12 11:40:49.477589', 1, NULL),
+(37, '2025-11-12 11:40:55.671516', 1, NULL),
+(38, '2025-11-12 11:41:03.6707', 1, NULL),
+(39, '2025-11-12 11:41:29.178224', 0, NULL),
+(40, '2025-11-12 11:44:40.472343', 0, NULL),
+(41, '2025-11-12 11:44:54.002968', 0, NULL),
+(42, '2025-11-12 11:45:02.525117', 0, NULL),
+(43, '2025-11-12 11:45:38.963575', 0, NULL),
+(44, '2025-11-12 11:45:47.083556', 0, NULL),
+(45, '2025-11-12 16:32:41.986852', 0, NULL),
+(46, '2025-11-12 16:33:08.266348', 1, NULL),
+(47, '2025-11-12 16:33:27.4577', 0, NULL),
+(48, '2025-12-09 13:10:41.297436', 0, NULL),
+(49, '2025-12-09 13:24:02.609023', 0, NULL),
+(50, '2025-12-09 13:29:58.598215', 0, NULL),
+(51, '2026-01-03 12:27:13.912466', 0, NULL),
+(52, '2026-01-03 12:27:25.652735', 1, NULL),
+(53, '2026-01-03 12:27:33.943242', 0, NULL),
+(54, '2026-01-03 12:32:55.294079', 0, NULL),
+(55, '2026-01-28 12:02:43.655431', 0, NULL),
+(56, '2026-01-28 12:04:21.43423', 0, NULL),
+(57, '2026-01-28 12:08:04.203624', 0, NULL),
+(58, '2026-01-28 12:08:52.007495', 0, NULL),
+(59, '2026-01-28 12:09:00.760193', 0, NULL),
+(60, '2026-02-16 16:44:24.87895', 0, NULL),
+(61, '2026-02-18 10:36:46.110805', 0, NULL),
+(62, '2026-02-18 10:38:48.770321', 0, NULL),
+(129, '2026-07-23 16:17:08.40442', 0, NULL),
+(63, '2026-02-18 10:52:41.764079', 3, NULL),
+(130, '2026-07-23 16:21:17.837246', 0, NULL),
+(115, '2026-03-04 11:26:09.999547', 3, NULL),
+(64, '2026-02-18 11:37:41.386273', 3, NULL),
+(65, '2026-02-18 14:46:12.283244', 0, NULL),
+(116, '2026-03-04 12:21:03.175245', 0, NULL),
+(117, '2026-03-04 12:24:50.232653', 0, NULL),
+(66, '2026-02-18 14:46:28.60994', 3, NULL),
+(67, '2026-02-18 15:01:19.601016', 0, NULL),
+(68, '2026-02-18 15:01:30.163742', 0, NULL),
+(69, '2026-02-18 15:03:30.146019', 0, NULL),
+(70, '2026-02-18 15:03:50.881309', 0, NULL),
+(71, '2026-02-18 15:05:03.881166', 0, NULL),
+(72, '2026-02-18 15:05:08.068782', 0, NULL),
+(73, '2026-02-18 15:05:30.386102', 0, NULL),
+(118, '2026-04-02 16:16:57.671549', 0, NULL),
+(119, '2026-04-02 16:23:28.180633', 0, NULL),
+(74, '2026-02-18 15:05:41.981575', 3, NULL),
+(75, '2026-02-18 15:08:27.670393', 0, NULL),
+(120, '2026-04-14 13:30:31.067248', 0, NULL),
+(121, '2026-04-14 13:44:56.989427', 0, NULL),
+(76, '2026-02-18 15:08:35.190011', 3, NULL),
+(77, '2026-02-27 16:42:07.703671', 0, NULL),
+(78, '2026-02-27 16:43:59.630572', 0, NULL),
+(79, '2026-02-27 16:44:47.265025', 0, NULL),
+(80, '2026-02-27 16:45:15.577425', 0, NULL),
+(81, '2026-02-27 16:46:05.467741', 0, NULL),
+(82, '2026-02-27 16:46:33.6372', 0, NULL),
+(83, '2026-02-27 16:46:50.276322', 0, NULL),
+(84, '2026-02-27 17:37:15.49939', 0, NULL),
+(85, '2026-02-27 18:53:37.739265', 0, NULL),
+(86, '2026-02-27 19:06:33.205045', 0, NULL),
+(87, '2026-02-27 19:07:11.05247', 0, NULL),
+(88, '2026-02-27 19:07:25.529802', 0, NULL),
+(89, '2026-02-27 19:08:07.520869', 1, NULL),
+(90, '2026-02-28 09:20:06.902254', 0, NULL),
+(91, '2026-02-28 09:46:29.974482', 0, NULL),
+(92, '2026-02-28 09:52:29.324077', 0, NULL),
+(93, '2026-02-28 09:57:20.999261', 0, NULL),
+(94, '2026-02-28 09:58:14.180048', 0, NULL),
+(95, '2026-02-28 09:59:42.090161', 0, NULL),
+(96, '2026-02-28 10:03:01.150251', 0, NULL),
+(97, '2026-02-28 10:03:18.121598', 0, NULL),
+(98, '2026-02-28 10:05:17.145455', 0, NULL),
+(99, '2026-02-28 10:09:09.620401', 0, NULL),
+(100, '2026-02-28 10:10:39.266826', 1, NULL),
+(101, '2026-02-28 10:14:16.831181', 0, NULL),
+(102, '2026-02-28 10:15:09.256303', 0, NULL),
+(103, '2026-02-28 10:15:44.112471', 0, NULL),
+(104, '2026-02-28 10:17:07.760667', 0, NULL),
+(105, '2026-02-28 10:17:28.527746', 0, NULL),
+(106, '2026-02-28 10:18:01.150244', 0, NULL),
+(107, '2026-02-28 10:20:31.659891', 0, NULL),
+(108, '2026-02-28 10:33:36.563524', 0, NULL),
+(109, '2026-02-28 10:53:41.07779', 0, NULL),
+(122, '2026-06-17 12:10:23.408521', 0, NULL),
+(131, '2026-07-23 16:25:10.235839', 0, NULL),
+(132, '2026-07-23 16:29:10.320635', 0, NULL),
+(123, '2026-06-17 12:10:25.637267', 3, NULL),
+(124, '2026-07-13 10:48:50.369846', 0, NULL),
+(125, '2026-07-23 15:58:44.020959', 0, NULL),
+(133, '2026-07-23 19:21:15.713747', 0, NULL),
+(134, '2026-07-23 19:21:23.62809', 0, NULL),
+(135, '2026-07-23 19:27:34.980131', 0, NULL),
+(126, '2026-07-23 16:02:40.56245', 4, NULL),
+(127, '2026-07-23 16:03:49.695381', 0, NULL),
+(128, '2026-07-23 16:06:59.324221', 1, NULL),
+(136, '2026-07-23 19:27:41.178784', 0, NULL),
+(137, '2026-07-23 19:28:30.594473', 0, NULL),
+(138, '2026-07-24 09:57:55.624596', 0, NULL),
+(139, '2026-07-24 10:01:27.056052', 0, NULL),
+(140, '2026-07-24 10:01:58.777387', 1, NULL),
+(141, '2026-07-24 10:02:56.4625', 0, NULL),
+(142, '2026-07-24 10:34:51.577713', 0, NULL),
+(143, '2026-07-24 10:37:16.175529', 0, NULL),
+(144, '2026-07-24 10:37:30.022225', 0, NULL),
+(145, '2026-07-24 10:38:16.081024', 0, NULL),
+(146, '2026-07-24 10:39:05.636551', 0, NULL),
+(147, '2026-07-24 11:08:50.920017', 0, NULL),
+(148, '2026-07-24 11:09:03.480695', 0, NULL),
+(149, '2026-07-24 11:10:39.491542', 0, NULL),
+(150, '2026-07-24 11:11:01.37129', 0, NULL),
+(151, '2026-07-24 11:11:20.997287', 0, NULL),
+(152, '2026-07-24 15:38:24.943943', 0, NULL),
+(153, '2026-07-24 15:39:40.875136', 0, NULL),
+(154, '2026-07-24 15:45:26.009097', 0, NULL),
+(155, '2026-07-24 15:56:40.690584', 0, NULL),
+(156, '2026-07-24 15:57:29.432521', 0, NULL),
+(157, '2026-07-24 16:02:03.564454', 0, NULL),
+(158, '2026-07-24 16:03:22.630456', 5, NULL),
+(159, '2026-07-24 16:04:15.585728', 0, NULL),
+(160, '2026-07-24 16:04:29.181372', 1, NULL),
+(161, '2026-07-24 17:52:43.775648', 0, NULL),
+(162, '2026-07-24 17:53:22.657865', 0, NULL),
+(163, '2026-07-24 17:55:10.072455', 0, NULL),
+(164, '2026-07-24 17:55:42.695654', 0, NULL),
+(165, '2026-07-24 18:01:46.779492', 0, NULL),
+(166, '2026-07-24 18:02:21.747074', 0, NULL),
+(167, '2026-07-24 18:09:50.256146', 0, NULL),
+(168, '2026-07-24 18:10:13.883414', 0, NULL),
+(169, '2026-07-24 19:13:31.847705', 0, NULL),
+(170, '2026-07-28 15:14:47.926153', 0, NULL),
+(171, '2026-07-28 15:16:53.188746', 0, NULL),
+(172, '2026-07-28 15:18:50.026224', 0, NULL),
+(173, '2026-07-28 18:07:38.075607', 0, NULL),
+(174, '2026-07-28 18:21:18.673767', 0, NULL),
+(175, '2026-07-28 18:21:34.495777', 0, NULL),
+(176, '2026-07-28 18:23:49.134379', 0, NULL),
+(177, '2026-08-03 10:36:06.564746', 0, NULL),
+(178, '2026-08-03 11:14:40.811144', 0, NULL),
+(179, '2026-08-03 11:14:41.592912', 0, NULL),
+(180, '2026-08-03 11:19:49.514596', 0, NULL),
+(181, '2026-08-03 11:25:59.397783', 1, NULL),
+(182, '2026-08-03 11:26:23.885864', 0, NULL),
+(183, '2026-08-03 11:29:14.226107', 0, NULL)
+ON CONFLICT DO NOTHING;
 
-INSERT INTO {schema}.customtypes (customtypesid, cancel, sourceid, mapname, username, modifiedon, createdby, createdon, wkid, app_level, app_desc, app_slevel, cancelremarks, wfroles, typename, datatype, width, deci, namecheck, replacechar, fcharcheck, validchk, modeofentry, cvalues, defaultvalue, sql_editor_details, exp_editor_expression, exp_editor_validateexpression, readonly, chide, cpattern, cmask, cregularexpress, spldatatype) VALUES
-(1065440000000, E'F', 0, NULL, E'admin', E'2020-10-30 11:50:42', E'admin', E'2020-09-15 17:31:04', NULL, 1, 1, NULL, NULL, NULL, E'Random Number', E'Numeric', 10, 0.000, E'ADD', E'Random Number', E'T', E'T', E'Accept', E'', E'', E'', E'', E'', E'F', E'F', E'', E'', E'', NULL),
-(1055660000007, E'F', 0, NULL, E'admin', E'2020-09-12 13:37:11', E'admin', E'2020-09-12 09:39:26', NULL, 1, 1, NULL, NULL, NULL, E'Date', E'Date/Time', 10, 0.000, E'ADD', E'Date', E'T', E'T', E'Accept', E'', E'', E'', E'Date()', E'', E'', E'', E'', E'', E'', NULL),
-(1056880000000, E'F', 0, NULL, E'admin', E'2020-09-14 14:57:46', E'admin', E'2020-09-14 14:57:46', NULL, 1, 1, NULL, NULL, NULL, E'Short Text', E'Character', 10, 0.000, E'ADD', E'Short Text', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1055660000009, E'F', 0, NULL, E'admin', E'2020-09-15 11:27:42', E'admin', E'2020-09-12 09:42:14', NULL, 1, 1, NULL, NULL, NULL, E'Auto Generate', E'Character', 20, 0.000, E'ADD', E'Auto Generate', E'T', E'T', E'AutoGenerate', E'', E'', E'', E'', E'', E'T', E'', E'', E'', E'', NULL),
-(1055660000003, E'F', 0, NULL, E'admin', E'2020-09-15 14:23:29', E'admin', E'2020-09-12 09:37:34', NULL, 1, 1, NULL, NULL, NULL, E'HTML Text', E'Text', 4000, 0.000, E'ADD', E'HTML Text', E'T', E'T', E'Accept', E'', E'', E'', E'', E'', E'', E'', E'', E'', E'', NULL),
-(1055660000002, E'F', 0, NULL, E'admin', E'2020-09-15 14:23:55', E'admin', E'2020-09-12 09:37:09', NULL, 1, 1, NULL, NULL, NULL, E'Rich Text', E'Text', 4000, 0.000, E'ADD', E'Rich Text', E'T', E'T', E'Accept', E'', E'', E'', E'', E'', E'', E'', E'', E'', E'', NULL),
-(1055660000004, E'F', 0, NULL, E'admin', E'2020-09-15 14:24:09', E'admin', E'2020-09-12 09:38:05', NULL, 1, 1, NULL, NULL, NULL, E'Whole Number', E'Numeric', 10, 0.000, E'ADD', E'Whole Number', E'T', E'T', E'Accept', E'', E'', E'', E'', E'', E'', E'', E'', E'', E'', NULL),
-(1055660000000, E'F', 0, NULL, E'admin', E'2020-09-15 14:24:39', E'admin', E'2020-09-12 09:36:21', NULL, 1, 1, NULL, NULL, NULL, E'Simple Text', E'Character', 50, 0.000, E'ADD', E'Simple Text', E'T', E'T', E'Accept', E'', E'', E'', E'', E'', E'', E'', E'', E'', E'', NULL),
-(1055660000008, E'F', 0, NULL, E'admin', E'2020-09-15 14:24:53', E'admin', E'2020-09-12 09:39:45', NULL, 1, 1, NULL, NULL, NULL, E'Time', E'Character', 10, 0.000, E'ADD', E'Time', E'T', E'T', E'Accept', E'', E'', E'', E'', E'', E'', E'', E'', E'', E'', NULL),
-(1055660000006, E'F', 0, NULL, E'admin', E'2020-09-15 14:25:08', E'admin', E'2020-09-12 09:38:56', NULL, 1, 1, NULL, NULL, NULL, E'Currency', E'Numeric', 10, 2.000, E'ADD', E'Currency', E'T', E'T', E'Accept', E'', E'', E'', E'', E'', E'', E'', E'', E'', E'', NULL),
-(1055660000005, E'F', 0, NULL, E'admin', E'2020-09-15 15:17:38', E'admin', E'2020-09-12 09:38:31', NULL, 1, 1, NULL, NULL, NULL, E'Decimal Number', E'Numeric', 10, 2.000, E'ADD', E'Decimal Number', E'T', E'T', E'Accept', E'', E'', E'', E'', E'', E'', E'', E'', E'', E'', NULL),
-(1065550000000, E'F', 0, NULL, E'admin', E'2020-09-15 17:31:30', E'admin', E'2020-09-15 17:31:30', NULL, 1, 1, NULL, NULL, NULL, E'Email', E'Character', 50, 0.000, E'ADD', E'Email', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1065660000000, E'F', 0, NULL, E'admin', E'2020-09-15 17:32:07', E'admin', E'2020-09-15 17:32:07', NULL, 1, 1, NULL, NULL, NULL, E'URL', E'Character', 100, 0.000, E'ADD', E'URL', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1065880000000, E'F', 0, NULL, E'admin', E'2020-09-15 17:32:55', E'admin', E'2020-09-15 17:32:55', NULL, 1, 1, NULL, NULL, NULL, E'Password', E'Character', 15, 0.000, E'ADD', E'Password', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1065990000000, E'F', 0, NULL, E'admin', E'2020-09-15 17:33:55', E'admin', E'2020-09-15 17:33:55', NULL, 1, 1, NULL, NULL, NULL, E'Mobile Number', E'Numeric', 10, 0.000, E'ADD', E'Mobile Number', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1066010000000, E'F', 0, NULL, E'admin', E'2020-09-15 17:34:16', E'admin', E'2020-09-15 17:34:16', NULL, 1, 1, NULL, NULL, NULL, E'Phone Number', E'Numeric', 10, 0.000, E'ADD', E'Phone Number', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1066110000000, E'F', 0, NULL, E'admin', E'2020-09-15 17:34:36', E'admin', E'2020-09-15 17:34:36', NULL, 1, 1, NULL, NULL, NULL, E'Pin Code', E'Numeric', 6, 0.000, E'ADD', E'Pin Code', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1066220000000, E'F', 0, NULL, E'admin', E'2020-09-15 17:34:58', E'admin', E'2020-09-15 17:34:58', NULL, 1, 1, NULL, NULL, NULL, E'Zip Code', E'Numeric', 6, 0.000, E'ADD', E'Zip Code', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1065770000000, E'F', 0, NULL, E'admin', E'2020-09-16 10:11:07', E'admin', E'2020-09-15 17:32:28', NULL, 1, 1, NULL, NULL, NULL, E'IP Address', E'Character', 100, 0.000, E'ADD', E'IP Address', E'T', E'T', E'Accept', E'', E'', E'', E'', E'', E'F', E'F', E'', E'', E'', NULL),
-(1100220000000, E'F', 0, NULL, E'admin', E'2020-09-30 10:44:32', E'admin', E'2020-09-30 10:44:32', NULL, 1, 1, NULL, NULL, NULL, E'Table', E'Character', 2000, 0.000, E'ADD', E'Table', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1078330000000, E'F', 0, NULL, E'admin', E'2020-09-30 14:34:24', E'admin', E'2020-09-25 10:50:28', NULL, 1, 1, NULL, NULL, NULL, E'DropDown', E'Character', 20, 0.000, E'ADD', E'DropDown', E'T', E'T', E'Select From Form', E'', E'', E'', E'', E'', E'F', E'F', E'', E'', E'', NULL),
-(1139550000000, E'F', 0, NULL, E'admin', E'2020-10-21 17:12:41', E'admin', E'2020-10-21 17:12:41', NULL, 1, 1, NULL, NULL, NULL, E'Expression Editor', E'Character', 300, 0.000, E'ADD', E'Expression Editor', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1139440000000, E'F', 0, NULL, E'admin', E'2020-10-21 17:13:09', E'admin', E'2020-10-21 17:08:31', NULL, 1, 1, NULL, NULL, NULL, E'SQL Editor', E'Character', 2000, 0.000, E'ADD', E'SQL Editor', E'T', E'T', E'Accept', E'', E'', E'', E'', E'', E'F', E'F', E'', E'', E'', NULL),
-(1200660000000, E'F', 0, NULL, E'admin', E'2020-11-24 15:18:20', E'admin', E'2020-11-24 15:18:20', NULL, 1, 1, NULL, NULL, NULL, E'Image', E'Image', 50, 0.000, E'ADD', E'Image', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1215880000000, E'F', 0, NULL, E'admin', E'2020-12-02 12:15:06', E'admin', E'2020-12-01 13:09:13', NULL, 1, 1, NULL, NULL, NULL, E'RadioGroup', E'Character', 50, 0.000, E'ADD', E'RadioGroup', E'T', E'T', E'Select From Form', E'', E'', E'', E'', E'', E'F', E'F', E'', E'', E'', NULL),
-(1215770000000, E'F', 0, NULL, E'admin', E'2020-12-01 13:35:40', E'admin', E'2020-12-01 13:08:45', NULL, 1, 1, NULL, NULL, NULL, E'Check box', E'Character', 20, 0.000, E'ADD', E'Check box', E'T', E'T', E'Accept', E'', E'', E'', E'', E'', E'F', E'F', E'', E'', E'', NULL),
-(1215660000000, E'F', 0, NULL, E'admin', E'2020-12-02 12:14:54', E'admin', E'2020-12-01 13:08:19', NULL, 1, 1, NULL, NULL, NULL, E'CheckList', E'Character', 50, 0.000, E'ADD', E'CheckList', E'T', E'T', E'Select From Form', E'', E'', E'', E'', E'', E'F', E'F', E'', E'', E'', NULL),
-(1245880000000, E'F', 0, NULL, E'admin', E'2020-12-09 15:29:42', E'admin', E'2020-12-09 15:29:42', NULL, 1, 1, NULL, NULL, NULL, E'Multi Select', E'Character', 200, 0.000, E'ADD', E'Multi Select', E'T', E'T', E'Select From Form', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1055660000001, E'F', 0, NULL, E'admin', E'2020-09-15 10:58:45', E'admin', E'2020-09-12 09:36:46', NULL, 1, 1, NULL, NULL, NULL, E'Large Text', E'Text', 4000, 0.000, E'ADD', E'Large Text', E'T', E'T', E'Accept', E'', E'', E'', E'', E'', E'', E'', E'', E'', E'', NULL),
-(1058990000006, E'F', 0, NULL, E'admin', E'2022-07-04 12:59:55', E'admin', E'2022-07-04 12:59:55', NULL, 1, 1, NULL, NULL, NULL, E'Address', E'Character', 1000, 0.000, E'ADD', E'Address', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1058990000005, E'F', 0, NULL, E'admin', E'2022-07-04 12:59:38', E'admin', E'2022-07-04 12:59:38', NULL, 1, 1, NULL, NULL, NULL, E'Boolean', E'Character', 10, 0.000, E'ADD', E'Boolean', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1058990000004, E'F', 0, NULL, E'admin', E'2022-07-04 12:59:13', E'admin', E'2022-07-04 12:59:13', NULL, 1, 1, NULL, NULL, NULL, E'Date Range', E'Character', 500, 0.000, E'ADD', E'Date Range', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1058990000003, E'F', 0, NULL, E'admin', E'2022-07-04 12:59:03', E'admin', E'2022-07-04 12:59:03', NULL, 1, 1, NULL, NULL, NULL, E'File upload field', E'Character', 250, 0.000, E'ADD', E'File upload field', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1058990000002, E'F', 0, NULL, E'admin', E'2022-07-04 12:58:51', E'admin', E'2022-07-04 12:58:51', NULL, 1, 1, NULL, NULL, NULL, E'Number range', E'Character', 500, 0.000, E'ADD', E'Number range', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1058990000001, E'F', 0, NULL, E'admin', E'2022-07-04 12:58:39', E'admin', E'2022-07-04 12:58:39', NULL, 1, 1, NULL, NULL, NULL, E'Time Range', E'Character', 500, 0.000, E'ADD', E'Time Range', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL),
-(1058990000000, E'F', 0, NULL, E'admin', E'2022-07-04 12:58:25', E'admin', E'2022-07-04 12:58:25', NULL, 1, 1, NULL, NULL, NULL, E'Website', E'Character', 250, 0.000, E'ADD', E'Website', E'T', E'T', E'Accept', NULL, NULL, NULL, NULL, NULL, E'F', E'F', NULL, NULL, NULL, NULL);
+-- Seed: connections (0 rows)
 
-INSERT INTO {schema}.dual (lval) VALUES
-(E'dummy');
+-- Seed: customtypes (36 rows)
+INSERT INTO {schema}.customtypes (customtypesid, cancel, sourceid, mapname, username, modifiedon, createdby, createdon, wkid, app_level, app_desc, app_slevel, cancelremarks, wfroles, typename, datatype, width, deci, namecheck, replacechar, fcharcheck, validchk, modeofentry, cvalues, defaultvalue, sql_editor_details, exp_editor_expression, exp_editor_validateexpression, readonly, chide, cpattern, cmask, cregularexpress, spldatatype)
+VALUES
+(1065440000000, 'F', 0, NULL, 'admin', '2020-10-30 11:50:42', 'admin', '2020-09-15 17:31:04', NULL, 1, 1, NULL, NULL, NULL, 'Random Number', 'Numeric', 10, 0.000, 'ADD', 'Random Number', 'T', 'T', 'Accept', '', '', '', '', '', 'F', 'F', '', '', '', NULL),
+(1055660000007, 'F', 0, NULL, 'admin', '2020-09-12 13:37:11', 'admin', '2020-09-12 09:39:26', NULL, 1, 1, NULL, NULL, NULL, 'Date', 'Date/Time', 10, 0.000, 'ADD', 'Date', 'T', 'T', 'Accept', '', '', '', 'Date()', '', '', '', '', '', '', NULL),
+(1056880000000, 'F', 0, NULL, 'admin', '2020-09-14 14:57:46', 'admin', '2020-09-14 14:57:46', NULL, 1, 1, NULL, NULL, NULL, 'Short Text', 'Character', 10, 0.000, 'ADD', 'Short Text', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1055660000009, 'F', 0, NULL, 'admin', '2020-09-15 11:27:42', 'admin', '2020-09-12 09:42:14', NULL, 1, 1, NULL, NULL, NULL, 'Auto Generate', 'Character', 20, 0.000, 'ADD', 'Auto Generate', 'T', 'T', 'AutoGenerate', '', '', '', '', '', 'T', '', '', '', '', NULL),
+(1055660000003, 'F', 0, NULL, 'admin', '2020-09-15 14:23:29', 'admin', '2020-09-12 09:37:34', NULL, 1, 1, NULL, NULL, NULL, 'HTML Text', 'Text', 4000, 0.000, 'ADD', 'HTML Text', 'T', 'T', 'Accept', '', '', '', '', '', '', '', '', '', '', NULL),
+(1055660000002, 'F', 0, NULL, 'admin', '2020-09-15 14:23:55', 'admin', '2020-09-12 09:37:09', NULL, 1, 1, NULL, NULL, NULL, 'Rich Text', 'Text', 4000, 0.000, 'ADD', 'Rich Text', 'T', 'T', 'Accept', '', '', '', '', '', '', '', '', '', '', NULL),
+(1055660000004, 'F', 0, NULL, 'admin', '2020-09-15 14:24:09', 'admin', '2020-09-12 09:38:05', NULL, 1, 1, NULL, NULL, NULL, 'Whole Number', 'Numeric', 10, 0.000, 'ADD', 'Whole Number', 'T', 'T', 'Accept', '', '', '', '', '', '', '', '', '', '', NULL),
+(1055660000000, 'F', 0, NULL, 'admin', '2020-09-15 14:24:39', 'admin', '2020-09-12 09:36:21', NULL, 1, 1, NULL, NULL, NULL, 'Simple Text', 'Character', 50, 0.000, 'ADD', 'Simple Text', 'T', 'T', 'Accept', '', '', '', '', '', '', '', '', '', '', NULL),
+(1055660000008, 'F', 0, NULL, 'admin', '2020-09-15 14:24:53', 'admin', '2020-09-12 09:39:45', NULL, 1, 1, NULL, NULL, NULL, 'Time', 'Character', 10, 0.000, 'ADD', 'Time', 'T', 'T', 'Accept', '', '', '', '', '', '', '', '', '', '', NULL),
+(1055660000006, 'F', 0, NULL, 'admin', '2020-09-15 14:25:08', 'admin', '2020-09-12 09:38:56', NULL, 1, 1, NULL, NULL, NULL, 'Currency', 'Numeric', 10, 2.000, 'ADD', 'Currency', 'T', 'T', 'Accept', '', '', '', '', '', '', '', '', '', '', NULL),
+(1055660000005, 'F', 0, NULL, 'admin', '2020-09-15 15:17:38', 'admin', '2020-09-12 09:38:31', NULL, 1, 1, NULL, NULL, NULL, 'Decimal Number', 'Numeric', 10, 2.000, 'ADD', 'Decimal Number', 'T', 'T', 'Accept', '', '', '', '', '', '', '', '', '', '', NULL),
+(1065550000000, 'F', 0, NULL, 'admin', '2020-09-15 17:31:30', 'admin', '2020-09-15 17:31:30', NULL, 1, 1, NULL, NULL, NULL, 'Email', 'Character', 50, 0.000, 'ADD', 'Email', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1065660000000, 'F', 0, NULL, 'admin', '2020-09-15 17:32:07', 'admin', '2020-09-15 17:32:07', NULL, 1, 1, NULL, NULL, NULL, 'URL', 'Character', 100, 0.000, 'ADD', 'URL', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1065880000000, 'F', 0, NULL, 'admin', '2020-09-15 17:32:55', 'admin', '2020-09-15 17:32:55', NULL, 1, 1, NULL, NULL, NULL, 'Password', 'Character', 15, 0.000, 'ADD', 'Password', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1065990000000, 'F', 0, NULL, 'admin', '2020-09-15 17:33:55', 'admin', '2020-09-15 17:33:55', NULL, 1, 1, NULL, NULL, NULL, 'Mobile Number', 'Numeric', 10, 0.000, 'ADD', 'Mobile Number', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1066010000000, 'F', 0, NULL, 'admin', '2020-09-15 17:34:16', 'admin', '2020-09-15 17:34:16', NULL, 1, 1, NULL, NULL, NULL, 'Phone Number', 'Numeric', 10, 0.000, 'ADD', 'Phone Number', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1066110000000, 'F', 0, NULL, 'admin', '2020-09-15 17:34:36', 'admin', '2020-09-15 17:34:36', NULL, 1, 1, NULL, NULL, NULL, 'Pin Code', 'Numeric', 6, 0.000, 'ADD', 'Pin Code', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1066220000000, 'F', 0, NULL, 'admin', '2020-09-15 17:34:58', 'admin', '2020-09-15 17:34:58', NULL, 1, 1, NULL, NULL, NULL, 'Zip Code', 'Numeric', 6, 0.000, 'ADD', 'Zip Code', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1065770000000, 'F', 0, NULL, 'admin', '2020-09-16 10:11:07', 'admin', '2020-09-15 17:32:28', NULL, 1, 1, NULL, NULL, NULL, 'IP Address', 'Character', 100, 0.000, 'ADD', 'IP Address', 'T', 'T', 'Accept', '', '', '', '', '', 'F', 'F', '', '', '', NULL),
+(1100220000000, 'F', 0, NULL, 'admin', '2020-09-30 10:44:32', 'admin', '2020-09-30 10:44:32', NULL, 1, 1, NULL, NULL, NULL, 'Table', 'Character', 2000, 0.000, 'ADD', 'Table', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1078330000000, 'F', 0, NULL, 'admin', '2020-09-30 14:34:24', 'admin', '2020-09-25 10:50:28', NULL, 1, 1, NULL, NULL, NULL, 'DropDown', 'Character', 20, 0.000, 'ADD', 'DropDown', 'T', 'T', 'Select From Form', '', '', '', '', '', 'F', 'F', '', '', '', NULL),
+(1139550000000, 'F', 0, NULL, 'admin', '2020-10-21 17:12:41', 'admin', '2020-10-21 17:12:41', NULL, 1, 1, NULL, NULL, NULL, 'Expression Editor', 'Character', 300, 0.000, 'ADD', 'Expression Editor', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1139440000000, 'F', 0, NULL, 'admin', '2020-10-21 17:13:09', 'admin', '2020-10-21 17:08:31', NULL, 1, 1, NULL, NULL, NULL, 'SQL Editor', 'Character', 2000, 0.000, 'ADD', 'SQL Editor', 'T', 'T', 'Accept', '', '', '', '', '', 'F', 'F', '', '', '', NULL),
+(1200660000000, 'F', 0, NULL, 'admin', '2020-11-24 15:18:20', 'admin', '2020-11-24 15:18:20', NULL, 1, 1, NULL, NULL, NULL, 'Image', 'Image', 50, 0.000, 'ADD', 'Image', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1215880000000, 'F', 0, NULL, 'admin', '2020-12-02 12:15:06', 'admin', '2020-12-01 13:09:13', NULL, 1, 1, NULL, NULL, NULL, 'RadioGroup', 'Character', 50, 0.000, 'ADD', 'RadioGroup', 'T', 'T', 'Select From Form', '', '', '', '', '', 'F', 'F', '', '', '', NULL),
+(1215770000000, 'F', 0, NULL, 'admin', '2020-12-01 13:35:40', 'admin', '2020-12-01 13:08:45', NULL, 1, 1, NULL, NULL, NULL, 'Check box', 'Character', 20, 0.000, 'ADD', 'Check box', 'T', 'T', 'Accept', '', '', '', '', '', 'F', 'F', '', '', '', NULL),
+(1215660000000, 'F', 0, NULL, 'admin', '2020-12-02 12:14:54', 'admin', '2020-12-01 13:08:19', NULL, 1, 1, NULL, NULL, NULL, 'CheckList', 'Character', 50, 0.000, 'ADD', 'CheckList', 'T', 'T', 'Select From Form', '', '', '', '', '', 'F', 'F', '', '', '', NULL),
+(1245880000000, 'F', 0, NULL, 'admin', '2020-12-09 15:29:42', 'admin', '2020-12-09 15:29:42', NULL, 1, 1, NULL, NULL, NULL, 'Multi Select', 'Character', 200, 0.000, 'ADD', 'Multi Select', 'T', 'T', 'Select From Form', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1055660000001, 'F', 0, NULL, 'admin', '2020-09-15 10:58:45', 'admin', '2020-09-12 09:36:46', NULL, 1, 1, NULL, NULL, NULL, 'Large Text', 'Text', 4000, 0.000, 'ADD', 'Large Text', 'T', 'T', 'Accept', '', '', '', '', '', '', '', '', '', '', NULL),
+(1058990000006, 'F', 0, NULL, 'admin', '2022-07-04 12:59:55', 'admin', '2022-07-04 12:59:55', NULL, 1, 1, NULL, NULL, NULL, 'Address', 'Character', 1000, 0.000, 'ADD', 'Address', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1058990000005, 'F', 0, NULL, 'admin', '2022-07-04 12:59:38', 'admin', '2022-07-04 12:59:38', NULL, 1, 1, NULL, NULL, NULL, 'Boolean', 'Character', 10, 0.000, 'ADD', 'Boolean', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1058990000004, 'F', 0, NULL, 'admin', '2022-07-04 12:59:13', 'admin', '2022-07-04 12:59:13', NULL, 1, 1, NULL, NULL, NULL, 'Date Range', 'Character', 500, 0.000, 'ADD', 'Date Range', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1058990000003, 'F', 0, NULL, 'admin', '2022-07-04 12:59:03', 'admin', '2022-07-04 12:59:03', NULL, 1, 1, NULL, NULL, NULL, 'File upload field', 'Character', 250, 0.000, 'ADD', 'File upload field', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1058990000002, 'F', 0, NULL, 'admin', '2022-07-04 12:58:51', 'admin', '2022-07-04 12:58:51', NULL, 1, 1, NULL, NULL, NULL, 'Number range', 'Character', 500, 0.000, 'ADD', 'Number range', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1058990000001, 'F', 0, NULL, 'admin', '2022-07-04 12:58:39', 'admin', '2022-07-04 12:58:39', NULL, 1, 1, NULL, NULL, NULL, 'Time Range', 'Character', 500, 0.000, 'ADD', 'Time Range', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL),
+(1058990000000, 'F', 0, NULL, 'admin', '2022-07-04 12:58:25', 'admin', '2022-07-04 12:58:25', NULL, 1, 1, NULL, NULL, NULL, 'Website', 'Character', 250, 0.000, 'ADD', 'Website', 'T', 'T', 'Accept', NULL, NULL, NULL, NULL, NULL, 'F', 'F', NULL, NULL, NULL, NULL)
+ON CONFLICT DO NOTHING;
 
-INSERT INTO {schema}.executeapidef (executeapidefid, cancel, sourceid, mapname, username, modifiedon, createdby, createdon, wkid, app_level, app_desc, app_slevel, cancelremarks, wfroles, apicategory, apiresponsetype, apiresponseformat, execapidefname, execapimethod, execapiurl, execapiparameterstring, execapiheaderstring, execapirequeststring, execapibodyparamstring, execapiauthstring, execapibasedon, stype, execapiform, execapitransid, execapifilterstring, execapilprintformnames, execapiformattachments, execapiiview, execapiiviewname, execapiiparams, sql_editor_execapisqltext, apitype, apitypecnd, isdropdown) VALUES
-(1886660000000, E'F', 0, NULL, E'admin', E'2024-01-10 14:40:09', E'admin', E'2024-01-10 14:40:09', NULL, 1, 1, NULL, NULL, NULL, E'NA', E'Axpert', E'JSON', E'PeriodicNotification', E'Post', E'NA', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'General', 3, NULL),
-(1416550000000, E'F', 0, NULL, E'admin', E'2024-08-01 15:47:39', E'admin', E'2023-10-27 08:26:19', NULL, 1, 1, NULL, NULL, NULL, E'SQL', E'Axpert', E'JSON', E'Text_Field_Intelligence', E'Post', NULL, E'', E'', E'{"_parameters":[{"getsqldata":{"axpapp":"defschema","sqlname":"Text_Field_Intelligence","isdropdown":"F","trace":"false"},"defschema":{
+-- Seed: dsignconfig (0 rows)
+
+-- Seed: dsignconfigdtl (0 rows)
+
+-- Seed: dual (1 rows)
+INSERT INTO {schema}.dual (lval)
+VALUES
+('dummy')
+ON CONFLICT DO NOTHING;
+
+-- Seed: dwb_iviewscripts (0 rows)
+
+-- Seed: dwb_publishprops (0 rows)
+
+-- Seed: emaildef (0 rows)
+
+-- Seed: emaildetails (0 rows)
+
+-- Seed: emailexceptiondetails (0 rows)
+
+-- Seed: executeapidef (2 rows)
+INSERT INTO {schema}.executeapidef (executeapidefid, cancel, sourceid, mapname, username, modifiedon, createdby, createdon, wkid, app_level, app_desc, app_slevel, cancelremarks, wfroles, apicategory, apiresponsetype, apiresponseformat, execapidefname, execapimethod, execapiurl, execapiparameterstring, execapiheaderstring, execapirequeststring, execapibodyparamstring, execapiauthstring, execapibasedon, stype, execapiform, execapitransid, execapifilterstring, execapilprintformnames, execapiformattachments, execapiiview, execapiiviewname, execapiiparams, sql_editor_execapisqltext, apitype, apitypecnd, isdropdown)
+VALUES
+(1886660000000, 'F', 0, NULL, 'admin', '2024-01-10 14:40:09', 'admin', '2024-01-10 14:40:09', NULL, 1, 1, NULL, NULL, NULL, 'NA', 'Axpert', 'JSON', 'PeriodicNotification', 'Post', 'NA', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'General', 3, NULL),
+(1416550000000, 'F', 0, NULL, 'admin', '2024-08-01 15:47:39', 'admin', '2023-10-27 08:26:19', NULL, 1, 1, NULL, NULL, NULL, 'SQL', 'Axpert', 'JSON', 'Text_Field_Intelligence', 'Post', NULL, '', '', '{"_parameters":[{"getsqldata":{"axpapp":"defschema","sqlname":"Text_Field_Intelligence","isdropdown":"F","trace":"false"},"defschema":{
   "type": "db",
   "structurl": "",
   "db": "Postgre",
   "driver": "dbx",
   "version": "",
   "dbcon": "172.16.0.135",
-  "dbuser": "defschema\\\\goldendump11",
+  "dbuser": "defschema\\goldendump11",
   "pwd": "",
   "dataurl": ""
-},"sqlparams":{"txttransid":""}}]}', E'', E'', E'', E'', E'', E'', E'', E'', E'', E'', E'', E'', E'', E'General', 3, NULL);
+},"sqlparams":{"txttransid":""}}]}', '', '', '', '', '', '', '', '', '', '', '', '', '', 'General', 3, NULL)
+ON CONFLICT DO NOTHING;
 
-INSERT INTO {schema}.fast_print_paper_size (psize, pheight, pwidth) VALUES
-(E'Custom input', 0.00, 0.00),
-(E'Letter', 431.80, 279.40),
-(E'A5', 210.00, 148.00),
-(E'Letter', 356.00, 216.00),
-(E'Letter', 279.40, 215.90),
-(E'A4', 297.00, 210.00),
-(E'Letter', 267.00, 184.00),
-(E'Custom input', 0.00, 0.00),
-(E'Letter', 431.80, 279.40),
-(E'A5', 210.00, 148.00),
-(E'Letter', 356.00, 216.00),
-(E'Letter', 279.40, 215.90),
-(E'A4', 297.00, 210.00),
-(E'Letter', 267.00, 184.00);
+-- Seed: fast_print_paper_size (14 rows)
+INSERT INTO {schema}.fast_print_paper_size (psize, pheight, pwidth)
+VALUES
+('Custom input', 0.00, 0.00),
+('Letter', 431.80, 279.40),
+('A5', 210.00, 148.00),
+('Letter', 356.00, 216.00),
+('Letter', 279.40, 215.90),
+('A4', 297.00, 210.00),
+('Letter', 267.00, 184.00),
+('Custom input', 0.00, 0.00),
+('Letter', 431.80, 279.40),
+('A5', 210.00, 148.00),
+('Letter', 356.00, 216.00),
+('Letter', 279.40, 215.90),
+('A4', 297.00, 210.00),
+('Letter', 267.00, 184.00)
+ON CONFLICT DO NOTHING;
 
-INSERT INTO {schema}.htmlsections (htmlsectionsid, cancel, sourceid, mapname, username, modifiedon, createdby, createdon, wkid, app_level, app_desc, app_slevel, cancelremarks, wfroles, pageno, caption, template, axpfile_hpimages, axpfilepath_hpimages, addtomenu, isacoretrans, params, menuposition, menulist) VALUES
-(1015880000000, E'F', 0, NULL, E'admin', E'2026-07-24 18:02:21', E'admin', E'2026-07-24 16:03:22', NULL, 1, 1, NULL, NULL, NULL, E'1784889372733', E'Inbox', NULL, NULL, E'D:\\qabiz\\Axpert11.4Base\\AxpertWeb\\metapost114\\HTMLPages\\images\\*', NULL, E'No', NULL, E'Default', NULL),
-(1012660000000, E'F', 0, NULL, E'admin', E'2026-07-28 18:23:49', E'admin', E'2026-07-23 16:02:39', NULL, 1, 1, NULL, NULL, NULL, E'1784802774665', E'Axi Inbox', NULL, NULL, E'D:\\qabiz\\Axpert11.4Base\\AxpertWeb\\metapost114\\HTMLPages\\images\\*', NULL, E'No', NULL, E'Default', NULL);
+-- Seed: fillgriddef (0 rows)
 
-INSERT INTO {schema}.iviewbuttons (iname, button_name, caption, hint, type, img, "position", flat, sname, bcontainer, action, btask, bdef, cat, bparent, tlhw, font, down, ptype, bcolor, bfile, balign, ordno) VALUES
-(E'ad___red', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___red', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___red', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___red', E'btn4', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___red', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad___red', E'x__head', E'Rule Engine Definition', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad___erc', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___erc', E'btn2', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___erc', E'x__head', E'Connected data', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 3),
-(E'ad___nwa', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___nwa', E'btn2', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___nwa', E'x__head', E'News and announcements', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 3),
-(E'axpcards', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, E'act1', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axpcards', E'btn2', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axpcards', E'x__head', E'Cards', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 3),
-(E'ad___tbd', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, E'act1', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___tbd', E'btn2', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___tbd', E'x__head', E'Table field Descriptors', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 3),
-(E'axlangs', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, E'act1', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axlangs', E'btn2', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axlangs', E'x__head', E'Axpert languages', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 3),
-(E'ad___pth', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___pth', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___pth', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___pth', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___pth', E'x__head', E'PEG Task Histroy', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'emaildef', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'emaildef', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'emaildef', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'emaildef', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'emaildef', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'emaildef', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'emaildef', E'x__head', E'Email definitions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,136', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'emaildef', E'btn10', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newdef', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'ivconfdt', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ivconfdt', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ivconfdt', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ivconfdt', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ivconfdt', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ivconfdt', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ivconfdt', E'x__head', E'Configuration Property List', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,221', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'ivconfdt', E'btn12', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newprops', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'dop_list', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'dop_list', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'dop_list', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'dop_list', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'dop_list', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'dop_list', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'dop_list', E'x__head', E'Developer Options List', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,184', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'dop_list', E'btn10', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newdo', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'ad_lngst', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad_lngst', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad_lngst', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad_lngst', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad_lngst', E'x__head', E'Axpert languages upload status', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'publsdtl', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'publsdtl', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'publsdtl', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'publsdtl', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'publsdtl', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'publsdtl', E'x__head', E'Publish listing details', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,174', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'publist', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'publist', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'publist', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'publist', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'publist', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'publist', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,640,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'publist', E'x__head', E'Publish listing', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,114', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'publist', E'btn10', E'Add server', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'addserver', NULL, NULL, E'btn', E'btnPanel', E'0,80,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'publist', E'btn11', E'List servers', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'listservers', NULL, NULL, E'btn', E'btnPanel', E'0,160,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 9),
-(E'publist', E'btn12', E'Publish now', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'pubtosr', NULL, NULL, E'btn', E'btnPanel', E'0,240,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 10),
-(E'pservers', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'pservers', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'pservers', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'pservers', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'pservers', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'pservers', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'pservers', E'x__head', E'Servers configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,174', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'pservers', E'btn10', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newser', NULL, NULL, E'btn', E'btnPanel', E'0,80,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'jobtsk', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'jobtsk', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'jobtsk', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'jobtsk', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'jobtsk', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'jobtsk', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'jobtsk', E'x__head', E'Axpert Jobs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,97', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'jobtsk', E'btn10', E'newjob', E'newjob', NULL, NULL, NULL, E'False', NULL, NULL, E'newjob', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'jobcdtl', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'jobcdtl', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'jobcdtl', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'jobcdtl', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'jobcdtl', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'jobcdtl', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'jobcdtl', E'x__head', E'Job console detail', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,146', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'hplist', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'hplist', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'hplist', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'hplist', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'hplist', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'hplist', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'hplist', E'x__head', E'HTML Pages', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,100', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'hplist', E'btn11', E'New', NULL, NULL, NULL, NULL, E'True', NULL, NULL, E'newpage', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'exapidef', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'exapidef', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'exapidef', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'exapidef', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'exapidef', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'exapidef', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'exapidef', E'x__head', E'API Plugins', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,94', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'exapidef', E'btn10', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newdef', NULL, NULL, E'btn', E'btnPanel', E'0,80,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'axvars', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axvars', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axvars', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axvars', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axvars', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,640,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axvars', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,720,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axvars', E'x__head', E'Application Variables', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,173', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axvars', E'btn10', E'Add Constant', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'nconst', NULL, NULL, E'btn', E'btnPanel', E'0,80,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'axvars', E'btn11', E'Add Variable', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'nvar', NULL, NULL, E'btn', E'btnPanel', E'0,160,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 9),
-(E'axvars', E'btn12', E'Application Params', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'appvar', NULL, NULL, E'btn', E'btnPanel', E'0,240,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 10),
-(E'axvars', E'btn13', E'Get from DB', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'getdb', NULL, NULL, E'btn', E'btnPanel', E'0,320,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 11),
-(E'axjobs', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axjobs', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axjobs', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axjobs', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axjobs', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axjobs', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axjobs', E'x__head', E'Jobs console', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,102', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axjobs', E'btn11', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newjob', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'aximpdef', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'aximpdef', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'aximpdef', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'aximpdef', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'aximpdef', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'aximpdef', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'aximpdef', E'x__head', E'Import definitions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,147', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'aximpdef', E'btn10', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newdef', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'appvars', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'appvars', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'appvars', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'appvars', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'appvars', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'appvars', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'appvars', E'x__head', E'Application variables/params', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,240', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'appvars', E'btn11', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newvar', NULL, NULL, E'btn', E'btnPanel', E'0,80,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'adi_td', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'adi_td', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'adi_td', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'adi_td', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'adi_td', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'adi_td', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'adi_td', E'x__head', E'Table Descriptior list', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,170', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'adi_td', E'btn10', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'add_td', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'ad__qls', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__qls', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__qls', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__qls', E'btn4', E'Outbound queue', E'Outbound queue', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__qls', E'btn5', E'Outbound queue', E'Outbound queue', NULL, NULL, E'Left', E'true', NULL, NULL, E'act1', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad__qls', E'btn6', E'Inbound queue', E'Inbound queue', NULL, NULL, E'Left', E'true', NULL, NULL, E'act3', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ad__qls', E'btn7', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 7),
-(E'ad__qls', E'x__head', E'Queue listing', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 8),
-(E'ad___ual', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___ual', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___ual', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___ual', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___ual', E'x__head', E'User configurations', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad__qlog', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__qlog', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__qlog', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__qlog', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__qlog', E'x__head', E'Queue data log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad_pgv2', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad_pgv2', E'btn2', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad_pgv2', E'btn3', E'Notifications', E'Notifications', NULL, NULL, E'Left', E'true', NULL, NULL, E'act1', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad_pgv2', E'btn4', E'Process cards', E'Process cards', NULL, NULL, E'Left', E'true', NULL, NULL, E'act2', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad_pgv2', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad_pgv2', E'x__head', E'Process listing', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad__prcd', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__prcd', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__prcd', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__prcd', E'btn4', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__prcd', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad__prcd', E'x__head', E'Process cards', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad__pgnt', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__pgnt', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__pgnt', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__pgnt', E'btn4', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__pgnt', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad__pgnt', E'x__head', E'PEG Notifications', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad__pgal', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__pgal', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__pgal', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__pgal', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__pgal', E'x__head', E'Active tasks', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad__papi', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__papi', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__papi', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__papi', E'btn4', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__papi', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad__papi', E'x__head', E'Publish Axpert API', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad___ugu', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___ugu', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___ugu', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___ugu', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___ugu', E'x__head', E'Users belong to an user group', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad___oqm', E'btn1', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___oqm', E'btn2', E'HTML', E'HTML', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___oqm', E'btn3', E'JSON', E'JSON', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___oqm', E'btn4', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, E'act1', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___oqm', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad___oqm', E'x__head', E'Outbound queue mapping', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad___ntn', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___ntn', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___ntn', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___ntn', E'btn4', E'Form Notification', E'Form Notification', NULL, NULL, E'Left', E'true', NULL, NULL, E'act1', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___ntn', E'btn5', E'Periodic notification', E'Periodic notification', NULL, NULL, E'Left', E'true', NULL, NULL, E'act3', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad___ntn', E'btn6', E'PEG notificaiton', E'PEG notificaiton', NULL, NULL, E'Left', E'true', NULL, NULL, E'act2', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ad___ntn', E'btn7', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 7),
-(E'ad___ntn', E'x__head', E'Notifications', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 8),
-(E'ad___apt', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___apt', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___apt', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___apt', E'btn4', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___apt', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad___apt', E'x__head', E'Auto prints', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad_implg', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad_implg', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad_implg', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad_implg', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad_implg', E'x__head', E'Import data log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad__ugp', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__ugp', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__ugp', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__ugp', E'btn4', E'New User Groups', E'New User Groups', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__ugp', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad__ugp', E'x__head', E'User Groups', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad_txalg', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad_txalg', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad_txalg', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad_txalg', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad_txalg', E'x__head', E'Transaction audit log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad__alog', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__alog', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__alog', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__alog', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__alog', E'x__head', E'Audit log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad___cfd', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___cfd', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___cfd', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___cfd', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___cfd', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad___cfd', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ad___cfd', E'x__head', E'Custom Fields', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,113', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'ad___acs', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___acs', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___acs', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___acs', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___acs', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad___acs', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ad___acs', E'x__head', E'Custom Forms', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,115', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'emlexcp', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'emlexcp', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'emlexcp', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'emlexcp', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'emlexcp', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'emlexcp', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'emlexcp', E'x__head', E'Email exceptions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,138', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'prnfail', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'prnfail', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'prnfail', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'prnfail', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'prnfail', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'prnfail', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'prnfail', E'x__head', E'AxPrint errors', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,116', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'printlog', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'printlog', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'printlog', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'printlog', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'printlog', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'printlog', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'printlog', E'x__head', E'AxPrint log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,92', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'thint', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'thint', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'thint', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'thint', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'thint', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'thint', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'thint', E'x__head', E'Transaction Hint', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,135', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'thint', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'thint', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'smslog', E'btn1', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'smslog', E'btn2', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'smslog', E'btn3', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'smslog', E'btn4', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'smslog', E'btn5', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'smslog', E'btn6', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'smslog', E'x__head', E'SMS Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,69', E'__,,,', NULL, NULL, NULL, NULL, E'none', 7),
-(E'response', E'x__head', E'Responsibilities', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,128', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 1),
-(E'response', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'response', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'loview1', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,200,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'loview1', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,440,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'loview1', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,520,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'loview1', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,600,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'loview1', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,680,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'loview1', E'x__head', E'List of Values', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,109', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'loview1', E'btn12', E'New', E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,280,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 7),
-(E'loview1', E'btn13', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,360,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'loview1', E'btn15', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'loview1', E'btn36', E'Import Excel', NULL, NULL, E'limport.bmp', E'Left', E'True', NULL, NULL, E'xcel', NULL, NULL, E'btn', E'btnPanel', E'0,101,25,99', E',,,', E'False', NULL, NULL, NULL, NULL, 10),
-(E'loview1', E'btn37', E'Import CSV', NULL, NULL, E'limport.bmp', E'Left', E'True', NULL, NULL, E'import', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,101', E',,,', E'False', NULL, NULL, NULL, NULL, 11),
-(E'ivhelpto', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ivhelpto', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ivhelpto', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ivhelpto', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ivhelpto', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ivhelpto', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ivhelpto', E'x__head', E'Help Documents', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,132', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'ivhelpto', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'itimtk', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'itimtk', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'itimtk', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'itimtk', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'itimtk', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'itimtk', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'itimtk', E'x__head', E'Time Taken Analysis', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,169', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'inmemdb', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'inmemdb', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'inmemdb', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'inmemdb', E'btn10', E'Clear cache', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'deletekey', NULL, NULL, E'btn', E'btnPanel', E'0,240,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 4),
-(E'inmemdb', E'btn1', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'inmemdb', E'btn3', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'inmemdb', E'btn7', NULL, E'Params', NULL, E'Params.bmp', E'Left', E'True', NULL, NULL, NULL, E'params', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 7),
-(E'imobc', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'imobc', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'imobc', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'imobc', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'imobc', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'imobc', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'imobc', E'x__head', E'Mobile Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,170', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'imobc', E'btn11', E'New', E'New', NULL, E'new.bmp', E'Left', E'False', NULL, NULL, NULL, E'new', NULL, E'btn', E'btnPanel', E'0,560,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'imobc', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'ikywd', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ikywd', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ikywd', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ikywd', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ikywd', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ikywd', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ikywd', E'x__head', E'Keyword Template', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,154', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'ikywd', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'ikywd', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'idsco', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'idsco', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'idsco', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'idsco', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'idsco', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'idsco', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'idsco', E'x__head', E'DSign Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,163', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'idsco', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'idsco', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'iaxpscon', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'iaxpscon', E'x__head', E'Axpstruct Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,195', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 2),
-(E'iaxpscon', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'iaxpscon', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'iaxpscon', E'btn12', E'Add Property', NULL, NULL, NULL, NULL, E'False', NULL, NULL, NULL, NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 5),
-(E'iaxpscon', E'btn13', E'Add Properties', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'configpt', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 6),
-(E'iaxex', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'iaxex', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'iaxex', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'iaxex', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'iaxex', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'iaxex', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'iaxex', E'x__head', E'Application Exceptions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,185', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'esmsco', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'esmsco', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'esmsco', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'esmsco', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'esmsco', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'esmsco', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'esmsco', E'x__head', E'Email/SMS Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,204', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'esmsco', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'esmsco', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'emaillog', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'emaillog', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'emaillog', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'emaillog', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'emaillog', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'emaillog', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'emaillog', E'x__head', E'Email Logs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,87', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'dmlscrpt', E'btn1', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'dmlscrpt', E'btn2', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'dmlscrpt', E'btn3', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'dmlscrpt', E'btn4', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'dmlscrpt', E'btn5', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'dmlscrpt', E'btn6', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'dmlscrpt', E'x__head', E'Script Runner', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,106', E'__,,,', NULL, NULL, NULL, NULL, E'none', 7),
-(E'dmlscrpt', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'dmlscrpt', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'cerrm', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'cerrm', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'cerrm', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'cerrm', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'cerrm', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'cerrm', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'cerrm', E'x__head', E'Custom Error Messages', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,190', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'cerrm', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 8),
-(E'cerrm', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 9),
-(E'axusracc', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axusracc', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axusracc', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axusracc', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axusracc', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axusracc', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axusracc', E'x__head', E'User Access Report', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,157', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axroles', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axroles', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axroles', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axroles', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axroles', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axroles', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axroles', E'x__head', E'User Roles', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,87', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axroles', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'axroles', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'axpfinhs', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axpfinhs', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axpfinhs', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axpfinhs', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axpfinhs', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axpfinhs', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axpfinhs', E'x__head', E'Import History', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,119', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axnxtlst', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axnxtlst', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axnxtlst', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axnxtlst', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axnxtlst', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axnxtlst', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axnxtlst', E'x__head', E'Intelliview Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,203', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axnxtlst', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'axnxtlst', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'aximplog', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'aximplog', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'aximplog', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'aximplog', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'aximplog', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'aximplog', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'aximplog', E'x__head', E'AxImport jobs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,117', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'aximpfrc', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'aximpfrc', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'aximpfrc', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'aximpfrc', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'aximpfrc', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'aximpfrc', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'aximpfrc', E'x__head', E'AxImport failed records', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,194', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axfinyrs', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axfinyrs', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axfinyrs', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axfinyrs', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axfinyrs', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axfinyrs', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axfinyrs', E'x__head', E'Years', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,46', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axfinyrs', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'axfinyrs', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'axemllog', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axemllog', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axemllog', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axemllog', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axemllog', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axemllog', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axemllog', E'x__head', E'Email Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,79', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axchtdtl', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axchtdtl', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axchtdtl', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axchtdtl', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axchtdtl', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axchtdtl', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axchtdtl', E'x__head', E'Dashboard Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,203', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axchtdtl', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'axchtdtl', E'btn12', E'New', E'New', NULL, NULL, E'Left', E'False', NULL, NULL, NULL, E'new', NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 9),
-(E'axapilog', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axapilog', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axapilog', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axapilog', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axapilog', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axapilog', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axapilog', E'x__head', E'AxAPI Jobs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,93', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'auditlog', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'auditlog', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'auditlog', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'auditlog', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'auditlog', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'auditlog', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'auditlog', E'x__head', E'Audit Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,78', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'applogsm', E'btn2', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'applogsm', E'btn1', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'applogsm', E'btn3', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'applogsm', E'btn4', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'applogsm', E'btn5', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'applogsm', E'btn6', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'applogsm', E'x__head', E'Application Usage Statistics', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,213', E'__,,,', NULL, NULL, NULL, NULL, E'none', 7),
-(E'adxoutlo', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1);
+-- Seed: financialyear (0 rows)
 
-INSERT INTO {schema}.iviewbuttons (iname, button_name, caption, hint, type, img, "position", flat, sname, bcontainer, action, btask, bdef, cat, bparent, tlhw, font, down, ptype, bcolor, bfile, balign, ordno) VALUES
-(E'adxoutlo', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'adxoutlo', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'adxoutlo', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'adxoutlo', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'adxoutlo', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'adxoutlo', E'x__head', E'ADX Outbound Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,153', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'adxinlog', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'adxinlog', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'adxinlog', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'adxinlog', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'adxinlog', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'adxinlog', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'adxinlog', E'x__head', E'ADX Inbound Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,141', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'adxconfv', E'btn1', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'adxconfv', E'btn2', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'adxconfv', E'btn3', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'adxconfv', E'btn4', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'adxconfv', E'btn5', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'adxconfv', E'btn6', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'adxconfv', E'x__head', E'ADX Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,143', E'__,,,', NULL, NULL, NULL, NULL, E'none', 7),
-(E'adxconfv', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'adxconfv', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'ad___red', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___red', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___red', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___red', E'btn4', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___red', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad___red', E'x__head', E'Rule Engine Definition', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad___erc', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___erc', E'btn2', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___erc', E'x__head', E'Connected data', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 3),
-(E'ad___nwa', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___nwa', E'btn2', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___nwa', E'x__head', E'News and announcements', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 3),
-(E'axpcards', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, E'act1', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axpcards', E'btn2', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axpcards', E'x__head', E'Cards', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 3),
-(E'ad___tbd', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, E'act1', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___tbd', E'btn2', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___tbd', E'x__head', E'Table field Descriptors', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 3),
-(E'axlangs', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, E'act1', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axlangs', E'btn2', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axlangs', E'x__head', E'Axpert languages', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 3),
-(E'ad___pth', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___pth', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___pth', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___pth', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___pth', E'x__head', E'PEG Task Histroy', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'emaildef', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'emaildef', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'emaildef', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'emaildef', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'emaildef', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'emaildef', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'emaildef', E'x__head', E'Email definitions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,136', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'emaildef', E'btn10', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newdef', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'ivconfdt', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ivconfdt', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ivconfdt', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ivconfdt', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ivconfdt', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ivconfdt', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ivconfdt', E'x__head', E'Configuration Property List', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,221', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'ivconfdt', E'btn12', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newprops', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'dop_list', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'dop_list', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'dop_list', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'dop_list', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'dop_list', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'dop_list', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'dop_list', E'x__head', E'Developer Options List', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,184', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'dop_list', E'btn10', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newdo', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'ad_lngst', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad_lngst', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad_lngst', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad_lngst', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad_lngst', E'x__head', E'Axpert languages upload status', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'publsdtl', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'publsdtl', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'publsdtl', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'publsdtl', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'publsdtl', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'publsdtl', E'x__head', E'Publish listing details', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,174', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'publist', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'publist', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'publist', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'publist', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'publist', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'publist', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,640,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'publist', E'x__head', E'Publish listing', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,114', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'publist', E'btn10', E'Add server', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'addserver', NULL, NULL, E'btn', E'btnPanel', E'0,80,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'publist', E'btn11', E'List servers', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'listservers', NULL, NULL, E'btn', E'btnPanel', E'0,160,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 9),
-(E'publist', E'btn12', E'Publish now', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'pubtosr', NULL, NULL, E'btn', E'btnPanel', E'0,240,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 10),
-(E'pservers', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'pservers', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'pservers', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'pservers', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'pservers', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'pservers', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'pservers', E'x__head', E'Servers configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,174', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'pservers', E'btn10', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newser', NULL, NULL, E'btn', E'btnPanel', E'0,80,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'jobtsk', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'jobtsk', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'jobtsk', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'jobtsk', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'jobtsk', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'jobtsk', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'jobtsk', E'x__head', E'Axpert Jobs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,97', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'jobtsk', E'btn10', E'newjob', E'newjob', NULL, NULL, NULL, E'False', NULL, NULL, E'newjob', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'jobcdtl', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'jobcdtl', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'jobcdtl', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'jobcdtl', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'jobcdtl', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'jobcdtl', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'jobcdtl', E'x__head', E'Job console detail', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,146', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'hplist', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'hplist', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'hplist', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'hplist', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'hplist', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'hplist', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'hplist', E'x__head', E'HTML Pages', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,100', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'hplist', E'btn11', E'New', NULL, NULL, NULL, NULL, E'True', NULL, NULL, E'newpage', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'exapidef', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'exapidef', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'exapidef', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'exapidef', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'exapidef', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'exapidef', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'exapidef', E'x__head', E'API Plugins', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,94', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'exapidef', E'btn10', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newdef', NULL, NULL, E'btn', E'btnPanel', E'0,80,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'axvars', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axvars', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axvars', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axvars', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axvars', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,640,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axvars', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,720,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axvars', E'x__head', E'Application Variables', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,173', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axvars', E'btn10', E'Add Constant', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'nconst', NULL, NULL, E'btn', E'btnPanel', E'0,80,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'axvars', E'btn11', E'Add Variable', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'nvar', NULL, NULL, E'btn', E'btnPanel', E'0,160,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 9),
-(E'axvars', E'btn12', E'Application Params', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'appvar', NULL, NULL, E'btn', E'btnPanel', E'0,240,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 10),
-(E'axvars', E'btn13', E'Get from DB', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'getdb', NULL, NULL, E'btn', E'btnPanel', E'0,320,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 11),
-(E'axjobs', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axjobs', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axjobs', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axjobs', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axjobs', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axjobs', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axjobs', E'x__head', E'Jobs console', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,102', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axjobs', E'btn11', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newjob', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'aximpdef', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'aximpdef', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'aximpdef', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'aximpdef', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'aximpdef', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'aximpdef', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'aximpdef', E'x__head', E'Import definitions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,147', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'aximpdef', E'btn10', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newdef', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'appvars', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'appvars', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'appvars', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'appvars', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'appvars', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'appvars', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'appvars', E'x__head', E'Application variables/params', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,240', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'appvars', E'btn11', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'newvar', NULL, NULL, E'btn', E'btnPanel', E'0,80,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'adi_td', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'adi_td', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'adi_td', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'adi_td', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'adi_td', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'adi_td', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'adi_td', E'x__head', E'Table Descriptior list', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,170', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'adi_td', E'btn10', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'add_td', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'ad__qls', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__qls', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__qls', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__qls', E'btn4', E'Outbound queue', E'Outbound queue', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__qls', E'btn5', E'Outbound queue', E'Outbound queue', NULL, NULL, E'Left', E'true', NULL, NULL, E'act1', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad__qls', E'btn6', E'Inbound queue', E'Inbound queue', NULL, NULL, E'Left', E'true', NULL, NULL, E'act3', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ad__qls', E'btn7', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 7),
-(E'ad__qls', E'x__head', E'Queue listing', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 8),
-(E'ad___ual', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___ual', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___ual', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___ual', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___ual', E'x__head', E'User configurations', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad__qlog', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__qlog', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__qlog', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__qlog', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__qlog', E'x__head', E'Queue data log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad_pgv2', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad_pgv2', E'btn2', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad_pgv2', E'btn3', E'Notifications', E'Notifications', NULL, NULL, E'Left', E'true', NULL, NULL, E'act1', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad_pgv2', E'btn4', E'Process cards', E'Process cards', NULL, NULL, E'Left', E'true', NULL, NULL, E'act2', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad_pgv2', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad_pgv2', E'x__head', E'Process listing', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad__prcd', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__prcd', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__prcd', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__prcd', E'btn4', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__prcd', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad__prcd', E'x__head', E'Process cards', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad__pgnt', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__pgnt', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__pgnt', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__pgnt', E'btn4', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__pgnt', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad__pgnt', E'x__head', E'PEG Notifications', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad__pgal', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__pgal', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__pgal', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__pgal', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__pgal', E'x__head', E'Active tasks', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad__papi', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__papi', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__papi', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__papi', E'btn4', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__papi', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad__papi', E'x__head', E'Publish Axpert API', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad___ugu', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___ugu', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___ugu', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___ugu', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___ugu', E'x__head', E'Users belong to an user group', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad___oqm', E'btn1', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___oqm', E'btn2', E'HTML', E'HTML', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___oqm', E'btn3', E'JSON', E'JSON', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___oqm', E'btn4', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, E'act1', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___oqm', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad___oqm', E'x__head', E'Outbound queue mapping', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad___ntn', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___ntn', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___ntn', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___ntn', E'btn4', E'Form Notification', E'Form Notification', NULL, NULL, E'Left', E'true', NULL, NULL, E'act1', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___ntn', E'btn5', E'Periodic notification', E'Periodic notification', NULL, NULL, E'Left', E'true', NULL, NULL, E'act3', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad___ntn', E'btn6', E'PEG notificaiton', E'PEG notificaiton', NULL, NULL, E'Left', E'true', NULL, NULL, E'act2', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ad___ntn', E'btn7', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 7),
-(E'ad___ntn', E'x__head', E'Notifications', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 8),
-(E'ad___apt', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___apt', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___apt', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___apt', E'btn4', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___apt', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad___apt', E'x__head', E'Auto prints', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad_implg', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad_implg', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad_implg', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad_implg', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad_implg', E'x__head', E'Import data log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad__ugp', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__ugp', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__ugp', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__ugp', E'btn4', E'New User Groups', E'New User Groups', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__ugp', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad__ugp', E'x__head', E'User Groups', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad_txalg', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad_txalg', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad_txalg', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad_txalg', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad_txalg', E'x__head', E'Transaction audit log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad__alog', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__alog', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__alog', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__alog', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad__alog', E'x__head', E'Audit log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad___cfd', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___cfd', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___cfd', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___cfd', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___cfd', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad___cfd', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ad___cfd', E'x__head', E'Custom Fields', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,113', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'ad___acs', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___acs', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___acs', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___acs', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___acs', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad___acs', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ad___acs', E'x__head', E'Custom Forms', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,115', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'emlexcp', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'emlexcp', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'emlexcp', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'emlexcp', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'emlexcp', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'emlexcp', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'emlexcp', E'x__head', E'Email exceptions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,138', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'prnfail', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'prnfail', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'prnfail', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'prnfail', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'prnfail', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'prnfail', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'prnfail', E'x__head', E'AxPrint errors', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,116', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'printlog', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'printlog', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'printlog', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'printlog', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'printlog', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'printlog', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'printlog', E'x__head', E'AxPrint log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,92', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'thint', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'thint', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'thint', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'thint', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'thint', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'thint', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'thint', E'x__head', E'Transaction Hint', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,135', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'thint', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'thint', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'smslog', E'btn1', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'smslog', E'btn2', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'smslog', E'btn3', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'smslog', E'btn4', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'smslog', E'btn5', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'smslog', E'btn6', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'smslog', E'x__head', E'SMS Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,69', E'__,,,', NULL, NULL, NULL, NULL, E'none', 7),
-(E'response', E'x__head', E'Responsibilities', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,128', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 1),
-(E'response', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'response', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'loview1', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,200,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'loview1', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,440,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'loview1', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,520,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'loview1', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,600,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'loview1', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,680,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'loview1', E'x__head', E'List of Values', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,109', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'loview1', E'btn12', E'New', E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,280,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 7),
-(E'loview1', E'btn13', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,360,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'loview1', E'btn15', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'loview1', E'btn36', E'Import Excel', NULL, NULL, E'limport.bmp', E'Left', E'True', NULL, NULL, E'xcel', NULL, NULL, E'btn', E'btnPanel', E'0,101,25,99', E',,,', E'False', NULL, NULL, NULL, NULL, 10),
-(E'loview1', E'btn37', E'Import CSV', NULL, NULL, E'limport.bmp', E'Left', E'True', NULL, NULL, E'import', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,101', E',,,', E'False', NULL, NULL, NULL, NULL, 11),
-(E'ivhelpto', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ivhelpto', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ivhelpto', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ivhelpto', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ivhelpto', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ivhelpto', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ivhelpto', E'x__head', E'Help Documents', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,132', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'ivhelpto', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'itimtk', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'itimtk', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'itimtk', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'itimtk', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'itimtk', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'itimtk', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'itimtk', E'x__head', E'Time Taken Analysis', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,169', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'inmemdb', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'inmemdb', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'inmemdb', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'inmemdb', E'btn10', E'Clear cache', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'deletekey', NULL, NULL, E'btn', E'btnPanel', E'0,240,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 4),
-(E'inmemdb', E'btn1', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'inmemdb', E'btn3', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'inmemdb', E'btn7', NULL, E'Params', NULL, E'Params.bmp', E'Left', E'True', NULL, NULL, NULL, E'params', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 7),
-(E'imobc', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'imobc', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'imobc', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'imobc', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'imobc', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'imobc', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'imobc', E'x__head', E'Mobile Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,170', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'imobc', E'btn11', E'New', E'New', NULL, E'new.bmp', E'Left', E'False', NULL, NULL, NULL, E'new', NULL, E'btn', E'btnPanel', E'0,560,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'imobc', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'ikywd', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ikywd', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ikywd', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ikywd', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ikywd', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ikywd', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ikywd', E'x__head', E'Keyword Template', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,154', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'ikywd', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'ikywd', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'idsco', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'idsco', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'idsco', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'idsco', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'idsco', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'idsco', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'idsco', E'x__head', E'DSign Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,163', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'idsco', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'idsco', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'iaxpscon', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'iaxpscon', E'x__head', E'Axpstruct Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,195', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 2),
-(E'iaxpscon', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'iaxpscon', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'iaxpscon', E'btn12', E'Add Property', NULL, NULL, NULL, NULL, E'False', NULL, NULL, NULL, NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 5),
-(E'iaxpscon', E'btn13', E'Add Properties', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'configpt', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 6),
-(E'iaxex', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'iaxex', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'iaxex', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'iaxex', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'iaxex', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'iaxex', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'iaxex', E'x__head', E'Application Exceptions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,185', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'esmsco', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'esmsco', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'esmsco', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'esmsco', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'esmsco', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'esmsco', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'esmsco', E'x__head', E'Email/SMS Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,204', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'esmsco', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'esmsco', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'emaillog', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'emaillog', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'emaillog', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'emaillog', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'emaillog', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'emaillog', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'emaillog', E'x__head', E'Email Logs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,87', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'dmlscrpt', E'btn1', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'dmlscrpt', E'btn2', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'dmlscrpt', E'btn3', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'dmlscrpt', E'btn4', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'dmlscrpt', E'btn5', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'dmlscrpt', E'btn6', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'dmlscrpt', E'x__head', E'Script Runner', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,106', E'__,,,', NULL, NULL, NULL, NULL, E'none', 7),
-(E'dmlscrpt', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'dmlscrpt', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'cerrm', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'cerrm', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'cerrm', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'cerrm', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'cerrm', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'cerrm', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'cerrm', E'x__head', E'Custom Error Messages', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,190', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'cerrm', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 8),
-(E'cerrm', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 9),
-(E'axusracc', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axusracc', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axusracc', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axusracc', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axusracc', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axusracc', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axusracc', E'x__head', E'User Access Report', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,157', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axroles', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axroles', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axroles', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axroles', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axroles', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axroles', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axroles', E'x__head', E'User Roles', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,87', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axroles', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'axroles', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'axpfinhs', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axpfinhs', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axpfinhs', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axpfinhs', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axpfinhs', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axpfinhs', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axpfinhs', E'x__head', E'Import History', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,119', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axnxtlst', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axnxtlst', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axnxtlst', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axnxtlst', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axnxtlst', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axnxtlst', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axnxtlst', E'x__head', E'Intelliview Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,203', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axnxtlst', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'axnxtlst', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'aximplog', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'aximplog', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'aximplog', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'aximplog', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'aximplog', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'aximplog', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'aximplog', E'x__head', E'AxImport jobs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,117', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'aximpfrc', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'aximpfrc', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'aximpfrc', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'aximpfrc', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'aximpfrc', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'aximpfrc', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'aximpfrc', E'x__head', E'AxImport failed records', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,194', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axfinyrs', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axfinyrs', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axfinyrs', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axfinyrs', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axfinyrs', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axfinyrs', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axfinyrs', E'x__head', E'Years', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,46', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axfinyrs', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'axfinyrs', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'axemllog', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axemllog', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axemllog', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axemllog', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axemllog', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axemllog', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axemllog', E'x__head', E'Email Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,79', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axchtdtl', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axchtdtl', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axchtdtl', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axchtdtl', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axchtdtl', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axchtdtl', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axchtdtl', E'x__head', E'Dashboard Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,203', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axchtdtl', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'axchtdtl', E'btn12', E'New', E'New', NULL, NULL, E'Left', E'False', NULL, NULL, NULL, E'new', NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 9);
+-- Seed: financialyeardtl (0 rows)
 
-INSERT INTO {schema}.iviewbuttons (iname, button_name, caption, hint, type, img, "position", flat, sname, bcontainer, action, btask, bdef, cat, bparent, tlhw, font, down, ptype, bcolor, bfile, balign, ordno) VALUES
-(E'axapilog', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axapilog', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axapilog', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axapilog', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axapilog', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axapilog', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axapilog', E'x__head', E'AxAPI Jobs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,93', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'auditlog', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'auditlog', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'auditlog', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'auditlog', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'auditlog', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'auditlog', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'auditlog', E'x__head', E'Audit Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,78', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'applogsm', E'btn2', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'applogsm', E'btn1', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'applogsm', E'btn3', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'applogsm', E'btn4', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'applogsm', E'btn5', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'applogsm', E'btn6', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'applogsm', E'x__head', E'Application Usage Statistics', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,213', E'__,,,', NULL, NULL, NULL, NULL, E'none', 7),
-(E'adxoutlo', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'adxoutlo', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'adxoutlo', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'adxoutlo', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'adxoutlo', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'adxoutlo', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'adxoutlo', E'x__head', E'ADX Outbound Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,153', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'adxinlog', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'adxinlog', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'adxinlog', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'adxinlog', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'adxinlog', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'adxinlog', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'adxinlog', E'x__head', E'ADX Inbound Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,141', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'adxconfv', E'btn1', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'adxconfv', E'btn2', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'adxconfv', E'btn3', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'adxconfv', E'btn4', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'adxconfv', E'btn5', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'adxconfv', E'btn6', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'adxconfv', E'x__head', E'ADX Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,143', E'__,,,', NULL, NULL, NULL, NULL, E'none', 7),
-(E'adxconfv', E'btn7', NULL, E'New', NULL, E'new.bmp', E'Left', E'True', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 8),
-(E'adxconfv', E'btn8', NULL, E'Delete', NULL, E'delete.bmp', E'Left', E'True', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 9),
-(E'ad___fpr', E'btn1', E'Add Rule', E'Add Rule', NULL, NULL, E'Left', E'true', NULL, NULL, E'addrule', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___fpr', E'btn2', E'Add Form notification', E'Add Form notification', NULL, NULL, E'Left', E'true', NULL, NULL, E'formnotify', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___fpr', E'btn3', E'Add Auto print', E'Add Auto print', NULL, NULL, E'Left', E'true', NULL, NULL, E'aprn', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___fpr', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___fpr', E'x__head', E'Form components', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad_pbcs', E'btn1', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad_pbcs', E'btn2', E'Publish', E'Publish', NULL, NULL, E'Left', E'true', NULL, NULL, E'pbsc', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad_pbcs', E'btn3', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad_pbcs', E'x__head', E'Publish Config studio', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 4),
-(E'axpubls', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axpubls', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axpubls', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axpubls', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axpubls', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axpubls', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,560,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axpubls', E'x__head', E'Structure listing for Publish', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,223', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'axpubls', E'btn10', E'Publish', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'publish', NULL, NULL, E'btn', E'btnPanel', E'0,160,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'axpubls', E'lbl11', E'Connection name - :pappname', E'Connection name - :pappname', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'txt', E'pnlButton', E'27,3,18,150', E',8,,', NULL, NULL, NULL, NULL, E'none', 9),
-(E'axpubls', E'btn12', E'Go', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'publish', NULL, NULL, E'btn', E'btnPanel', E'0,80,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 10),
-(E'csqlist', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'csqlist', E'btn2', E'Preview', E'Preview', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'csqlist', E'btn3', E'Page Setup / Printer Setting', E'Page Setup / Printer Setting', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'csqlist', E'btn4', E'View', E'View', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'csqlist', E'btn5', E'Find', E'Find', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'csqlist', E'btn6', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 6),
-(E'csqlist', E'btn7', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, E'newsql', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 7),
-(E'csqlist', E'x__head', E'Axpert Data sources', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 8),
-(E'cdlist', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'cdlist', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'cdlist', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'cdlist', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'cdlist', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'cdlist', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,480,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'cdlist', E'x__head', E'Custom data type list', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,174', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'cdlist', E'btn10', E'New', NULL, NULL, NULL, NULL, E'False', NULL, NULL, E'addcustomd', NULL, NULL, E'btn', E'btnPanel', E'0,0,25,80', E',,,', E'False', NULL, NULL, NULL, NULL, 8),
-(E'ad___rla', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___rla', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___rla', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___rla', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___rla', E'x__head', E'User access', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad___ubr', E'btn1', E'Print', E'Print', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___ubr', E'btn2', E'PDF', E'PDF', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___ubr', E'btn3', E'Excel', E'Excel', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___ubr', E'btn4', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___ubr', E'x__head', E'Users belong to an user role', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 5),
-(E'ad___ugp', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___ugp', E'btn2', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___ugp', E'x__head', E'User groups ', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 3),
-(E'ad___upg', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___upg', E'btn2', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___upg', E'btn3', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___upg', E'x__head', E'Dimensions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 4),
-(E'ad___ups', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'true', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___ups', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'true', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___ups', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'true', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___ups', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'true', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___ups', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'true', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad___ups', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ad___ups', E'x__head', E'Pemission setups', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,24,75', E'Tahoma,12,clWindowText,tfff', NULL, NULL, NULL, NULL, E'none', 7),
-(E'ad___url', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___url', E'btn2', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___url', E'btn3', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___url', E'x__head', E'User roles', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 4),
-(E'ad__act', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad__act', E'btn2', E'Remove', E'Remove', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'delete', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad__act', E'btn3', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad__act', E'x__head', E'Assign users to actors', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 4),
-(E'axusers', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axusers', E'btn2', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axusers', E'x__head', E'User Logins', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 3),
-(E'axscrlog', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'True', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'0,0,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 1),
-(E'axscrlog', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'True', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'0,80,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 2),
-(E'axscrlog', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'True', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'0,160,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 3),
-(E'axscrlog', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'True', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'0,240,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 4),
-(E'axscrlog', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'True', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'0,320,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 5),
-(E'axscrlog', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'True', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'0,400,25,80', E',,,', NULL, NULL, NULL, NULL, NULL, 6),
-(E'axscrlog', E'x__head', E'Axpert job log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,117', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 7),
-(E'a__dftst', E'btn1', E'New', E'New', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'new', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'a__dftst', E'btn2', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'a__dftst', E'x__head', E'Dimension map listing', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 3),
-(E'ad___rel', E'btn1', E'View Rules', E'View Rules', NULL, NULL, E'Left', E'true', NULL, NULL, E'act9', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___rel', E'btn2', E'View Autoprints', E'View Autoprints', NULL, NULL, E'Left', E'true', NULL, NULL, E'act10', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___rel', E'btn3', E'View notifications', E'View notifications', NULL, NULL, E'Left', E'true', NULL, NULL, E'act11', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___rel', E'btn4', E'View Outbound queues', E'View Outbound queues', NULL, NULL, E'Left', E'true', NULL, NULL, E'act13', NULL, E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___rel', E'btn5', E'Tasks', E'Tasks', NULL, NULL, E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad___rel', E'x__head', E'Forms', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,19,53', E'_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, E'none', 6),
-(E'ad___upm', E'btn1', NULL, E'Print', NULL, E'print.bmp', E'Left', E'true', NULL, NULL, NULL, E'print', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
-(E'ad___upm', E'btn2', NULL, E'Preview', NULL, E'preveiw.bmp', E'Left', E'true', NULL, NULL, NULL, E'preview', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
-(E'ad___upm', E'btn3', NULL, E'Page Setup / Printer Setting', NULL, E'printersetting.bmp', E'Left', E'true', NULL, NULL, NULL, E'printersetting', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
-(E'ad___upm', E'btn4', NULL, E'View', NULL, E'view.bmp', E'Left', E'true', NULL, NULL, NULL, E'view', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
-(E'ad___upm', E'btn5', NULL, E'Find', NULL, E'find.bmp', E'Left', E'true', NULL, NULL, NULL, E'find', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
-(E'ad___upm', E'btn6', NULL, E'Tasks', NULL, E'tasks.bmp', E'Left', E'true', NULL, NULL, NULL, E'tasks', E'right', E'btn', E'btnPanel', E'7,1,20,20', E'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 6),
-(E'ad___upm', E'x__head', E'User permissions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, E'left', E'txt', E'pnlButton', E'7,5,24,75', E'Tahoma,12,clWindowText,tfff', NULL, NULL, NULL, NULL, E'none', 7);
+-- Seed: formsize (0 rows)
+
+-- Seed: groupbtns (0 rows)
+
+-- Seed: htmlprint (0 rows)
+
+-- Seed: htmlsections (3 rows)
+INSERT INTO {schema}.htmlsections (htmlsectionsid, cancel, sourceid, mapname, username, modifiedon, createdby, createdon, wkid, app_level, app_desc, app_slevel, cancelremarks, wfroles, pageno, caption, template, axpfile_hpimages, axpfilepath_hpimages, addtomenu, isacoretrans, params, menuposition, menulist)
+VALUES
+(1015880000000, 'F', 0, NULL, 'admin', '2026-07-24 18:02:21', 'admin', '2026-07-24 16:03:22', NULL, 1, 1, NULL, NULL, NULL, '1784889372733', 'Inbox', NULL, NULL, 'D:\qabiz\Axpert11.4Base\AxpertWeb\metapost114\HTMLPages\images\*', NULL, 'No', NULL, 'Default', NULL),
+(1012660000000, 'F', 0, NULL, 'admin', '2026-07-28 18:23:49', 'admin', '2026-07-23 16:02:39', NULL, 1, 1, NULL, NULL, NULL, '1784802774665', 'Axi Inbox', NULL, NULL, 'D:\qabiz\Axpert11.4Base\AxpertWeb\metapost114\HTMLPages\images\*', NULL, 'No', NULL, 'Default', NULL),
+(1592770000000, 'F', 0, NULL, 'admin', '2026-07-24 00:00:00', 'admin', '2026-07-24 00:00:00', NULL, 1, 1, NULL, NULL, NULL, '1784892186402', 'Inbox', NULL, NULL, 'D:\qabiz\Axpert11.4Base\AxpertWeb\defschema\HTMLPages\images\*', NULL, 'No', NULL, 'Default', NULL)
+ON CONFLICT DO NOTHING;
+
+-- Seed: iconfiguration (0 rows)
+
+-- Seed: iconfigurationdtl (0 rows)
+
+-- Seed: images (0 rows)
+
+-- Seed: importdatacompletion (0 rows)
+
+-- Seed: importdatadetails (0 rows)
+
+-- Seed: importdataexceptions (0 rows)
+
+-- Seed: inbound (0 rows)
+
+-- Seed: iviewbuttons (1137 rows)
+INSERT INTO {schema}.iviewbuttons (iname, button_name, caption, hint, type, img, position, flat, sname, bcontainer, action, btask, bdef, cat, bparent, tlhw, font, down, ptype, bcolor, bfile, balign, ordno)
+VALUES
+('ad___red', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___red', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___red', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___red', 'btn4', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___red', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad___red', 'x__head', 'Rule Engine Definition', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad___erc', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___erc', 'btn2', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___erc', 'x__head', 'Connected data', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 3),
+('ad___nwa', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___nwa', 'btn2', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___nwa', 'x__head', 'News and announcements', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 3),
+('axpcards', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, 'act1', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('axpcards', 'btn2', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('axpcards', 'x__head', 'Cards', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 3),
+('ad___tbd', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, 'act1', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___tbd', 'btn2', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___tbd', 'x__head', 'Table field Descriptors', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 3),
+('axlangs', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, 'act1', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('axlangs', 'btn2', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('axlangs', 'x__head', 'Axpert languages', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 3),
+('ad___pth', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___pth', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___pth', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___pth', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___pth', 'x__head', 'PEG Task Histroy', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('emaildef', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('emaildef', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('emaildef', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('emaildef', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('emaildef', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('emaildef', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('emaildef', 'x__head', 'Email definitions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,136', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('emaildef', 'btn10', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newdef', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('ivconfdt', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('ivconfdt', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('ivconfdt', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('ivconfdt', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('ivconfdt', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('ivconfdt', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('ivconfdt', 'x__head', 'Configuration Property List', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,221', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('ivconfdt', 'btn12', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newprops', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('dop_list', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('dop_list', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('dop_list', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('dop_list', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('dop_list', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('dop_list', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('dop_list', 'x__head', 'Developer Options List', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,184', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('dop_list', 'btn10', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newdo', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('ad_lngst', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad_lngst', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad_lngst', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad_lngst', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad_lngst', 'x__head', 'Axpert languages upload status', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('publsdtl', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('publsdtl', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('publsdtl', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('publsdtl', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('publsdtl', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('publsdtl', 'x__head', 'Publish listing details', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,174', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('publist', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('publist', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('publist', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('publist', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('publist', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('publist', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,640,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('publist', 'x__head', 'Publish listing', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,114', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('publist', 'btn10', 'Add server', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'addserver', NULL, NULL, 'btn', 'btnPanel', '0,80,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('publist', 'btn11', 'List servers', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'listservers', NULL, NULL, 'btn', 'btnPanel', '0,160,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 9),
+('publist', 'btn12', 'Publish now', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'pubtosr', NULL, NULL, 'btn', 'btnPanel', '0,240,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 10),
+('pservers', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('pservers', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('pservers', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('pservers', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('pservers', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('pservers', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('pservers', 'x__head', 'Servers configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,174', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('pservers', 'btn10', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newser', NULL, NULL, 'btn', 'btnPanel', '0,80,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('jobtsk', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('jobtsk', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('jobtsk', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('jobtsk', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('jobtsk', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('jobtsk', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('jobtsk', 'x__head', 'Axpert Jobs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,97', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('jobtsk', 'btn10', 'newjob', 'newjob', NULL, NULL, NULL, 'False', NULL, NULL, 'newjob', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('jobcdtl', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('jobcdtl', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('jobcdtl', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('jobcdtl', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('jobcdtl', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('jobcdtl', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('jobcdtl', 'x__head', 'Job console detail', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,146', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('hplist', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('hplist', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('hplist', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('hplist', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('hplist', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('hplist', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('hplist', 'x__head', 'HTML Pages', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,100', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('hplist', 'btn11', 'New', NULL, NULL, NULL, NULL, 'True', NULL, NULL, 'newpage', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('exapidef', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('exapidef', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('exapidef', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('exapidef', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('exapidef', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('exapidef', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('exapidef', 'x__head', 'API Plugins', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,94', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('exapidef', 'btn10', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newdef', NULL, NULL, 'btn', 'btnPanel', '0,80,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('axvars', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axvars', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axvars', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axvars', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axvars', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,640,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axvars', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,720,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axvars', 'x__head', 'Application Variables', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,173', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axvars', 'btn10', 'Add Constant', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'nconst', NULL, NULL, 'btn', 'btnPanel', '0,80,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('axvars', 'btn11', 'Add Variable', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'nvar', NULL, NULL, 'btn', 'btnPanel', '0,160,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 9),
+('axvars', 'btn12', 'Application Params', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'appvar', NULL, NULL, 'btn', 'btnPanel', '0,240,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 10),
+('axvars', 'btn13', 'Get from DB', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'getdb', NULL, NULL, 'btn', 'btnPanel', '0,320,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 11),
+('axjobs', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axjobs', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axjobs', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axjobs', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axjobs', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axjobs', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axjobs', 'x__head', 'Jobs console', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,102', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axjobs', 'btn11', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newjob', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('aximpdef', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('aximpdef', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('aximpdef', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('aximpdef', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('aximpdef', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('aximpdef', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('aximpdef', 'x__head', 'Import definitions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,147', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('aximpdef', 'btn10', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newdef', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('appvars', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('appvars', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('appvars', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('appvars', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('appvars', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('appvars', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('appvars', 'x__head', 'Application variables/params', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,240', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('appvars', 'btn11', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newvar', NULL, NULL, 'btn', 'btnPanel', '0,80,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('adi_td', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('adi_td', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('adi_td', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('adi_td', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('adi_td', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('adi_td', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('adi_td', 'x__head', 'Table Descriptior list', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,170', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('adi_td', 'btn10', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'add_td', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('ad__qls', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__qls', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__qls', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__qls', 'btn4', 'Outbound queue', 'Outbound queue', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__qls', 'btn5', 'Outbound queue', 'Outbound queue', NULL, NULL, 'Left', 'true', NULL, NULL, 'act1', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad__qls', 'btn6', 'Inbound queue', 'Inbound queue', NULL, NULL, 'Left', 'true', NULL, NULL, 'act3', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 6),
+('ad__qls', 'btn7', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 7),
+('ad__qls', 'x__head', 'Queue listing', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 8),
+('ad___ual', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___ual', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___ual', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___ual', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___ual', 'x__head', 'User configurations', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad__qlog', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__qlog', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__qlog', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__qlog', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__qlog', 'x__head', 'Queue data log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad_pgv2', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad_pgv2', 'btn2', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad_pgv2', 'btn3', 'Notifications', 'Notifications', NULL, NULL, 'Left', 'true', NULL, NULL, 'act1', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad_pgv2', 'btn4', 'Process cards', 'Process cards', NULL, NULL, 'Left', 'true', NULL, NULL, 'act2', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad_pgv2', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad_pgv2', 'x__head', 'Process listing', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad__prcd', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__prcd', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__prcd', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__prcd', 'btn4', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__prcd', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad__prcd', 'x__head', 'Process cards', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad__pgnt', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__pgnt', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__pgnt', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__pgnt', 'btn4', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__pgnt', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad__pgnt', 'x__head', 'PEG Notifications', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad__pgal', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__pgal', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__pgal', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__pgal', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__pgal', 'x__head', 'Active tasks', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad__papi', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__papi', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__papi', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__papi', 'btn4', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__papi', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad__papi', 'x__head', 'Publish Axpert API', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad___ugu', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___ugu', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___ugu', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___ugu', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___ugu', 'x__head', 'Users belong to an user group', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad___oqm', 'btn1', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___oqm', 'btn2', 'HTML', 'HTML', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___oqm', 'btn3', 'JSON', 'JSON', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___oqm', 'btn4', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, 'act1', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___oqm', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad___oqm', 'x__head', 'Outbound queue mapping', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad___ntn', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___ntn', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___ntn', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___ntn', 'btn4', 'Form Notification', 'Form Notification', NULL, NULL, 'Left', 'true', NULL, NULL, 'act1', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___ntn', 'btn5', 'Periodic notification', 'Periodic notification', NULL, NULL, 'Left', 'true', NULL, NULL, 'act3', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad___ntn', 'btn6', 'PEG notificaiton', 'PEG notificaiton', NULL, NULL, 'Left', 'true', NULL, NULL, 'act2', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 6),
+('ad___ntn', 'btn7', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 7),
+('ad___ntn', 'x__head', 'Notifications', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 8),
+('ad___apt', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___apt', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___apt', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___apt', 'btn4', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___apt', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad___apt', 'x__head', 'Auto prints', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad_implg', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad_implg', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad_implg', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad_implg', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad_implg', 'x__head', 'Import data log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad__ugp', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__ugp', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__ugp', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__ugp', 'btn4', 'New User Groups', 'New User Groups', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__ugp', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad__ugp', 'x__head', 'User Groups', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad_txalg', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad_txalg', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad_txalg', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad_txalg', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad_txalg', 'x__head', 'Transaction audit log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad__alog', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__alog', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__alog', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__alog', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__alog', 'x__head', 'Audit log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad___cfd', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___cfd', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___cfd', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___cfd', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___cfd', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('ad___cfd', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('ad___cfd', 'x__head', 'Custom Fields', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,113', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('ad___acs', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___acs', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___acs', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___acs', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___acs', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('ad___acs', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('ad___acs', 'x__head', 'Custom Forms', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,115', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('emlexcp', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('emlexcp', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('emlexcp', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('emlexcp', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('emlexcp', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('emlexcp', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('emlexcp', 'x__head', 'Email exceptions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,138', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('prnfail', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('prnfail', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('prnfail', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('prnfail', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('prnfail', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('prnfail', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('prnfail', 'x__head', 'AxPrint errors', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,116', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('printlog', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('printlog', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('printlog', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('printlog', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('printlog', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('printlog', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('printlog', 'x__head', 'AxPrint log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,92', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('thint', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('thint', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('thint', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('thint', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('thint', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('thint', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('thint', 'x__head', 'Transaction Hint', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,135', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('thint', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('thint', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('smslog', 'btn1', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('smslog', 'btn2', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('smslog', 'btn3', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('smslog', 'btn4', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('smslog', 'btn5', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('smslog', 'btn6', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('smslog', 'x__head', 'SMS Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,69', '__,,,', NULL, NULL, NULL, NULL, 'none', 7),
+('response', 'x__head', 'Responsibilities', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,128', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 1),
+('response', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('response', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('loview1', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,200,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('loview1', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,440,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('loview1', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,520,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('loview1', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,600,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('loview1', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,680,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('loview1', 'x__head', 'List of Values', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,109', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('loview1', 'btn12', 'New', 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,280,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 7),
+('loview1', 'btn13', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,360,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('loview1', 'btn15', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('loview1', 'btn36', 'Import Excel', NULL, NULL, 'limport.bmp', 'Left', 'True', NULL, NULL, 'xcel', NULL, NULL, 'btn', 'btnPanel', '0,101,25,99', ',,,', 'False', NULL, NULL, NULL, NULL, 10),
+('loview1', 'btn37', 'Import CSV', NULL, NULL, 'limport.bmp', 'Left', 'True', NULL, NULL, 'import', NULL, NULL, 'btn', 'btnPanel', '0,0,25,101', ',,,', 'False', NULL, NULL, NULL, NULL, 11),
+('ivhelpto', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('ivhelpto', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('ivhelpto', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('ivhelpto', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('ivhelpto', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('ivhelpto', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('ivhelpto', 'x__head', 'Help Documents', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,132', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('ivhelpto', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('itimtk', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('itimtk', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('itimtk', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('itimtk', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('itimtk', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('itimtk', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('itimtk', 'x__head', 'Time Taken Analysis', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,169', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('inmemdb', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('inmemdb', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('inmemdb', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('inmemdb', 'btn10', 'Clear cache', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'deletekey', NULL, NULL, 'btn', 'btnPanel', '0,240,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 4),
+('inmemdb', 'btn1', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('inmemdb', 'btn3', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('inmemdb', 'btn7', NULL, 'Params', NULL, 'Params.bmp', 'Left', 'True', NULL, NULL, NULL, 'params', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 7),
+('imobc', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('imobc', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('imobc', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('imobc', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('imobc', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('imobc', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('imobc', 'x__head', 'Mobile Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,170', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('imobc', 'btn11', 'New', 'New', NULL, 'new.bmp', 'Left', 'False', NULL, NULL, NULL, 'new', NULL, 'btn', 'btnPanel', '0,560,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('imobc', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('ikywd', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('ikywd', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('ikywd', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('ikywd', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('ikywd', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('ikywd', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('ikywd', 'x__head', 'Keyword Template', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,154', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('ikywd', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('ikywd', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('idsco', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('idsco', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('idsco', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('idsco', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('idsco', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('idsco', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('idsco', 'x__head', 'DSign Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,163', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('idsco', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('idsco', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('iaxpscon', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('iaxpscon', 'x__head', 'Axpstruct Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,195', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 2),
+('iaxpscon', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('iaxpscon', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('iaxpscon', 'btn12', 'Add Property', NULL, NULL, NULL, NULL, 'False', NULL, NULL, NULL, NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 5),
+('iaxpscon', 'btn13', 'Add Properties', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'configpt', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 6),
+('iaxex', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('iaxex', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('iaxex', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('iaxex', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('iaxex', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('iaxex', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('iaxex', 'x__head', 'Application Exceptions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,185', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('esmsco', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('esmsco', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('esmsco', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('esmsco', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('esmsco', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('esmsco', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('esmsco', 'x__head', 'Email/SMS Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,204', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('esmsco', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('esmsco', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('emaillog', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('emaillog', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('emaillog', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('emaillog', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('emaillog', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('emaillog', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('emaillog', 'x__head', 'Email Logs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,87', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('dmlscrpt', 'btn1', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('dmlscrpt', 'btn2', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('dmlscrpt', 'btn3', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('dmlscrpt', 'btn4', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('dmlscrpt', 'btn5', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('dmlscrpt', 'btn6', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('dmlscrpt', 'x__head', 'Script Runner', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,106', '__,,,', NULL, NULL, NULL, NULL, 'none', 7),
+('dmlscrpt', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('dmlscrpt', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('cerrm', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('cerrm', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('cerrm', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('cerrm', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('cerrm', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('cerrm', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('cerrm', 'x__head', 'Custom Error Messages', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,190', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('cerrm', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 8),
+('cerrm', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 9),
+('axusracc', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axusracc', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axusracc', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axusracc', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axusracc', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axusracc', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axusracc', 'x__head', 'User Access Report', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,157', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axroles', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axroles', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axroles', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axroles', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axroles', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axroles', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axroles', 'x__head', 'User Roles', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,87', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axroles', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('axroles', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('axpfinhs', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axpfinhs', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axpfinhs', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axpfinhs', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axpfinhs', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axpfinhs', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axpfinhs', 'x__head', 'Import History', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,119', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axnxtlst', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axnxtlst', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axnxtlst', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axnxtlst', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axnxtlst', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axnxtlst', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axnxtlst', 'x__head', 'Intelliview Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,203', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axnxtlst', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('axnxtlst', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('aximplog', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('aximplog', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('aximplog', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('aximplog', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('aximplog', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('aximplog', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('aximplog', 'x__head', 'AxImport jobs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,117', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('aximpfrc', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('aximpfrc', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('aximpfrc', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('aximpfrc', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('aximpfrc', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('aximpfrc', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('aximpfrc', 'x__head', 'AxImport failed records', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,194', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axfinyrs', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axfinyrs', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axfinyrs', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axfinyrs', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axfinyrs', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axfinyrs', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axfinyrs', 'x__head', 'Years', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,46', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axfinyrs', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('axfinyrs', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('axemllog', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axemllog', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axemllog', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axemllog', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axemllog', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axemllog', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axemllog', 'x__head', 'Email Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,79', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axchtdtl', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axchtdtl', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axchtdtl', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axchtdtl', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axchtdtl', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axchtdtl', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axchtdtl', 'x__head', 'Dashboard Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,203', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axchtdtl', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('axchtdtl', 'btn12', 'New', 'New', NULL, NULL, 'Left', 'False', NULL, NULL, NULL, 'new', NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 9),
+('axapilog', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axapilog', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axapilog', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axapilog', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axapilog', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axapilog', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axapilog', 'x__head', 'AxAPI Jobs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,93', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('auditlog', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('auditlog', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('auditlog', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('auditlog', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('auditlog', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('auditlog', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('auditlog', 'x__head', 'Audit Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,78', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('applogsm', 'btn2', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('applogsm', 'btn1', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('applogsm', 'btn3', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('applogsm', 'btn4', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('applogsm', 'btn5', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('applogsm', 'btn6', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('applogsm', 'x__head', 'Application Usage Statistics', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,213', '__,,,', NULL, NULL, NULL, NULL, 'none', 7),
+('adxoutlo', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('adxoutlo', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('adxoutlo', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('adxoutlo', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('adxoutlo', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('adxoutlo', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('adxoutlo', 'x__head', 'ADX Outbound Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,153', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('adxinlog', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('adxinlog', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('adxinlog', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('adxinlog', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('adxinlog', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('adxinlog', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('adxinlog', 'x__head', 'ADX Inbound Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,141', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('adxconfv', 'btn1', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('adxconfv', 'btn2', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('adxconfv', 'btn3', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('adxconfv', 'btn4', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('adxconfv', 'btn5', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('adxconfv', 'btn6', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('adxconfv', 'x__head', 'ADX Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,143', '__,,,', NULL, NULL, NULL, NULL, 'none', 7),
+('adxconfv', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('adxconfv', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('ad___red', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___red', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___red', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___red', 'btn4', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___red', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad___red', 'x__head', 'Rule Engine Definition', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad___erc', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___erc', 'btn2', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___erc', 'x__head', 'Connected data', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 3),
+('ad___nwa', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___nwa', 'btn2', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___nwa', 'x__head', 'News and announcements', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 3),
+('axpcards', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, 'act1', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('axpcards', 'btn2', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('axpcards', 'x__head', 'Cards', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 3),
+('ad___tbd', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, 'act1', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___tbd', 'btn2', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___tbd', 'x__head', 'Table field Descriptors', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 3),
+('axlangs', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, 'act1', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('axlangs', 'btn2', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('axlangs', 'x__head', 'Axpert languages', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 3),
+('ad___pth', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___pth', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___pth', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___pth', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___pth', 'x__head', 'PEG Task Histroy', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('emaildef', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('emaildef', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('emaildef', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('emaildef', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('emaildef', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('emaildef', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('emaildef', 'x__head', 'Email definitions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,136', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('emaildef', 'btn10', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newdef', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('ivconfdt', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('ivconfdt', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('ivconfdt', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('ivconfdt', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('ivconfdt', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('ivconfdt', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('ivconfdt', 'x__head', 'Configuration Property List', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,221', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('ivconfdt', 'btn12', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newprops', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('dop_list', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('dop_list', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('dop_list', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('dop_list', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('dop_list', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('dop_list', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('dop_list', 'x__head', 'Developer Options List', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,184', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('dop_list', 'btn10', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newdo', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('ad_lngst', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad_lngst', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad_lngst', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad_lngst', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad_lngst', 'x__head', 'Axpert languages upload status', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('publsdtl', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('publsdtl', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('publsdtl', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('publsdtl', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('publsdtl', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('publsdtl', 'x__head', 'Publish listing details', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,174', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('publist', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('publist', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('publist', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('publist', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('publist', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('publist', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,640,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('publist', 'x__head', 'Publish listing', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,114', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('publist', 'btn10', 'Add server', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'addserver', NULL, NULL, 'btn', 'btnPanel', '0,80,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('publist', 'btn11', 'List servers', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'listservers', NULL, NULL, 'btn', 'btnPanel', '0,160,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 9),
+('publist', 'btn12', 'Publish now', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'pubtosr', NULL, NULL, 'btn', 'btnPanel', '0,240,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 10),
+('pservers', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('pservers', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('pservers', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('pservers', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('pservers', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('pservers', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('pservers', 'x__head', 'Servers configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,174', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('pservers', 'btn10', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newser', NULL, NULL, 'btn', 'btnPanel', '0,80,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('jobtsk', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('jobtsk', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('jobtsk', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('jobtsk', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('jobtsk', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('jobtsk', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('jobtsk', 'x__head', 'Axpert Jobs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,97', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('jobtsk', 'btn10', 'newjob', 'newjob', NULL, NULL, NULL, 'False', NULL, NULL, 'newjob', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('jobcdtl', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('jobcdtl', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('jobcdtl', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('jobcdtl', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('jobcdtl', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('jobcdtl', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('jobcdtl', 'x__head', 'Job console detail', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,146', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('hplist', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('hplist', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('hplist', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('hplist', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('hplist', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('hplist', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('hplist', 'x__head', 'HTML Pages', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,100', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('hplist', 'btn11', 'New', NULL, NULL, NULL, NULL, 'True', NULL, NULL, 'newpage', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('exapidef', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('exapidef', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('exapidef', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('exapidef', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('exapidef', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('exapidef', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('exapidef', 'x__head', 'API Plugins', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,94', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('exapidef', 'btn10', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newdef', NULL, NULL, 'btn', 'btnPanel', '0,80,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('axvars', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axvars', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axvars', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axvars', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axvars', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,640,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axvars', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,720,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axvars', 'x__head', 'Application Variables', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,173', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axvars', 'btn10', 'Add Constant', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'nconst', NULL, NULL, 'btn', 'btnPanel', '0,80,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('axvars', 'btn11', 'Add Variable', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'nvar', NULL, NULL, 'btn', 'btnPanel', '0,160,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 9),
+('axvars', 'btn12', 'Application Params', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'appvar', NULL, NULL, 'btn', 'btnPanel', '0,240,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 10),
+('axvars', 'btn13', 'Get from DB', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'getdb', NULL, NULL, 'btn', 'btnPanel', '0,320,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 11),
+('axjobs', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axjobs', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axjobs', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axjobs', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axjobs', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axjobs', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axjobs', 'x__head', 'Jobs console', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,102', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axjobs', 'btn11', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newjob', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('aximpdef', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('aximpdef', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('aximpdef', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('aximpdef', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('aximpdef', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('aximpdef', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('aximpdef', 'x__head', 'Import definitions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,147', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('aximpdef', 'btn10', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newdef', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('appvars', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('appvars', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('appvars', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('appvars', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('appvars', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('appvars', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('appvars', 'x__head', 'Application variables/params', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,240', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('appvars', 'btn11', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'newvar', NULL, NULL, 'btn', 'btnPanel', '0,80,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('adi_td', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('adi_td', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('adi_td', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('adi_td', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('adi_td', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('adi_td', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('adi_td', 'x__head', 'Table Descriptior list', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,170', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('adi_td', 'btn10', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'add_td', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('ad__qls', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__qls', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__qls', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__qls', 'btn4', 'Outbound queue', 'Outbound queue', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__qls', 'btn5', 'Outbound queue', 'Outbound queue', NULL, NULL, 'Left', 'true', NULL, NULL, 'act1', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad__qls', 'btn6', 'Inbound queue', 'Inbound queue', NULL, NULL, 'Left', 'true', NULL, NULL, 'act3', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 6),
+('ad__qls', 'btn7', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 7),
+('ad__qls', 'x__head', 'Queue listing', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 8),
+('ad___ual', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___ual', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___ual', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___ual', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___ual', 'x__head', 'User configurations', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad__qlog', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__qlog', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__qlog', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__qlog', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__qlog', 'x__head', 'Queue data log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad_pgv2', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad_pgv2', 'btn2', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad_pgv2', 'btn3', 'Notifications', 'Notifications', NULL, NULL, 'Left', 'true', NULL, NULL, 'act1', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad_pgv2', 'btn4', 'Process cards', 'Process cards', NULL, NULL, 'Left', 'true', NULL, NULL, 'act2', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad_pgv2', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad_pgv2', 'x__head', 'Process listing', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad__prcd', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__prcd', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__prcd', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__prcd', 'btn4', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__prcd', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad__prcd', 'x__head', 'Process cards', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad__pgnt', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__pgnt', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__pgnt', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__pgnt', 'btn4', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__pgnt', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad__pgnt', 'x__head', 'PEG Notifications', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad__pgal', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__pgal', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__pgal', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__pgal', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__pgal', 'x__head', 'Active tasks', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad__papi', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__papi', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__papi', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__papi', 'btn4', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__papi', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad__papi', 'x__head', 'Publish Axpert API', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad___ugu', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___ugu', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___ugu', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___ugu', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___ugu', 'x__head', 'Users belong to an user group', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad___oqm', 'btn1', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___oqm', 'btn2', 'HTML', 'HTML', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___oqm', 'btn3', 'JSON', 'JSON', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___oqm', 'btn4', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, 'act1', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___oqm', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad___oqm', 'x__head', 'Outbound queue mapping', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad___ntn', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___ntn', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___ntn', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___ntn', 'btn4', 'Form Notification', 'Form Notification', NULL, NULL, 'Left', 'true', NULL, NULL, 'act1', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___ntn', 'btn5', 'Periodic notification', 'Periodic notification', NULL, NULL, 'Left', 'true', NULL, NULL, 'act3', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad___ntn', 'btn6', 'PEG notificaiton', 'PEG notificaiton', NULL, NULL, 'Left', 'true', NULL, NULL, 'act2', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 6),
+('ad___ntn', 'btn7', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 7),
+('ad___ntn', 'x__head', 'Notifications', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 8),
+('ad___apt', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___apt', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___apt', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___apt', 'btn4', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___apt', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad___apt', 'x__head', 'Auto prints', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad_implg', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad_implg', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad_implg', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad_implg', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad_implg', 'x__head', 'Import data log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad__ugp', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__ugp', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__ugp', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__ugp', 'btn4', 'New User Groups', 'New User Groups', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__ugp', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad__ugp', 'x__head', 'User Groups', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad_txalg', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad_txalg', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad_txalg', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad_txalg', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad_txalg', 'x__head', 'Transaction audit log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad__alog', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__alog', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__alog', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__alog', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad__alog', 'x__head', 'Audit log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad___cfd', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___cfd', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___cfd', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___cfd', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___cfd', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('ad___cfd', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('ad___cfd', 'x__head', 'Custom Fields', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,113', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('ad___acs', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___acs', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___acs', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___acs', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___acs', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('ad___acs', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('ad___acs', 'x__head', 'Custom Forms', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,115', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('emlexcp', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('emlexcp', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('emlexcp', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('emlexcp', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('emlexcp', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('emlexcp', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('emlexcp', 'x__head', 'Email exceptions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,138', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('prnfail', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('prnfail', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('prnfail', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('prnfail', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('prnfail', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('prnfail', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('prnfail', 'x__head', 'AxPrint errors', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,116', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('printlog', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('printlog', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('printlog', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('printlog', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('printlog', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('printlog', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('printlog', 'x__head', 'AxPrint log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,92', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('thint', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('thint', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('thint', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('thint', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('thint', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('thint', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('thint', 'x__head', 'Transaction Hint', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,135', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('thint', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('thint', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('smslog', 'btn1', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('smslog', 'btn2', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('smslog', 'btn3', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('smslog', 'btn4', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('smslog', 'btn5', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('smslog', 'btn6', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('smslog', 'x__head', 'SMS Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,69', '__,,,', NULL, NULL, NULL, NULL, 'none', 7),
+('response', 'x__head', 'Responsibilities', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,128', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 1),
+('response', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('response', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('loview1', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,200,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('loview1', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,440,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('loview1', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,520,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('loview1', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,600,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('loview1', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,680,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('loview1', 'x__head', 'List of Values', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,109', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('loview1', 'btn12', 'New', 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,280,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 7),
+('loview1', 'btn13', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,360,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('loview1', 'btn15', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('loview1', 'btn36', 'Import Excel', NULL, NULL, 'limport.bmp', 'Left', 'True', NULL, NULL, 'xcel', NULL, NULL, 'btn', 'btnPanel', '0,101,25,99', ',,,', 'False', NULL, NULL, NULL, NULL, 10),
+('loview1', 'btn37', 'Import CSV', NULL, NULL, 'limport.bmp', 'Left', 'True', NULL, NULL, 'import', NULL, NULL, 'btn', 'btnPanel', '0,0,25,101', ',,,', 'False', NULL, NULL, NULL, NULL, 11),
+('ivhelpto', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('ivhelpto', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('ivhelpto', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('ivhelpto', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('ivhelpto', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('ivhelpto', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('ivhelpto', 'x__head', 'Help Documents', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,132', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('ivhelpto', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('itimtk', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('itimtk', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('itimtk', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('itimtk', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('itimtk', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('itimtk', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('itimtk', 'x__head', 'Time Taken Analysis', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,169', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('inmemdb', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('inmemdb', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('inmemdb', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('inmemdb', 'btn10', 'Clear cache', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'deletekey', NULL, NULL, 'btn', 'btnPanel', '0,240,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 4),
+('inmemdb', 'btn1', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('inmemdb', 'btn3', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('inmemdb', 'btn7', NULL, 'Params', NULL, 'Params.bmp', 'Left', 'True', NULL, NULL, NULL, 'params', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 7),
+('imobc', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('imobc', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('imobc', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('imobc', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('imobc', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('imobc', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('imobc', 'x__head', 'Mobile Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,170', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('imobc', 'btn11', 'New', 'New', NULL, 'new.bmp', 'Left', 'False', NULL, NULL, NULL, 'new', NULL, 'btn', 'btnPanel', '0,560,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('imobc', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('ikywd', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('ikywd', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('ikywd', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('ikywd', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('ikywd', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('ikywd', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('ikywd', 'x__head', 'Keyword Template', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,154', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('ikywd', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('ikywd', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('idsco', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('idsco', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('idsco', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('idsco', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('idsco', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('idsco', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('idsco', 'x__head', 'DSign Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,163', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('idsco', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('idsco', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('iaxpscon', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('iaxpscon', 'x__head', 'Axpstruct Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,195', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 2),
+('iaxpscon', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('iaxpscon', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('iaxpscon', 'btn12', 'Add Property', NULL, NULL, NULL, NULL, 'False', NULL, NULL, NULL, NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 5),
+('iaxpscon', 'btn13', 'Add Properties', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'configpt', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 6),
+('iaxex', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('iaxex', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('iaxex', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('iaxex', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('iaxex', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('iaxex', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('iaxex', 'x__head', 'Application Exceptions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,185', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('esmsco', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('esmsco', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('esmsco', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('esmsco', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('esmsco', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('esmsco', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('esmsco', 'x__head', 'Email/SMS Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,204', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('esmsco', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('esmsco', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('emaillog', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('emaillog', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('emaillog', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('emaillog', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('emaillog', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('emaillog', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('emaillog', 'x__head', 'Email Logs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,87', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('dmlscrpt', 'btn1', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('dmlscrpt', 'btn2', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('dmlscrpt', 'btn3', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('dmlscrpt', 'btn4', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('dmlscrpt', 'btn5', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('dmlscrpt', 'btn6', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('dmlscrpt', 'x__head', 'Script Runner', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,106', '__,,,', NULL, NULL, NULL, NULL, 'none', 7),
+('dmlscrpt', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('dmlscrpt', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('cerrm', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('cerrm', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('cerrm', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('cerrm', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('cerrm', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('cerrm', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('cerrm', 'x__head', 'Custom Error Messages', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,190', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('cerrm', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 8),
+('cerrm', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 9),
+('axusracc', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axusracc', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axusracc', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axusracc', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axusracc', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axusracc', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axusracc', 'x__head', 'User Access Report', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,157', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axroles', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axroles', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axroles', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axroles', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axroles', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axroles', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axroles', 'x__head', 'User Roles', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,87', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axroles', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('axroles', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('axpfinhs', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axpfinhs', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axpfinhs', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axpfinhs', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axpfinhs', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axpfinhs', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axpfinhs', 'x__head', 'Import History', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,119', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axnxtlst', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axnxtlst', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axnxtlst', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axnxtlst', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axnxtlst', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axnxtlst', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axnxtlst', 'x__head', 'Intelliview Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,203', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axnxtlst', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('axnxtlst', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('aximplog', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('aximplog', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('aximplog', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('aximplog', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('aximplog', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('aximplog', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('aximplog', 'x__head', 'AxImport jobs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,117', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('aximpfrc', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('aximpfrc', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('aximpfrc', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('aximpfrc', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('aximpfrc', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('aximpfrc', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('aximpfrc', 'x__head', 'AxImport failed records', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,194', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axfinyrs', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axfinyrs', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axfinyrs', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axfinyrs', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axfinyrs', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axfinyrs', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axfinyrs', 'x__head', 'Years', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,46', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axfinyrs', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('axfinyrs', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('axemllog', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axemllog', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axemllog', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axemllog', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axemllog', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axemllog', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axemllog', 'x__head', 'Email Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,79', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axchtdtl', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axchtdtl', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axchtdtl', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axchtdtl', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axchtdtl', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axchtdtl', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axchtdtl', 'x__head', 'Dashboard Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,203', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axchtdtl', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('axchtdtl', 'btn12', 'New', 'New', NULL, NULL, 'Left', 'False', NULL, NULL, NULL, 'new', NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 9),
+('axapilog', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axapilog', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axapilog', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axapilog', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axapilog', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axapilog', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axapilog', 'x__head', 'AxAPI Jobs', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,93', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('auditlog', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('auditlog', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('auditlog', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('auditlog', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('auditlog', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('auditlog', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('auditlog', 'x__head', 'Audit Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,78', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('applogsm', 'btn2', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('applogsm', 'btn1', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('applogsm', 'btn3', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('applogsm', 'btn4', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('applogsm', 'btn5', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('applogsm', 'btn6', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('applogsm', 'x__head', 'Application Usage Statistics', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,213', '__,,,', NULL, NULL, NULL, NULL, 'none', 7),
+('adxoutlo', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('adxoutlo', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('adxoutlo', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('adxoutlo', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('adxoutlo', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('adxoutlo', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('adxoutlo', 'x__head', 'ADX Outbound Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,153', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('adxinlog', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('adxinlog', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('adxinlog', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('adxinlog', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('adxinlog', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('adxinlog', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('adxinlog', 'x__head', 'ADX Inbound Log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,141', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('adxconfv', 'btn1', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('adxconfv', 'btn2', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('adxconfv', 'btn3', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('adxconfv', 'btn4', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('adxconfv', 'btn5', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('adxconfv', 'btn6', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('adxconfv', 'x__head', 'ADX Configuration', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,143', '__,,,', NULL, NULL, NULL, NULL, 'none', 7),
+('adxconfv', 'btn7', NULL, 'New', NULL, 'new.bmp', 'Left', 'True', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 8),
+('adxconfv', 'btn8', NULL, 'Delete', NULL, 'delete.bmp', 'Left', 'True', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 9),
+('ad___fpr', 'btn1', 'Add Rule', 'Add Rule', NULL, NULL, 'Left', 'true', NULL, NULL, 'addrule', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___fpr', 'btn2', 'Add Form notification', 'Add Form notification', NULL, NULL, 'Left', 'true', NULL, NULL, 'formnotify', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___fpr', 'btn3', 'Add Auto print', 'Add Auto print', NULL, NULL, 'Left', 'true', NULL, NULL, 'aprn', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___fpr', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___fpr', 'x__head', 'Form components', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad_pbcs', 'btn1', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad_pbcs', 'btn2', 'Publish', 'Publish', NULL, NULL, 'Left', 'true', NULL, NULL, 'pbsc', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad_pbcs', 'btn3', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad_pbcs', 'x__head', 'Publish Config studio', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 4),
+('axpubls', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axpubls', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axpubls', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axpubls', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axpubls', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axpubls', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,560,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axpubls', 'x__head', 'Structure listing for Publish', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,223', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('axpubls', 'btn10', 'Publish', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'publish', NULL, NULL, 'btn', 'btnPanel', '0,160,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('axpubls', 'lbl11', 'Connection name - :pappname', 'Connection name - :pappname', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'txt', 'pnlButton', '27,3,18,150', ',8,,', NULL, NULL, NULL, NULL, 'none', 9),
+('axpubls', 'btn12', 'Go', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'publish', NULL, NULL, 'btn', 'btnPanel', '0,80,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 10),
+('csqlist', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('csqlist', 'btn2', 'Preview', 'Preview', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('csqlist', 'btn3', 'Page Setup / Printer Setting', 'Page Setup / Printer Setting', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('csqlist', 'btn4', 'View', 'View', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('csqlist', 'btn5', 'Find', 'Find', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('csqlist', 'btn6', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 6),
+('csqlist', 'btn7', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, 'newsql', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 7),
+('csqlist', 'x__head', 'Axpert Data sources', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 8),
+('cdlist', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('cdlist', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('cdlist', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('cdlist', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('cdlist', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('cdlist', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,480,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('cdlist', 'x__head', 'Custom data type list', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,174', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('cdlist', 'btn10', 'New', NULL, NULL, NULL, NULL, 'False', NULL, NULL, 'addcustomd', NULL, NULL, 'btn', 'btnPanel', '0,0,25,80', ',,,', 'False', NULL, NULL, NULL, NULL, 8),
+('ad___rla', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___rla', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___rla', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___rla', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___rla', 'x__head', 'User access', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad___ubr', 'btn1', 'Print', 'Print', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___ubr', 'btn2', 'PDF', 'PDF', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___ubr', 'btn3', 'Excel', 'Excel', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___ubr', 'btn4', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___ubr', 'x__head', 'Users belong to an user role', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 5),
+('ad___ugp', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___ugp', 'btn2', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___ugp', 'x__head', 'User groups ', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 3),
+('ad___upg', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___upg', 'btn2', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___upg', 'btn3', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___upg', 'x__head', 'Dimensions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 4),
+('ad___ups', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'true', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___ups', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'true', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___ups', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'true', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___ups', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'true', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___ups', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'true', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad___ups', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 6),
+('ad___ups', 'x__head', 'Pemission setups', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,24,75', 'Tahoma,12,clWindowText,tfff', NULL, NULL, NULL, NULL, 'none', 7),
+('ad___url', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___url', 'btn2', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___url', 'btn3', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___url', 'x__head', 'User roles', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 4),
+('ad__act', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad__act', 'btn2', 'Remove', 'Remove', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'delete', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad__act', 'btn3', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad__act', 'x__head', 'Assign users to actors', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 4),
+('axusers', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('axusers', 'btn2', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('axusers', 'x__head', 'User Logins', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 3),
+('axscrlog', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'True', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '0,0,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 1),
+('axscrlog', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'True', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '0,80,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 2),
+('axscrlog', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'True', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '0,160,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 3),
+('axscrlog', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'True', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '0,240,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 4),
+('axscrlog', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'True', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '0,320,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 5),
+('axscrlog', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'True', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '0,400,25,80', ',,,', NULL, NULL, NULL, NULL, NULL, 6),
+('axscrlog', 'x__head', 'Axpert job log', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,117', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 7),
+('a__dftst', 'btn1', 'New', 'New', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'new', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('a__dftst', 'btn2', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('a__dftst', 'x__head', 'Dimension map listing', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 3),
+('ad___rel', 'btn1', 'View Rules', 'View Rules', NULL, NULL, 'Left', 'true', NULL, NULL, 'act9', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___rel', 'btn2', 'View Autoprints', 'View Autoprints', NULL, NULL, 'Left', 'true', NULL, NULL, 'act10', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___rel', 'btn3', 'View notifications', 'View notifications', NULL, NULL, 'Left', 'true', NULL, NULL, 'act11', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___rel', 'btn4', 'View Outbound queues', 'View Outbound queues', NULL, NULL, 'Left', 'true', NULL, NULL, 'act13', NULL, 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___rel', 'btn5', 'Tasks', 'Tasks', NULL, NULL, 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad___rel', 'x__head', 'Forms', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,19,53', '_Tahoma,,,clWindowText', NULL, NULL, NULL, NULL, 'none', 6),
+('ad___upm', 'btn1', NULL, 'Print', NULL, 'print.bmp', 'Left', 'true', NULL, NULL, NULL, 'print', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 1),
+('ad___upm', 'btn2', NULL, 'Preview', NULL, 'preveiw.bmp', 'Left', 'true', NULL, NULL, NULL, 'preview', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 2),
+('ad___upm', 'btn3', NULL, 'Page Setup / Printer Setting', NULL, 'printersetting.bmp', 'Left', 'true', NULL, NULL, NULL, 'printersetting', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 3),
+('ad___upm', 'btn4', NULL, 'View', NULL, 'view.bmp', 'Left', 'true', NULL, NULL, NULL, 'view', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 4),
+('ad___upm', 'btn5', NULL, 'Find', NULL, 'find.bmp', 'Left', 'true', NULL, NULL, NULL, 'find', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 5),
+('ad___upm', 'btn6', NULL, 'Tasks', NULL, 'tasks.bmp', 'Left', 'true', NULL, NULL, NULL, 'tasks', 'right', 'btn', 'btnPanel', '7,1,20,20', 'Tahoma,8,clWindowText,ffff', NULL, NULL, NULL, NULL, NULL, 6),
+('ad___upm', 'x__head', 'User permissions', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'left', 'txt', 'pnlButton', '7,5,24,75', 'Tahoma,12,clWindowText,tfff', NULL, NULL, NULL, NULL, 'none', 7)
+ON CONFLICT DO NOTHING;

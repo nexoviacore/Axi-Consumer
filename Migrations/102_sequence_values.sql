@@ -1,4 +1,4 @@
--- Sequence values from source dump.
+-- Auto-generated sequence values from metapost114_03_08_26.sql.
 SET LOCAL search_path = {schema}, pg_catalog;
 
 SELECT pg_catalog.setval('{schema}.ax_entity_relseq', 1462, true);
@@ -6,8 +6,8 @@ SELECT pg_catalog.setval('{schema}.ax_homebuild_master_homebuild_id_seq', 1, fal
 SELECT pg_catalog.setval('{schema}.ax_homebuild_master_seq', 1, false);
 SELECT pg_catalog.setval('{schema}.ax_homebuild_saved_homebuild_id_seq', 1, false);
 SELECT pg_catalog.setval('{schema}.ax_homebuild_saved_seq', 1, false);
-SELECT pg_catalog.setval('{schema}.ax_layoutdesign_saved_seq', 78, true);
-SELECT pg_catalog.setval('{schema}.ax_layoutdesign_seq', 78, true);
+SELECT pg_catalog.setval('{schema}.ax_layoutdesign_saved_seq', 79, true);
+SELECT pg_catalog.setval('{schema}.ax_layoutdesign_seq', 79, true);
 SELECT pg_catalog.setval('{schema}.ax_notify_seq', 1, false);
 SELECT pg_catalog.setval('{schema}.ax_page_saved_seq', 1, true);
 SELECT pg_catalog.setval('{schema}.ax_page_template_seq', 9, true);
@@ -22,7 +22,7 @@ SELECT pg_catalog.setval('{schema}.axpdef_genseq', 1, false);
 SELECT pg_catalog.setval('{schema}.axsms_recordid_seq', 1, false);
 SELECT pg_catalog.setval('{schema}.axsms_seq', 1, false);
 SELECT pg_catalog.setval('{schema}.axsmsid', 1, false);
-SELECT pg_catalog.setval('{schema}.connectnoseq', 176, true);
+SELECT pg_catalog.setval('{schema}.connectnoseq', 183, true);
 SELECT pg_catalog.setval('{schema}.inbound_inboundid_seq', 1, false);
 SELECT pg_catalog.setval('{schema}.inbound_seq', 1, false);
 SELECT pg_catalog.setval('{schema}.outbound_outboundid_seq', 1, false);

@@ -1,5 +1,4 @@
--- Generated from {schema} golden dump.
--- Runtime placeholder: {schema}
+-- Auto-generated from metapost114_03_08_26.sql.
 SET LOCAL search_path = {schema}, pg_catalog;
 SET LOCAL check_function_bodies = false;
 
@@ -115,31 +114,172 @@ BEGIN
         'SELECT 
              ''0'' AS id,
              trim(value) AS displaydata
-         FROM unnest(string_to_array(' || quote_literal(p_fromlist) || ', '','')) AS value';
+         FROM unnest(string_to_array(' || quote_literal(p_fromlist) || ', '','')) AS value
+		 WHERE value IS NOT NULL
+           AND trim(value) <> ''''';
     ELSE        
         IF upper(coalesce(p_sourcekey,'F')) = 'T' THEN
 
             RETURN QUERY EXECUTE
             'SELECT 
                  col1::text AS id,
-                 col2::text AS displaydata
+                 trim(trailing ''.'' from trim(trailing ''0'' from col2::text)) AS displaydata
              FROM (
                  SELECT *
                  FROM (' || v_sql || ') q
-             ) sub(col1, col2)';        
+             ) sub(col1, col2) WHERE col2 IS NOT NULL
+               AND trim(col2::text) <> ''''';        
         ELSE
 
             RETURN QUERY EXECUTE
             'SELECT 
                  ''0'' AS id,
-                 col1::text AS displaydata
+                 trim(trailing ''.'' from trim(trailing ''0'' from col1::text)) AS displaydata
              FROM (
                  SELECT *
                  FROM (' || v_sql || ') q
-             ) sub(col1)';
+             ) sub(col1) WHERE col1 IS NOT NULL
+               AND trim(col1::text) <> ''''';
 
         END IF;
 
+    END IF;
+
+END;
+$$;
+
+CREATE FUNCTION {schema}.axi_fn_getaxobjectlist(p_userroles text) RETURNS TABLE(displaydata text, caption text, name text)
+    LANGUAGE plpgsql
+    AS $$
+DECLARE
+    v_roles text[];
+BEGIN
+    v_roles := string_to_array(p_userroles, ',');
+
+    RETURN QUERY
+    SELECT *
+    FROM (
+
+        -- TSTRUCT
+        SELECT DISTINCT
+               (a.caption || ' (' || a.name || ') [tstruct]')::text AS displaydata,
+               a.caption::text AS caption,
+               a.name::text AS name
+        FROM tstructs a
+        JOIN axpages b
+             ON b.pagetype = 't' || a.name
+        LEFT JOIN axuseraccess ua
+             ON ua.sname = a.name
+        WHERE b.visible = 'T'
+          AND (
+                'default' = ANY(v_roles)
+                OR (ua.stype = 't' AND ua.rname = ANY(v_roles))
+              )
+
+        UNION
+
+        -- IVIEW
+        SELECT DISTINCT
+               (a.caption || ' (' || a.name || ') [iview]')::text displaydata,
+               a.caption::text caption,
+               a.name::text name
+        FROM iviews a
+        JOIN axpages b
+             ON b.pagetype = 'i' || a.name
+        LEFT JOIN axuseraccess ua
+             ON ua.sname = a.name
+        WHERE b.visible = 'T'
+          AND (
+                'default' = ANY(v_roles)
+                OR (ua.stype = 'i' AND ua.rname = ANY(v_roles))
+              )
+
+        UNION
+
+        -- PAGE
+        SELECT DISTINCT
+               (p.caption || ' [page]')::text displaydata,
+               p.caption::text caption,
+               p.props::text name
+        FROM axpages p
+        LEFT JOIN axuseraccess ua
+             ON ua.sname = p.props
+        WHERE p.pagetype = 'web'
+          AND p.visible = 'T'
+          AND p.props IS NOT NULL
+          AND p.props <> ''
+          AND (
+                'default' = ANY(v_roles)
+                OR (ua.stype = 'p' AND ua.rname = ANY(v_roles))
+              )
+
+        UNION
+
+        -- ADS (no role check)
+        SELECT
+               (a.sqlname || ' (' || a.sqlsrc || ') [ads]')::text displaydata,
+               a.sqlsrc::text caption,
+               a.sqlname::text name
+        FROM axdirectsql a
+        WHERE EXISTS (
+                SELECT 1
+                FROM axdirectsql_metadata m
+                WHERE m.axdirectsqlid = a.axdirectsqlid
+              )
+
+        UNION
+
+        -- Inbox
+        SELECT
+               'Inbox'::text displaydata,
+               'Inbox'::text caption,
+               'Inbox'::text name
+
+    ) src
+    ORDER BY displaydata;
+
+END;
+$$;
+
+CREATE FUNCTION {schema}.axi_fn_getstructlist(p_roles text, p_mode text, p_structtype text) RETURNS TABLE(displaydata text, caption text, name text)
+    LANGUAGE plpgsql
+    AS $$
+DECLARE
+    v_roles text[];
+BEGIN
+    v_roles := string_to_array(p_roles, ',');
+
+    IF lower(p_structtype) = 'i' THEN
+        RETURN QUERY
+        SELECT DISTINCT
+               (a.caption || ' (' || a.name || ')')::text,
+               a.caption::text,
+               a.name::text
+        FROM iviews a
+        JOIN axpages b ON b.pagetype = 'i' || a.name
+        LEFT JOIN axuseraccess ua ON ua.sname = a.name
+        WHERE (lower(p_mode) = 'dev' OR b.visible = 'T')
+          AND (
+                'default' = ANY(v_roles)
+                OR (ua.stype = 'i' AND ua.rname = ANY(v_roles))
+              )
+        ORDER BY 2;
+
+    ELSE
+        RETURN QUERY
+        SELECT DISTINCT
+               (a.caption || ' (' || a.name || ')')::text,
+               a.caption::text,
+               a.name::text
+        FROM tstructs a
+        JOIN axpages b ON b.pagetype = 't' || a.name
+        LEFT JOIN axuseraccess ua ON ua.sname = a.name
+        WHERE (lower(p_mode) = 'dev' OR b.visible = 'T')
+          AND (
+                'default' = ANY(v_roles)
+                OR (ua.stype = 't' AND ua.rname = ANY(v_roles))
+              )
+        ORDER BY 2;
     END IF;
 
 END;
@@ -1340,20 +1480,26 @@ BEGIN
             p_fieldname
         );
     ELSE
-        v_sql := format(
-            'SELECT (%I || ''['' || %I || '']'')::text AS displaydata,
-                    %I::text AS id,
-                    %I::text AS caption
-             FROM %I
-             WHERE %I IS NOT NULL
-             ORDER BY displaydata ASC',
-            v_srcfld,
-            v_keyfield,
-            v_keyfield,
-            lower(v_srctf) || 'id',
-            lower(v_srctf),
-            p_fieldname
-        );
+           v_sql := format(
+			'SELECT (s.%I || ''['' || t.%I || '']'')::text AS displaydata,
+					s.%I::text AS id,
+					t.%I::text AS caption
+			 FROM %I s
+			 JOIN %I t ON s.%I = t.%I
+			 WHERE s.%I IS NOT NULL
+			 ORDER BY displaydata ASC',
+			v_srcfld,                -- s.source field
+			v_keyfield,              -- t.key field
+			lower(v_srctf) || 'id',  -- caption field 
+			v_keyfield,              -- id from key table -- caption field
+			lower(v_srctf),          -- main table
+			v_tablename,             -- key table
+			--lower(v_srctf) || 'id',  -- join column in main table
+			lower(v_srctf) || 'id',  -- join column in key table (adjust if different)
+			p_fieldname,
+			--p_fieldname              -- not null field from main table
+			v_srcfld
+		);
     END IF;
     RETURN QUERY EXECUTE v_sql; 
 END; 
@@ -1373,12 +1519,12 @@ BEGIN
     SELECT keyfield
     INTO v_keyfield
     FROM axp_tstructprops
-    WHERE name = p_tstruct
+    WHERE lower(name) = lower(p_tstruct)
     LIMIT 1;
     IF v_keyfield IS NULL then
         SELECT fname INTO v_keyfield
         FROM axpflds
-        WHERE tstruct = p_tstruct
+        WHERE lower(tstruct) = lower(p_tstruct)
           AND dcname = 'dc1'
         ORDER BY
             CASE 
@@ -1402,8 +1548,8 @@ BEGIN
   SELECT srckey, srcfld, srctf
   INTO v_sourcekey, v_srcfld, v_srctf
   FROM axpflds
-  WHERE tstruct = p_tstruct
-    AND fname   = p_fieldname;
+  WHERE lower(tstruct) = lower(p_tstruct)
+    AND lower(fname)   = lower(p_fieldname);
  IF v_keyfield IS NULL THEN
     RAISE EXCEPTION 'Key field could not be determined for tstruct %', p_tstruct;
 END IF;
@@ -1418,6 +1564,10 @@ IF v_sourcekey <> 'F' AND (v_srcfld IS NULL OR v_srctf IS NULL) THEN
     RAISE EXCEPTION 'Source table/field missing for field % in tstruct %',
         p_fieldname, p_tstruct;
 END IF;
+--Need to remove lowercase convertion , currently axpflds takes user entered mixed case
+--but db tables have lowercase fieldnames, this cuases issue with dynamic sql , so added lower()
+p_fieldname = lower(p_fieldname);
+v_keyfield = lower(v_keyfield);
 IF v_sourcekey = 'F' THEN
     v_sql := format(
     $sql$
@@ -1436,6 +1586,7 @@ IF v_sourcekey = 'F' THEN
     WHERE tstruct = %L
       AND lower(hidden) = 'f'
       AND lower(savevalue) = 't'
+	  AND lower(asgrid) = 'f'
     ORDER BY isfield ASC, displaydata ASC
     $sql$,
     p_fieldname,
@@ -1462,6 +1613,7 @@ ELSE
     WHERE tstruct = %L
       AND lower(hidden) = 'f'
       AND lower(savevalue) = 't'
+	  AND lower(asgrid) = 'f'
     ORDER BY isfield ASC, displaydata ASC
     $sql$,
     v_srcfld,
@@ -1475,6 +1627,407 @@ END IF;
   RETURN QUERY EXECUTE v_sql;
 END;
 $_$;
+
+CREATE FUNCTION {schema}.fn_axi_getstructs_obj(pcmd character varying, pusername character varying, puserrole character varying, ptransid character varying, pselectedfield character varying, pdimension character varying, ppermission character varying, pkeyfield character varying, pprimarytable character varying, pglobalvars character varying) RETURNS TABLE(displaydata text, id text, caption text, isfield text)
+    LANGUAGE plpgsql
+    AS $_$
+declare 
+v_sql text;
+v_keyfield_normalized varchar;
+v_keyfield_srctbl varchar;
+v_keyfield_srcfld varchar;
+v_keyfield_sql text;
+v_selectedfld_normalized varchar;
+v_selectedfld_srctbl varchar;
+v_selectedfld_srcfld varchar;
+v_selectedfld_sql text;
+v_dimension_filter text;
+v_includedcomps text;
+v_excludedcomps text;
+v_viewctrl varchar;
+v_editctrl varchar;
+v_finalcomps text;
+v_fullcontrol varchar;
+v_fieldlist_sql text;
+begin
+------Get flds metadata for keyfield
+select srckey,lower(srctf),lower(srcfld)
+into v_keyfield_normalized,v_keyfield_srctbl,v_keyfield_srcfld
+from axpflds
+where tstruct = ptransid and lower(fname) = lower(pkeyfield);
+
+------Get flds metadata for selected field
+select srckey,lower(srctf),lower(srcfld)
+into v_selectedfld_normalized,v_selectedfld_srctbl,v_selectedfld_srcfld
+from axpflds
+where tstruct = ptransid and lower(fname)= lower(pselectedfield); 
+
+------Get dimensions filter condition
+if pdimension = 'T' then
+
+ SELECT filtercnd into v_dimension_filter 
+ from fn_permissions_getpermission('axi', ptransid, pusername, puserrole, pglobalvars);
+
+ v_dimension_filter := case when length(v_dimension_filter) > 2 then concat(' and ',replace(v_dimension_filter,'{primarytable.}','p.')) end;
+
+end if;
+
+-----Get included and excluded dcs, fields 
+if ppermission = 'T' then 
+
+ SELECT lower(concat(view_includedc,view_includeflds)),lower(concat(view_excludedc,view_excludeflds)),viewctrl,editctrl,fullcontrol
+ into v_includedcomps,v_excludedcomps,v_viewctrl,v_editctrl ,v_fullcontrol
+ from fn_permissions_getpermission('axi', ptransid, pusername, puserrole, pglobalvars);
+
+ if v_fullcontrol = 'T' or v_viewctrl = '0' then
+  v_fieldlist_sql := format($sql$
+           SELECT (caption || ' (' || fname || ')' || ' [' || 'field' || ']')::text AS displaydata,
+                 '0'::text AS id,
+                 caption::text AS caption,
+                 't'::text AS isfield
+            FROM axpflds
+            WHERE tstruct = %L
+         and dcname='dc1'
+            AND hidden = 'F'
+            AND savevalue = 'T'
+         and datatype not in('t','i')
+         and (lower(fname) not like 'axpfile%%' or lower(fname) not like 'dc__image%%')           
+         $sql$,
+         ptransid);
+ elsif coalesce(v_fullcontrol,'F') = 'F' and v_viewctrl = '1' then
+  v_fieldlist_sql := format($sql$
+           SELECT (caption || ' (' || fname || ')' || ' [' || 'field' || ']')::text AS displaydata,
+                 '0'::text AS id,
+                 caption::text AS caption,
+                 't'::text AS isfield,2::numeric ord 
+            FROM axpflds
+            WHERE tstruct = %L
+         and dcname='dc1'
+            AND hidden = 'F'
+            AND savevalue = 'T' 
+         and datatype not in('t','i')
+         and (lower(fname) not like 'axpfile%%' or lower(fname) not like 'dc__image%%') 
+         and lower(fname) = ANY(string_to_array(%L,','))                 
+         $sql$,
+         ptransid,
+         lower(v_includedcomps));
+ elsif coalesce(v_fullcontrol,'F') = 'F' and v_viewctrl = '2' then
+   v_fieldlist_sql := format($sql$
+            SELECT (caption || ' (' || fname || ')' || ' [' || 'field' || ']')::text AS displaydata,
+                  '0'::text AS id,
+                  caption::text AS caption,
+                  't'::text AS isfield
+             FROM axpflds
+             WHERE tstruct = %L
+          and dcname='dc1'
+             AND hidden = 'F'
+             AND savevalue = 'T'
+          and datatype not in('t','i')
+          and (lower(fname) not like 'axpfile%%' or lower(fname) not like 'dc__image%%')           
+          and lower(fname) != ALL(string_to_array(%L,','))         
+          $sql$,
+          ptransid,
+          v_excludedcomps);
+
+ end if;
+else  
+ v_fieldlist_sql := format($sql$
+      SELECT (caption || ' (' || fname || ')' || ' [' || 'field' || ']')::text AS displaydata,
+      '0'::text AS id,
+      caption::text AS caption,
+      't'::text AS isfield 
+      FROM axpflds
+      WHERE tstruct = %L
+      and dcname='dc1'
+      AND hidden = 'F'
+      AND savevalue = 'T'
+      and datatype not in('t','i')
+      and (lower(fname) not like 'axpfile%%' or lower(fname) not like 'dc__image%%')           
+      $sql$,
+      ptransid);
+
+end if;
+
+if v_keyfield_normalized = 'T' then 
+
+v_keyfield_sql := format(
+    $sql$
+    SELECT   (s.%I)::text AS displaydata,
+           '0'::text AS id,
+           (s.%I)::text AS caption,
+           'f'::text AS isfield
+    FROM %I p 
+    JOIN %I s ON p.%I = s.%I
+    WHERE p.%I IS NOT NULL
+ %s
+ order by p.modifiedon desc
+    $sql$,
+ v_keyfield_srcfld,
+    v_keyfield_srcfld,          
+    lower(pprimarytable), 
+    v_keyfield_srctbl, 
+    lower(pkeyfield),   
+    v_keyfield_srctbl||'id',   
+ lower(pkeyfield), 
+ v_dimension_filter    
+);
+else
+v_keyfield_sql := format(
+    $sql$
+    SELECT (p.%I)::text AS displaydata,
+           '0'::text AS id,
+           p.%I::text AS caption,
+           'f'::text AS isfield
+    FROM %I p
+    WHERE p.%I IS NOT NULL
+ %s
+ order by p.modifiedon desc
+$sql$,
+    lower(pkeyfield),
+    lower(pkeyfield),
+    lower(pprimarytable),
+    lower(pkeyfield),
+ v_dimension_filter
+);
+
+end if;
+
+if pselectedfield!='0' then 
+ if v_selectedfld_normalized = 'T' then 
+  v_selectedfld_sql := case when v_keyfield_normalized='F' then
+         format(
+            $sql$
+            SELECT --distinct on (p.%I,s.%I) 
+           (s.%I || '[' || p.%I || ']')::text AS displaydata,
+                   '0'::text AS id,
+                   (s.%I)::text AS caption,
+                   'f'::text AS isfield
+            FROM %I p 
+            JOIN %I s ON p.%I = s.%I
+            WHERE p.%I IS NOT NULL
+         %s  
+         order by p.modifiedon desc      
+            $sql$, 
+         lower(pkeyfield),
+         v_selectedfld_srcfld,
+         v_selectedfld_srcfld,     
+         lower(pkeyfield),
+            v_selectedfld_srcfld,     
+            lower(pprimarytable), 
+            v_selectedfld_srctbl, 
+            lower(pselectedfield),   
+            v_selectedfld_srctbl||'id',   
+            lower(pselectedfield),
+         v_dimension_filter  
+        ) 
+       when v_keyfield_normalized='T' then 
+        format(
+            $sql$
+            SELECT --distinct on (s.%I,k.%I) 
+           (s.%I || '[' || k.%I || ']')::text AS displaydata,
+                   '0'::text AS id,
+                   (s.%I)::text AS caption,
+                   'f'::text AS isfield
+            FROM %I p 
+            JOIN %I s ON p.%I = s.%I
+         join %I k on p.%I = k.%I
+            WHERE p.%I IS NOT NULL
+         %s
+         order by p.modifiedon desc 
+            $sql$,
+         v_selectedfld_srcfld,
+         v_keyfield_srcfld,
+         v_selectedfld_srcfld,     
+         v_keyfield_srcfld,
+            v_selectedfld_srcfld,     
+            lower(pprimarytable), 
+            v_selectedfld_srctbl, 
+            lower(pselectedfield),   
+            v_selectedfld_srctbl||'id',   
+         v_keyfield_srctbl,
+         lower(pkeyfield),
+         v_keyfield_srctbl||'id',
+            lower(pselectedfield),
+         v_dimension_filter    
+        )
+end;
+ else
+  v_selectedfld_sql := case when v_keyfield_normalized='F' then 
+        format(
+           $sql$
+           SELECT  (p.%I || '[' || p.%I || ']')::text AS displaydata,
+                  '0'::text AS id,
+                  p.%I::text AS caption,
+                  'f'::text AS isfield
+           FROM %I p
+           WHERE p.%I IS NOT NULL
+        %s
+        order by p.modifiedon desc,p.%I
+       $sql$,
+           lower(pselectedfield),
+        lower(pkeyfield),
+           lower(pselectedfield),
+           lower(pprimarytable),
+           lower(pselectedfield),
+        v_dimension_filter,
+        lower(pselectedfield)
+       )
+       when v_keyfield_normalized='T' then 
+        format(
+           $sql$
+           SELECT (p.%I || '[' || s.%I || ']')::text AS displaydata,
+                  '0'::text AS id,
+                  p.%I::text AS caption,
+                  'f'::text AS isfield
+           FROM %I p
+        join %I s on p.%I = s.%I
+           WHERE p.%I IS NOT NULL
+        %s
+        order by p.modifiedon desc
+        $sql$,
+           lower(pselectedfield),
+        v_keyfield_srcfld,
+        lower(pselectedfield),
+        lower(pprimarytable),
+        v_keyfield_srctbl,
+           lower(pkeyfield),
+        v_keyfield_srctbl||'id',
+        lower(pkeyfield),
+        v_dimension_filter
+       ) end;
+      
+ end if;
+end if;
+
+
+if pselectedfield='0' then
+v_sql := concat(' select * from(',v_keyfield_sql,')a',' union all',v_fieldlist_sql);
+else
+v_sql := v_selectedfld_sql;
+end if;
+return query execute v_sql;
+
+END; $_$;
+
+CREATE FUNCTION {schema}.fn_axi_getstructures_meta(pusername character varying, puserrole character varying, presponsiblity character varying, pmode character varying, pstype character varying) RETURNS TABLE(displaydata character varying, caption character varying, name character varying, stype character varying, dimension character varying, permission character varying, createallowed character varying, viewallowed character varying, keyfield character varying, primarytable character varying, keyfieldforedit character varying)
+    LANGUAGE plpgsql
+    AS $$
+BEGIN
+
+RETURN QUERY
+with ts as(
+SELECT DISTINCT
+               (a.caption || ' (' || a.name || ') [form]')::varchar,
+               a.caption tcaption,
+               a.name transid,'t'::varchar stype,coalesce(g.dimensions,'F')::varchar dimensions,
+    coalesce(p.permissions,'F')::varchar,coalesce(p.newrecord,'T')::varchar,coalesce(p.viewctrl,'T')::varchar,
+kf.kfld,d.tablename,kf.kfldforedit::varchar 
+        FROM tstructs a
+join axpdc d on a.name = d.tstruct and d.dname='dc1'
+        left JOIN axpages b ON b.pagetype = 't' || a.name
+        LEFT JOIN axuseraccess ua ON ua.sname = a.name
+left join (SELECT DISTINCT ON (combined_results.name) 
+    combined_results.name tstruct,  
+    kfld, 
+    ord,kfldforedit
+FROM (
+    SELECT 
+        a.name,
+        a.keyfield AS kfld,
+        1 AS ord ,'T' kfldforedit   
+    FROM axp_tstructprops a 
+    UNION ALL
+    SELECT 
+        tstruct AS name,
+        fname AS kfld,
+        CASE 
+            WHEN modeofentry = 'autogenerate' THEN 2
+            WHEN LOWER(allowduplicate) = 'f' AND LOWER(allowempty) = 'f' AND datatype = 'c' AND LOWER(hidden) = 'f' THEN 3
+            WHEN LOWER(hidden) = 'f' AND datatype = 'c' THEN 4
+            ELSE 5
+        END AS ord,
+     CASE 
+            WHEN modeofentry = 'autogenerate' THEN 'T'
+            WHEN LOWER(allowduplicate) = 'f' AND LOWER(allowempty) = 'f' AND datatype = 'c' AND LOWER(hidden) = 'f' THEN 'T'
+            ELSE 'F' END AS kfldforedit        
+    FROM axpflds
+    WHERE dcname = 'dc1'
+) combined_results
+ORDER BY combined_results.name, ord ASC)kf on kf.tstruct = a.name
+        left join (select ftransid,'T' dimensions from axgrouptstructs)g on a."name" = g.ftransid
+        left join (SELECT DISTINCT ON (formtransid) 
+    formtransid, 
+    newrecord, 
+    permissions,viewctrl
+FROM (
+    SELECT formtransid, case when allowcreate='Yes' then 'T' else 'F' end newrecord, 'U' as type, 1 as ord ,'T'permissions,case when viewctrl='4' then 'F' else 'T' end viewctrl
+    FROM axpermissions
+    WHERE axusername = pusername AND comptype = 'Form'
+    UNION ALL
+    SELECT formtransid, case when allowcreate='Yes' then 'T' else 'F' end newrecord, 'R' as type, 2 as ord ,'T' permissions,case when viewctrl='4' then 'F' else 'T' end viewctrl
+    FROM axpermissions
+    WHERE axuserrole = ANY(string_to_array(puserrole, ',')) and  comptype = 'Form'
+) combined_permissions
+ORDER BY formtransid, ord ASC)p on a.name=p.formtransid
+        WHERE (pmode = 'dev' OR b.visible = 'T')
+          AND (
+                'default' = ANY(string_to_array(presponsiblity,','))
+                OR (ua.stype = 't' AND ua.rname = ANY(string_to_array(presponsiblity,','))
+              ))), 
+iv as (SELECT DISTINCT
+               (a.caption || ' (' || a.name || ') [report]')::varchar,
+               a.caption,
+               a.name,'i'::varchar stype,'NA'::varchar,'NA'::varchar,'NA'::varchar,'NA'::varchar,'NA'::varchar,
+ 'NA'::varchar,'NA'::varchar
+        FROM iviews a
+        left JOIN axpages b ON b.pagetype = 'i' || a.name
+        LEFT JOIN axuseraccess ua ON ua.sname = a.name     
+        WHERE (lower(pmode) = 'dev' OR b.visible = 'T')
+          AND (
+                'default' = ANY(string_to_array(presponsiblity,','))
+                OR (ua.stype = 'i' AND ua.rname = ANY(string_to_array(presponsiblity,','))
+              ))),
+pg as(
+ SELECT DISTINCT
+               (b.caption || ' [page]')::varchar,
+               b.caption,
+               b.props::varchar name,'p'::varchar stype,'NA'::varchar,'NA'::varchar,'NA'::varchar,'NA'::varchar,
+'NA'::varchar,'NA'::varchar,'NA'::varchar
+        FROM  axpages b 
+        left JOIN axuseraccess ua ON ua.sname = b.name     
+        WHERE b.pagetype='web'
+        and (lower(pmode) = 'dev' OR b.visible = 'T')
+          AND (
+                'default' = ANY(string_to_array(presponsiblity,','))
+                OR (ua.rname = ANY(string_to_array(presponsiblity,','))
+              ))),
+ads as (select (a.sqlname || ' (' || a.sqlsrc || ') [datasource]')::varchar displaydata,sqlname caption,sqlname name,'ads'::varchar stype,'NA'::varchar dimension,
+case when a2.axpermissionsid>0 then 'T' else 'NA' end::varchar permission,
+'NA'::varchar createallowed,
+case when a2.axpermissionsid>0 or a.createdby=pusername or 'default' = ANY(string_to_array(puserrole,',')) then 'T' else 'NA' end::varchar viewallowed,
+'NA'::varchar keyfield,'NA'::varchar primarytable,'NA'::varchar
+from axdirectsql a
+left join axpermissions a2 on a.sqlname =a2.formcap and (a2.axusername = pusername or a2.axuserrole = ANY(string_to_array(puserrole,',')))
+where sqlsrccnd !=1),
+inbox as(SELECT
+               'Inbox'::varchar displaydata,
+               'Inbox'::varchar caption,
+               'Inbox'::varchar name,'Inbox'::varchar stype,'NA','NA','NA','NA','NA','NA','NA'::varchar)
+SELECT * FROM (
+    SELECT * FROM ts WHERE pstype IN ('t', 'all', 'analyze')
+    UNION ALL
+   SELECT * FROM iv  WHERE pstype IN ('i', 'all')
+    UNION ALL
+    SELECT * FROM pg   WHERE pstype IN ('p', 'all')
+    UNION ALL
+    SELECT * FROM ads WHERE pstype IN ('ads', 'all', 'analyze')
+    UNION ALL
+    SELECT * FROM inbox WHERE pstype IN ('all')
+) final_result
+ORDER BY displaydata;
+ 
+END;
+$$;
 
 CREATE FUNCTION {schema}.fn_axi_metadata(pstructtype character varying, pusername character varying) RETURNS TABLE(structtype text, caption text, transid character varying)
     LANGUAGE plpgsql
@@ -2712,7 +3265,6 @@ begin
 return v_sql1;
 
 END; $$;
-
 
 
 SET default_tablespace = '';
@@ -4258,23 +4810,24 @@ where sqlname = padsname;
 
 
 
+IF (lower(trim(v_adssql)) like 'select%' or lower(trim(v_adssql)) like 'with%') and v_addpagination='T' THEN
+
 v_adssql := concat('select --ax_select_columns 
 from(
 ',v_adssql,'
 )wpc
+',
+'--ax_ui_filter_withwhere
 ',case when v_dimensions='T' then ' --ax_permission_filter
 ' end,
-'--ax_ui_filter_withwhere
-',
 '--ax_groupby
 ',
 '--ax_orderby
 ',
-case when v_addpagination='T' then '--ax_pagination
-'end);
+'--ax_pagination
+');
 
 if pcond !='NA' then 
-
 
 v_filtercnd := concat(' and (',replace(pcond,'{primarytable.}',''),')');
 	
@@ -4284,7 +4837,12 @@ v_filtersql := replace(v_adssql,'--ax_permission_filter',concat(' where 1=1 ',v_
 end if;
 
 return case when pcond ='NA' then  v_adssql else v_filtersql end;
-	
+
+else
+
+return v_adssql;
+
+end if;	
 	
 END; 
 $$;
@@ -4601,16 +5159,16 @@ v_condition varchar;
 v_used_vars varchar[] DEFAULT  ARRAY[]::varchar[];
 v_usercondition text;
 begin
- 
+
 
 select count(*) into v_applypermissions from axgrouptstructs where ftransid = ptransid;
 
 if v_applypermissions > 0 then
 
 select  case when length(cnd1)>2 then 1 else 0 end,cnd1 into v_dimensionsexists,v_usercondition from axusergrouping a 
-	join axusers b on a.axusersid = b.axusersid 
-	join axgrouptstructs a2 on a2.ftransid=ptransid
-	where b.username  = fn_permissions_getpermission.pusername;
+ join axusers b on a.axusersid = b.axusersid 
+ join axgrouptstructs a2 on a2.ftransid=ptransid
+ where b.username  = fn_permissions_getpermission.pusername;
 
 
 if pglobalvars !='NA' then
@@ -4735,53 +5293,54 @@ fullcontrol:= 'T';
 transid := rec_transid.transid;
 userrole := null;
 view_includedc  :=null;
-view_excludedc  :=null;		 
+view_excludedc  :=null;   
 view_includeflds:=null;
 view_excludeflds :=null;
 edit_includedc :=null;
-edit_excludedc :=null;		 
+edit_excludedc :=null;   
 edit_includeflds :=null;
 edit_excludeflds :=null;
-maskedflds := null;				
+maskedflds := null;    
 view_access := null;
 edit_access := null;
-view_includeflds := null;		
+view_includeflds := null;  
 view_includedc :=null;
 allowcreate := null;
 filtercnd := case when v_applypermissions > 0 then array_to_string(v_final_conditions,' and ') else null end;
 viewctrl := '0';
 editctrl :='0';
-select string_agg(fname,',') into encryptedflds  from axpflds where tstruct=rec_transid.transid and encrypted='T';	
-	
+select string_agg(fname,',') into encryptedflds  from axpflds where tstruct=rec_transid.transid and encrypted='T'; 
+ 
 return next;
 
 else
 
 for rec in execute rolesql
-loop	
-		transid := rec_transid.transid;
-		userrole := rec.axuserrole;
-		select string_agg(dname,',') into view_includedc  from axpdc where tstruct=rec_transid.transid and exists (select 1 from unnest(string_to_array( rec.view_includedflds,',')) val where val = dname);
-		select string_agg(dname,',') into view_excludedc  from axpdc where tstruct=rec_transid.transid and exists (select 1 from unnest(string_to_array( rec.view_excludedflds,',')) val where val = dname);		 
-		select string_agg(fname,',') into view_includeflds  from axpflds where tstruct=rec_transid.transid and savevalue='T' and exists (select 1 from unnest(string_to_array( rec.view_includedflds,',')) val where val = fname);
-		select string_agg(fname,',') into view_excludeflds  from axpflds where tstruct=rec_transid.transid and savevalue='T' and exists (select 1 from unnest(string_to_array( rec.view_excludedflds,',')) val where val = fname);
-		select string_agg(dname,',') into edit_includedc  from axpdc where tstruct=rec_transid.transid and exists (select 1 from unnest(string_to_array( rec.edit_includedflds,',')) val where val = dname);
-		select string_agg(dname,',') into edit_excludedc  from axpdc where tstruct=rec_transid.transid and exists (select 1 from unnest(string_to_array( rec.edit_excludedflds,',')) val where val = dname);		 
-		select string_agg(fname,',') into edit_includeflds  from axpflds where tstruct=rec_transid.transid and savevalue='T' and exists (select 1 from unnest(string_to_array( rec.edit_includedflds,',')) val where val = fname);
-		select string_agg(fname,',') into edit_excludeflds  from axpflds where tstruct=rec_transid.transid and savevalue='T' and exists (select 1 from unnest(string_to_array( rec.edit_excludedflds,',')) val where val = fname);
-		maskedflds := rec.fieldmaskstr;				
-		view_access := case when rec.viewctrl='4' then 'None' else null end;
-		edit_access := case when rec.editctrl='4' then 'None' else null end;
-		view_includeflds := case when rec.viewctrl='0' then view_includeflds else concat(view_includeflds,',',edit_includeflds) end;		
-		view_includedc :=case when rec.viewctrl='0' then view_includedc else  concat(view_includedc,',',edit_includedc) end;
-		allowcreate := rec.allowcreate;
+loop 
+  transid := rec_transid.transid;
+  userrole := rec.axuserrole;
+  select string_agg(dname,',') into view_includedc  from axpdc where tstruct=rec_transid.transid and exists (select 1 from unnest(string_to_array( concat('dc1,',rec.view_includedflds),',')) val where val = dname);
+  select string_agg(dname,',') into view_excludedc  from axpdc where tstruct=rec_transid.transid and exists (select 1 from unnest(string_to_array( rec.view_excludedflds,',')) val where val = dname);   
+  select string_agg(fname,',') into view_includeflds  from axpflds where tstruct=rec_transid.transid and savevalue='T' and exists (select 1 from unnest(string_to_array( rec.view_includedflds,',')) val where val = fname);
+  select string_agg(fname,',') into view_excludeflds  from axpflds where tstruct=rec_transid.transid and savevalue='T' and exists (select 1 from unnest(string_to_array( rec.view_excludedflds,',')) val where val = fname);
+  select string_agg(dname,',') into edit_includedc  from axpdc where tstruct=rec_transid.transid and exists (select 1 from unnest(string_to_array( rec.edit_includedflds,',')) val where val = dname);
+  select string_agg(dname,',') into edit_excludedc  from axpdc where tstruct=rec_transid.transid and exists (select 1 from unnest(string_to_array( rec.edit_excludedflds,',')) val where val = dname);   
+  select string_agg(fname,',') into edit_includeflds  from axpflds where tstruct=rec_transid.transid and savevalue='T' and exists (select 1 from unnest(string_to_array( rec.edit_includedflds,',')) val where val = fname);
+  select string_agg(fname,',') into edit_excludeflds  from axpflds where tstruct=rec_transid.transid and savevalue='T' and exists (select 1 from unnest(string_to_array( rec.edit_excludedflds,',')) val where val = fname);
+  maskedflds := rec.fieldmaskstr;    
+  view_access := case when rec.viewctrl='4' then 'None' else null end;
+  edit_access := case when rec.editctrl='4' then 'None' else null end;
+  view_includeflds := case when rec.viewctrl='0' then view_includeflds else concat(view_includeflds,',',edit_includeflds) end;  
+  view_includedc :=case when rec.viewctrl='0' then view_includedc else  concat(view_includedc,',',edit_includedc) end;
+  allowcreate := rec.allowcreate;
+  --filtercnd := rec.cnd;
 filtercnd := array_to_string(v_final_conditions,' and ');
-		select string_agg(fname,',') into encryptedflds  from axpflds  where tstruct=rec_transid.transid and encrypted='T' and exists (select 1 from unnest(string_to_array(view_includeflds,',')) val where val = fname);
-		fullcontrol:= null;
-		permissiontype := rec.permissiontype;
+  select string_agg(fname,',') into encryptedflds  from axpflds  where tstruct=rec_transid.transid and encrypted='T' and exists (select 1 from unnest(string_to_array(view_includeflds,',')) val where val = fname);
+  fullcontrol:= null;
+  permissiontype := rec.permissiontype;
 viewctrl := rec.viewctrl;
 editctrl :=rec.editctrl;
-		return next;
+  return next;
 
 end loop;
 
@@ -4790,7 +5349,7 @@ end if;
 end loop;
  
 return;
-	
+ 
 END; 
 $$;
 
@@ -6700,10 +7259,8 @@ BEGIN
     )
     VALUES (
         p_username, p_password, 'default', 2, 'T', 'T', 'T',
-        p_email, 'T', 'F', 'T', 'T', 'T',
-        'T', 'T', 'T', 'T', 'T',
-        p_username, p_nickname, p_password,
-        NULL, 'T', 'F', 'default', 'T',
+        p_email, 'T', 'F', 'T', 'T', 'T', 'T', 'T', 'T', 'T', 'T',
+        p_username, p_nickname, p_password, NULL, 'T', 'F', 'default', 'T',
         'Config studio,Developer studio,Export data,Import data', 0,
         NULL, 'T', 14, 99999999999991
     );
@@ -6713,7 +7270,7 @@ BEGIN
         username, usergroup, startdate, enddate, axuserlevelgroupsrow,
         axusername, axusergroup, axusersid, axuserlevelgroupsid
     )
-    VALUES(
+    VALUES (
         p_username, 'default', CURRENT_DATE, NULL, 1,
         p_username, 'default', 99999999999991, 99999999999992
     );

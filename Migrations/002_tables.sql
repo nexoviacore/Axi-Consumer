@@ -1,5 +1,4 @@
--- Generated from {schema} golden dump.
--- Runtime placeholder: {schema}
+-- Auto-generated from metapost114_03_08_26.sql.
 SET LOCAL search_path = {schema}, pg_catalog;
 SET LOCAL check_function_bodies = false;
 
@@ -899,7 +898,7 @@ CREATE TABLE {schema}.axdirectsql (
     accessstring character varying(500),
     groupname character varying(50),
     sqlquerycols character varying(4000),
-    cachedata character varying(1),
+    cachedata character varying(20),
     cacheinterval character varying(10),
     encryptedflds character varying(4000),
     adsdesc text,
@@ -1334,7 +1333,23 @@ CREATE TABLE {schema}.axi_command_prompts (
 CREATE TABLE {schema}.axi_commands (
     cmdtoken integer NOT NULL,
     command_group character varying(50) NOT NULL,
-    command character varying(50) NOT NULL
+    command character varying(50) NOT NULL,
+    active character varying(1) DEFAULT 'T'::character varying
+);
+
+CREATE TABLE {schema}.axi_userfavourites (
+    id uuid DEFAULT gen_random_uuid() NOT NULL,
+    username character varying(255) NOT NULL,
+    commandtext text NOT NULL,
+    targeturl character varying(4000) NOT NULL,
+    favorder integer,
+    createdon timestamp without time zone DEFAULT CURRENT_TIMESTAMP,
+    originalcommandtext character varying(500)
+);
+
+CREATE TABLE {schema}.axiconfig (
+    axienabled character varying(1),
+    mainpagetemplate character varying(255)
 );
 
 CREATE TABLE {schema}.axiconmenu (
@@ -3038,6 +3053,80 @@ CREATE TABLE {schema}.axpdef_script (
     fdetails character varying(100),
     isapi character varying(1),
     exp_editor_fcscript text
+);
+
+CREATE TABLE {schema}.axpdef_smartlist (
+    axpdef_smartlistid numeric(16,0) NOT NULL,
+    cancel character varying(1),
+    sourceid numeric(16,0),
+    mapname character varying(20),
+    username character varying(50),
+    modifiedon timestamp without time zone,
+    createdby character varying(50),
+    createdon timestamp without time zone,
+    wkid character varying(15),
+    app_level numeric(3,0),
+    app_desc numeric(1,0),
+    app_slevel numeric(3,0),
+    cancelremarks character varying(150),
+    wfroles character varying(250),
+    adsname character varying(200),
+    sqlquerycols character varying(4000),
+    bulksave character varying(1),
+    allowedit character varying(1),
+    newforms character varying(4000),
+    newforms_transid character varying(1000)
+);
+
+CREATE TABLE {schema}.axpdef_smartlist_charts (
+    axpdef_smartlist_chartsid numeric(16,0) NOT NULL,
+    axpdef_smartlistid numeric(16,0),
+    axpdef_smartlist_chartsrow integer,
+    chartcaption character varying(100),
+    charttype character varying(50),
+    chart_grpcol character varying(100),
+    chart_aggfun character varying(20),
+    chart_aggcol character varying(100)
+);
+
+CREATE TABLE {schema}.axpdef_smartlist_hlink (
+    axpdef_smartlist_hlinkid numeric(16,0) NOT NULL,
+    axpdef_smartlistid numeric(16,0),
+    axpdef_smartlist_hlinkrow integer,
+    hfldname character varying(100),
+    hyp_structtype character varying(20),
+    hyp_stype character varying(10),
+    hyp_struct character varying(500),
+    hyp_transid character varying(50),
+    tbl_hyperlink character varying(2000),
+    hyp_inline character varying(3)
+);
+
+CREATE TABLE {schema}.axpdef_smartlist_kpi (
+    axpdef_smartlist_kpiid numeric(16,0) NOT NULL,
+    axpdef_smartlistid numeric(16,0),
+    axpdef_smartlist_kpirow integer,
+    kpicaption character varying(100),
+    kpi_aggfunc character varying(20),
+    kpi_aggcol character varying(100)
+);
+
+CREATE TABLE {schema}.axpdef_smartlist_mdata (
+    axpdef_smartlist_mdataid numeric(16,0) NOT NULL,
+    axpdef_smartlistid numeric(16,0),
+    axpdef_smartlist_mdatarow integer,
+    fldname character varying(100),
+    fldcaption character varying(500),
+    datatypeui character varying(20),
+    fdatatype character varying(10),
+    hide character varying(3),
+    keyfield character varying(4),
+    filter character varying(3),
+    srctrstruct character varying(500),
+    srctransid character varying(10),
+    srcfld character varying(500),
+    srcfldname character varying(100),
+    normalized character varying(10)
 );
 
 CREATE TABLE {schema}.axpdef_usergroups (

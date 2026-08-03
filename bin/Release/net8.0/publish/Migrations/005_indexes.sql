@@ -1,5 +1,4 @@
--- Generated from {schema} golden dump.
--- Runtime placeholder: {schema}
+-- Auto-generated from metapost114_03_08_26.sql.
 SET LOCAL search_path = {schema}, pg_catalog;
 SET LOCAL check_function_bodies = false;
 

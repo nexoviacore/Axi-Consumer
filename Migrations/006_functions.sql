@@ -1,4 +1,3 @@
--- Auto-generated from metapost114_03_08_26.sql.
 SET LOCAL search_path = {schema}, pg_catalog;
 SET LOCAL check_function_bodies = false;
 
@@ -3265,6 +3264,7 @@ begin
 return v_sql1;
 
 END; $$;
+
 
 
 SET default_tablespace = '';

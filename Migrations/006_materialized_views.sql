@@ -1,4 +1,2 @@
-SET LOCAL search_path = {schema}, pg_catalog;
-SET LOCAL check_function_bodies = false;
-
--- No materialized views in source dump.
+-- Materialized views
+-- None present in this dump.

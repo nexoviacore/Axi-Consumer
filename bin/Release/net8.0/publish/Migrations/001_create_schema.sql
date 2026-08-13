@@ -1,9 +1,4 @@
 -- Creates tenant database role and isolated tenant schema.
--- Runtime placeholders:
---   {schema}        => quoted identifier, e.g. "tenant001"
---   {schema_name}   => SQL string literal, e.g. 'tenant001'
---   {user_password} => SQL string literal supplied at runtime
-
 DO $$
 DECLARE
     v_schema text := {schema_name};
@@ -14,7 +9,6 @@ BEGIN
     ELSE
         EXECUTE format('ALTER ROLE %I LOGIN PASSWORD %L', v_schema, v_password);
     END IF;
-
     EXECUTE format('GRANT %I TO CURRENT_USER', v_schema);
     EXECUTE format('CREATE SCHEMA IF NOT EXISTS %I AUTHORIZATION %I', v_schema, v_schema);
     EXECUTE format('REVOKE ALL ON SCHEMA %I FROM PUBLIC', v_schema);

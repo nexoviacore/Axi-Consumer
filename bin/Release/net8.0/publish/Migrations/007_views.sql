@@ -1,5 +1,8 @@
-SET LOCAL search_path = {schema}, pg_catalog;
-SET LOCAL check_function_bodies = false;
+-- Views
+
+-- TOC entry 19219 (class 1259 OID 1250799)
+-- Name: ax_inbound_status; Type: VIEW; Schema: metapost114; Owner: -
+--
 
 CREATE VIEW {schema}.ax_inbound_status AS
  SELECT a.filename,
@@ -11,6 +14,12 @@ CREATE VIEW {schema}.ax_inbound_status AS
    FROM {schema}.inbound a,
     {schema}.tstructs b
   WHERE ((a.transid)::text = (b.name)::text);
+
+
+--
+-- TOC entry 19218 (class 1259 OID 1250795)
+-- Name: ax_outbound_status; Type: VIEW; Schema: metapost114; Owner: -
+--
 
 CREATE VIEW {schema}.ax_outbound_status AS
  SELECT a.recordid AS filename,
@@ -25,6 +34,12 @@ CREATE VIEW {schema}.ax_outbound_status AS
    FROM {schema}.outbound a,
     {schema}.tstructs b
   WHERE ((a.transid)::text = (b.name)::text);
+
+
+--
+-- TOC entry 19239 (class 1259 OID 1250985)
+-- Name: axp_vw_menu; Type: VIEW; Schema: metapost114; Owner: -
+--
 
 CREATE VIEW {schema}.axp_vw_menu AS
  SELECT replace(replace((COALESCE(h.caption, ''::text) || COALESCE(('\'::text || (g.caption)::text), ''::text)), '\\\'::text, '\'::text), '\\'::text, '\'::text) AS menupath,
@@ -61,6 +76,12 @@ CREATE VIEW {schema}.axp_vw_menu AS
           WHERE (e.levelno = ANY (ARRAY[(1)::numeric, (0)::numeric, (2)::numeric]))) h ON (((g.parent)::text = (h.name)::text)))
   WHERE (g.levelno <= (3)::numeric)
   ORDER BY g.ordno, g.levelno;
+
+
+--
+-- TOC entry 19242 (class 1259 OID 1251008)
+-- Name: axp_appsearch_data_new; Type: VIEW; Schema: metapost114; Owner: -
+--
 
 CREATE VIEW {schema}.axp_appsearch_data_new AS
  SELECT 2 AS slno,
@@ -157,6 +178,12 @@ UNION ALL
   WHERE ((axp_vw_menu.pagetype)::text = 'web'::text)
   ORDER BY 1;
 
+
+--
+-- TOC entry 32097 (class 1259 OID 2126947)
+-- Name: axp_appsearch; Type: VIEW; Schema: metapost114; Owner: -
+--
+
 CREATE VIEW {schema}.axp_appsearch AS
  SELECT DISTINCT a.searchtext,
     ((a.params)::text ||
@@ -202,6 +229,12 @@ CREATE VIEW {schema}.axp_appsearch AS
           WHERE (((lg.usergroup)::text = 'default'::text) AND ((b.structname)::text <> 'axurg'::text))
   ORDER BY 1, 6) a;
 
+
+--
+-- TOC entry 19243 (class 1259 OID 1251029)
+-- Name: axp_vw_menulist; Type: VIEW; Schema: metapost114; Owner: -
+--
+
 CREATE VIEW {schema}.axp_vw_menulist AS
  SELECT replace(replace((COALESCE(('\'::text || h.caption), ''::text) || COALESCE(('\'::text || (g.caption)::text), ''::text)), '\\\'::text, '\'::text), '\\'::text, '\'::text) AS menupath,
     g.name,
@@ -231,6 +264,12 @@ CREATE VIEW {schema}.axp_vw_menulist AS
           WHERE (e.levelno = ANY (ARRAY[(1)::numeric, (0)::numeric, (2)::numeric]))) h ON (((g.parent)::text = (h.name)::text)))
   WHERE (COALESCE(g.levelno, (0)::numeric) <= (3)::numeric)
   ORDER BY g.ordno, g.levelno;
+
+
+--
+-- TOC entry 19283 (class 1259 OID 1251322)
+-- Name: vw_axlanguage_export; Type: VIEW; Schema: metapost114; Owner: -
+--
 
 CREATE VIEW {schema}.vw_axlanguage_export AS
  SELECT 'tstruct'::text AS comptype,
@@ -492,6 +531,12 @@ UNION ALL
             'View Attachment'::text AS text,
             15) a;
 
+
+--
+-- TOC entry 79680 (class 1259 OID 3021162)
+-- Name: vw_axpertinbox; Type: VIEW; Schema: metapost114; Owner: -
+--
+
 CREATE VIEW {schema}.vw_axpertinbox AS
  SELECT DISTINCT a.touser,
     a.processname,
@@ -751,6 +796,12 @@ UNION ALL
    FROM {schema}.axactivemessages
   WHERE ((axactivemessages.transid)::text = ANY (ARRAY[('tassk'::character varying)::text, ('ticke'::character varying)::text, ('send'::character varying)::text, ('retun'::character varying)::text, ('taskc'::character varying)::text, ('close'::character varying)::text, ('drop'::character varying)::text, ('infor'::character varying)::text, ('stupd'::character varying)::text, ('Taskm'::character varying)::text]));
 
+
+--
+-- TOC entry 19245 (class 1259 OID 1251042)
+-- Name: vw_cards_calendar_data; Type: VIEW; Schema: metapost114; Owner: -
+--
+
 CREATE VIEW {schema}.vw_cards_calendar_data AS
  SELECT DISTINCT a.uname,
     a.axcalendarid,
@@ -818,6 +869,12 @@ UNION ALL
   WHERE (((a.cancel)::text = 'F'::text) AND (a.parenteventid = (0)::numeric))
   ORDER BY 7;
 
+
+--
+-- TOC entry 19280 (class 1259 OID 1251305)
+-- Name: vw_cards_dashboard; Type: VIEW; Schema: metapost114; Owner: -
+--
+
 CREATE VIEW {schema}.vw_cards_dashboard AS
  SELECT a.cardtype,
     a.cardname,
@@ -843,6 +900,12 @@ CREATE VIEW {schema}.vw_cards_dashboard AS
      LEFT JOIN {schema}.axdirectsql s ON (((a.card_datasource)::text = (s.sqlname)::text)))
   WHERE ((a.indashboard)::text = 'T'::text);
 
+
+--
+-- TOC entry 19281 (class 1259 OID 1251310)
+-- Name: vw_cards_homepages; Type: VIEW; Schema: metapost114; Owner: -
+--
+
 CREATE VIEW {schema}.vw_cards_homepages AS
  SELECT a.cardtype,
     a.cardname,
@@ -867,6 +930,12 @@ CREATE VIEW {schema}.vw_cards_homepages AS
      LEFT JOIN {schema}.ax_htmlplugins h ON (((a.pluginname)::text = (h.name)::text)))
      LEFT JOIN {schema}.axdirectsql s ON (((a.card_datasource)::text = (s.sqlname)::text)))
   WHERE ((a.inhomepage)::text = 'T'::text);
+
+
+--
+-- TOC entry 19272 (class 1259 OID 1251230)
+-- Name: vw_entityrelations; Type: VIEW; Schema: metapost114; Owner: -
+--
 
 CREATE VIEW {schema}.vw_entityrelations AS
  SELECT DISTINCT nextval('{schema}.ax_entity_relseq'::regclass) AS axentityrelationsid,
@@ -933,6 +1002,12 @@ UNION ALL
      LEFT JOIN {schema}.axpdc sd ON ((((a.tstruct)::text = (sd.tstruct)::text) AND ((sd.dname)::text = (a.basedondc)::text))))
      LEFT JOIN {schema}.axpdc td ON ((((a.targettstr)::text = (td.tstruct)::text) AND ((td.dname)::text = 'dc1'::text))))
      LEFT JOIN {schema}.axpdc pd ON ((((a.tstruct)::text = (pd.tstruct)::text) AND ((pd.dname)::text = 'dc1'::text))));
+
+
+--
+-- TOC entry 19257 (class 1259 OID 1251120)
+-- Name: vw_pegv2_activetasks; Type: VIEW; Schema: metapost114; Owner: -
+--
 
 CREATE VIEW {schema}.vw_pegv2_activetasks AS
  SELECT DISTINCT a.touser,
@@ -1040,6 +1115,12 @@ UNION ALL
   WHERE (NOT (EXISTS ( SELECT b.taskid
            FROM {schema}.axactivetaskstatus b
           WHERE ((axactivemessages.taskid)::text = (b.taskid)::text))));
+
+
+--
+-- TOC entry 19273 (class 1259 OID 1251236)
+-- Name: vw_pegv2_alltasks; Type: VIEW; Schema: metapost114; Owner: -
+--
 
 CREATE VIEW {schema}.vw_pegv2_alltasks AS
  SELECT DISTINCT a.touser,
@@ -1227,6 +1308,12 @@ UNION ALL
    FROM ({schema}.axactivetasks a
      JOIN {schema}.axactivetaskstatus b ON (((a.taskid)::text = (b.taskid)::text)));
 
+
+--
+-- TOC entry 19261 (class 1259 OID 1251147)
+-- Name: vw_pegv2_completed_tasks; Type: VIEW; Schema: metapost114; Owner: -
+--
+
 CREATE VIEW {schema}.vw_pegv2_completed_tasks AS
  SELECT a.processname,
     a.taskname,
@@ -1257,6 +1344,12 @@ CREATE VIEW {schema}.vw_pegv2_completed_tasks AS
             WHEN (a.indexno = (1)::numeric) THEN a.fromuser
             ELSE a.touser
         END)::text = (b.username)::text))));
+
+
+--
+-- TOC entry 19259 (class 1259 OID 1251137)
+-- Name: vw_pegv2_global_cards; Type: VIEW; Schema: metapost114; Owner: -
+--
 
 CREATE VIEW {schema}.vw_pegv2_global_cards AS
  WITH a AS (
@@ -1306,6 +1399,12 @@ CREATE VIEW {schema}.vw_pegv2_global_cards AS
      JOIN {schema}.axp_cards d ON ((a.card = (d.cardname)::text)))
   WHERE (b.hidecard IS NULL);
 
+
+--
+-- TOC entry 19260 (class 1259 OID 1251142)
+-- Name: vw_pegv2_process_cards; Type: VIEW; Schema: metapost114; Owner: -
+--
+
 CREATE VIEW {schema}.vw_pegv2_process_cards AS
  WITH a AS (
          SELECT a_1.card,
@@ -1354,6 +1453,12 @@ CREATE VIEW {schema}.vw_pegv2_process_cards AS
      JOIN {schema}.axpdef_prcards d ON ((a.card = (d.cardname)::text)))
   WHERE (b.hidecard IS NULL);
 
+
+--
+-- TOC entry 80035 (class 1259 OID 3025695)
+-- Name: vw_pegv2_processdef_cards; Type: VIEW; Schema: metapost114; Owner: -
+--
+
 CREATE VIEW {schema}.vw_pegv2_processdef_cards AS
  WITH a AS (
          SELECT a_1.caption,
@@ -1387,6 +1492,12 @@ CREATE VIEW {schema}.vw_pegv2_processdef_cards AS
      JOIN {schema}.axp_cards d ON ((a.card = (d.cardname)::text)))
   WHERE (b.hidecard IS NULL);
 
+
+--
+-- TOC entry 19258 (class 1259 OID 1251130)
+-- Name: vw_pegv2_processdef_tree; Type: VIEW; Schema: metapost114; Owner: -
+--
+
 CREATE VIEW {schema}.vw_pegv2_processdef_tree AS
  SELECT axprocessdefv2.processname,
     axprocessdefv2.taskname,
@@ -1402,6 +1513,12 @@ CREATE VIEW {schema}.vw_pegv2_processdef_tree AS
     axprocessdefv2.groupwithprior,
     axprocessdefv2.keyfield
    FROM {schema}.axprocessdefv2;
+
+
+--
+-- TOC entry 32096 (class 1259 OID 2126942)
+-- Name: vw_username_role_menu_access; Type: VIEW; Schema: metapost114; Owner: -
+--
 
 CREATE VIEW {schema}.vw_username_role_menu_access AS
  SELECT a2.username,
@@ -1451,3 +1568,6 @@ UNION ALL
    FROM ({schema}.axpages p
      LEFT JOIN {schema}.axuserlevelgroups a2 ON (((a2.usergroup)::text = 'default'::text)))
   WHERE ((p.pagetype)::text = 'web'::text);
+
+
+--

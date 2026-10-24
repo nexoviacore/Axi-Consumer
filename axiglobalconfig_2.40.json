@@ -1,0 +1,108 @@
+{
+  "AxiGlobal": "true",
+  "ConnectionStrings": {
+    "DefaultConnection": "Host=192.168.2.40;Port=5432;Database=axpertdb;Username=axiadmin;Password=log;Pooling=false;"
+  },
+  "AxiClientAPI": "http://localhost/AxiClientAPI",
+  "AxiOTPCharsLength": "6",
+  "AxiOTPExpiresInMins": "2",
+  "AxiOTPResendInSecs": "100",
+  "AxiOTPQueueName": "LoginOTPQueue",
+  "AxiPortal": {
+    "axappurl": "http://localhost/AxpertWebFromPortal/aspx/signin.aspx",
+    "axarmurl": "http://localhost/ARM_API/ARM_APIs/api/v1",
+    "SECRETS": {
+      "createAccount": "7360194662342460",
+      "emailCheck": "7507188524050530",
+      "accountDetails": "4852775002923580",
+      "accountCheck": "2000970407932250",
+      "createUser": "3996402087116570"
+    },
+    "EncryptionKey": "11, 32, 43, 54, 65, 76, 87, 98, 9, 1, 21, 62, 83, 74, 95, 99",
+    "EncryptionIV": "1, 22, 33, 54, 85, 36, 87, 78, 29, 35, 39, 33, 56, 12, 90, 81",
+    "OAuth": {
+      "google": {
+        "clientId": "472657326845-56igcta9q217al0abnqildbk82vd4vg6.apps.googleusercontent.com"
+      },
+      "office365": {
+        "clientId": "5bc83ad8-59f6-4e6b-aa42-069b6c44c79f",
+        "tenantId": "0b1513a2-8f4d-4478-ab27-28da7a534984"
+      },
+      "supabase": {
+        "url": "https://cictsmygarchinmbajmf.supabase.co",
+        "publicKey": "sb_publishable_vj0-UPrA4Zq_nhKw1bDfTA_7tjemf0N"
+      }
+    }
+  },
+  "RabbitMq": {
+    "Host": "localhost",
+    "Port": 5672,
+    "Username": "guest",
+    "Password": "guest",
+    "VirtualHost": "/",
+    "QueueName": "axiadminqueue",
+    "PrefetchCount": 1,
+    "RetryIntervalSeconds": 5,
+    "MaxRetryAttempts": 5
+  },
+  "Database": {
+    "Host": "192.168.2.40",
+    "Port": 5432,
+    "Username": "axiadmin",
+    "Password": "log",
+    "AdminDatabase": "axpertdb",
+    "SqlDumpPath": "SqlDumps/axiadmin_dump.sql",
+    "SharedDatabase": "axpertdb",
+    "MigrationsPath": "Migrations",
+    "DumpsPath": "Dump",
+    "ImportDatabaseDump": true,
+    "GitUrl": "https://github.com/dhanya-agile/AxiProduct.git",
+    "GitPat": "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",
+    "AxiControlSchemaName": "axiadmin",
+    "AxiPackageSchemaName": "devpgbase114",
+    "DefaultRolePassword": "log",
+    "AppDomain": "http://localhost/",
+    "AxiClientApiUrl": "http://localhost/AxiClientAPI"
+  },
+  "Smtp": {
+    "Host": "smtp.gmail.com",
+    "Port": 587,
+    "Username": "ssrssr0095@gmail.com",
+    "Password": "lhpt lnre qkby vvjt",
+    "FromEmail": "ssrssr0095@gmail.com",
+    "FromName": "AXI System",
+    "EnableSsl": true
+  },
+  "Logging": {
+    "EnableDebug": true,
+    "LogDirectory": "Logs",
+    "LogFilePrefix": "rmq-consumer",
+    "RollingInterval": "Day",
+    "RetainedFileCount": 30,
+    "FileSizeLimitMB": 10
+  },
+  "AppConnection": {
+    "AxpertWebScriptsPath": "E:\\Axpert\\AxpertWebScripts",
+    "ARMWebScriptsPath": "E:\\Axpert\\ArmWebScripts",
+    "ARMPath": "E:\\Axpert\\ARMAPI",
+    "BackupFolderName": "axconnections",
+    "AppLoginUrl": "https://axi-global.com/AxiPortal/index.html",
+    "SupportUrl": "support@axi-agile.com"
+  },
+  "Redis": {
+    "host": "127.0.0.1",
+    "port": "6379",
+    "pwd": "00080150015801600171015100980101009732163450607080013",
+    "RedisPrefix": "axi:session:",
+    "SmtpSettingsKey": "axicontrol-AxEmailSMTPJSON",
+    "IdleTimeoutMinutes": 5,
+    "AbsoluteTimeoutMinutes": 50
+  },
+  "Jwt": {
+    "Key": "AXI-JWTKEY-X3zvuVCb2Z5MnisLRjz1VVoACDcpvC0HkBHB36pPjyE",
+    "KId": "AXI-INTERNAL-20260514073401-HS256",
+    "Issuer": "AxiPortal",
+    "Audience": "AxiPortal",
+    "ExpireMinutes": 5
+  }
+}

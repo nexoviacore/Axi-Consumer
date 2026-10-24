@@ -40,11 +40,11 @@ public sealed class DatabaseOrchestrator : IDatabaseOrchestrator
                 .Or<TimeoutException>()
                 .WaitAndRetryAsync(3, i => TimeSpan.FromSeconds(Math.Pow(2, i)));
 
-            //await retry.ExecuteAsync(async () =>
-            //    await _admin.EnsureRoleAsync(id, _settings.DefaultRolePassword, ct));
+            await retry.ExecuteAsync(async () =>
+                await _admin.EnsureRoleAsync(id, _settings.DefaultRolePassword, ct));
 
             // 2. Schema + all migration scripts (shared DB)
-            await _tenant.ProvisionSchemaAsync(id, _settings.DefaultRolePassword, ct);
+            await _tenant.ProvisionSchemaAsync(id, _settings.DefaultRolePassword, data.Product, ct);
 
             // 3. Add account & user into the control schema
             await _tenant.AddAccountAsync(data, ct);

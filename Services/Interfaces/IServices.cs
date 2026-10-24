@@ -29,7 +29,7 @@ public interface IDatabaseOrchestrator
 
 public interface ITenantProvisionService
 {
-    Task ProvisionSchemaAsync(string schemaName, string userPassword, CancellationToken ct);
+    Task ProvisionSchemaAsync(string schemaName, string userPassword, string? product, CancellationToken ct);
     Task CleanupSchemaAsync(string schemaName, CancellationToken ct);
     Task<bool> AddAccountAsync(AxiAdminData data, CancellationToken ct);
     Task SeedUserAsync(string dbName, string email, string userName, string nickName, string hashedPassword, CancellationToken ct);
@@ -46,8 +46,8 @@ public interface IAdminDbService
 
 public interface ITenantDbService
 {
-//    Task SeedUserAsync(string dbName, string email, CancellationToken ct);
-//    Task UpdateUserKeysAsync(string dbName, string email, string authKey, string userKey, CancellationToken ct);
+    //Task SeedUserAsync(string dbName, string email, CancellationToken ct);
+    //Task UpdateUserKeysAsync(string dbName, string email, string authKey, string userKey, CancellationToken ct);
 }
 
 public interface IConfigurationFileService

@@ -13,6 +13,9 @@ public sealed class AxiAdminPayload
 
 public sealed class AxiAdminData
 {
+    [JsonPropertyName("product")]
+    public string? Product { get; init; }
+
     [JsonPropertyName("username")]
     public string Username { get; init; } = string.Empty;
 

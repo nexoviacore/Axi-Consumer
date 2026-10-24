@@ -9,6 +9,10 @@ public sealed class DatabaseSettings
     public string AdminDatabase { get; init; } = "postgres";
     public string SharedDatabase { get; init; } = "axidb";
     public string MigrationsPath { get; init; } = "Migrations";
+    public string DumpsPath { get; init; } = "Dump";
+    public bool ImportDatabaseDump { get; init; } = true;
+    public string GitUrl { get; init; } = string.Empty;
+    public string GitPat { get; init; } = string.Empty;
     public string AxiControlSchemaName { get; init; } = "axiadmin";
     public string AxiPackageSchemaName { get; init; } = "devpgbase114";
     public string DefaultRolePassword { get; init; } = "log";

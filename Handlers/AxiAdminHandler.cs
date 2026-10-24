@@ -58,8 +58,8 @@ public sealed class AxiAdminHandler : IQueueHandler
         }
 
         _logger.LogInformation(
-            "AxiAdmin payload parsed – OrgName={OrgName} AxiAccId={AxiAccId} Email={Email} Username={Username} RedisKey={AxiRedisKey}",
-            data.OrgName, data.AxiAccId, data.Email, data.Username, data.AxiRedisKey);
+            "AxiAdmin payload parsed – OrgName={OrgName} AxiAccId={AxiAccId} Email={Email} Username={Username} RedisKey={AxiRedisKey} Product={Product}",
+            data.OrgName, data.AxiAccId, data.Email, data.Username, data.AxiRedisKey, data.Product);
 
         bool success;
         string? failureReason = null;

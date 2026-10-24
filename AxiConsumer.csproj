@@ -36,6 +36,15 @@
 	<ItemGroup>
 		<Content Include="Migrations\**\*">
 			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+			<TargetPath>Migrations\%(RecursiveDir)%(Filename)%(Extension)</TargetPath>
+		</Content>
+		<Content Include="Dump\**\*">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+			<TargetPath>Dump\%(RecursiveDir)%(Filename)%(Extension)</TargetPath>
+		</Content>
+		<Content Include="PostgreSQL\**\*">
+			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+			<TargetPath>PostgreSQL\%(RecursiveDir)%(Filename)%(Extension)</TargetPath>
 		</Content>
 		<Content Update="axiglobalconfig.json">
 			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
